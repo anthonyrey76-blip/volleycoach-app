@@ -1,0 +1,7 @@
+{
+  "appId": "club.scnp.volleycoach",
+  "appName": "VolleyCoach Club",
+  "webDir": "www",
+  "backgroundColor": "#08080A",
+  "android": { "backgroundColor": "#08080A" }
+}
