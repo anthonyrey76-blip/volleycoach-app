@@ -78,7 +78,7 @@ footer{color:var(--hint);font-size:13px;padding-top:20px;border-top:1px solid va
   <a href="#bibliotheque">Bibliothèque</a>
   <a href="#fiche">Fiche exercice et variantes</a>
   <a href="#seances">Séances</a>
-  <a href="#modes">Postes et circuits</a>
+  <a href="#modes">Ateliers et circuits</a>
   <a href="#modeles">Modèles</a>
   <a href="#programmes">Programmes</a>
   <a href="#perso">Vos propres exercices</a>
@@ -103,7 +103,7 @@ footer{color:var(--hint);font-size:13px;padding-top:20px;border-top:1px solid va
 <div class="hero">
   <h1>Le guide de VolleyCoach Club</h1>
   <p>Préparer vos séances, les mener sur le terrain, suivre vos équipes et travailler avec les autres coachs du club. Chaque partie se lit seule : allez directement à ce qui vous intéresse.</p>
-  <span class="ver">À jour pour la version 3.7</span>
+  <span class="ver">À jour pour la version 3.8</span>
 </div>
 
 <section id="nouveau">
@@ -218,7 +218,7 @@ footer{color:var(--hint);font-size:13px;padding-top:20px;border-top:1px solid va
     <tr><th>Action</th><th>Ce qu'elle fait</th></tr>
     <tr><td><span class="ui">Lancer</span></td><td>Ouvre le mode Lancer pour mener la séance (voir plus bas).</td></tr>
     <tr><td><span class="ui">Marquer réalisée</span></td><td>Enregistre la séance dans l'historique sans la lancer, avec une durée estimée.</td></tr>
-    <tr><td>••• › Réalisée avec une note</td><td>Enregistre la séance avec une note : état du groupe, points positifs, points à travailler, remarques libres et <b>présences</b> des joueurs de l'équipe.</td></tr>
+    <tr><td>••• › Réalisée avec une note</td><td>Enregistre la séance avec une note : <b>présences</b> des joueurs de l'équipe (avec « Tous présents » en un geste), état du groupe, ce qui a fonctionné, ce qui est à travailler et notes libres.</td></tr>
     <tr><td>••• › Dupliquer</td><td>Crée une copie modifiable, utile aussi pour une séance partagée en lecture seule.</td></tr>
     <tr><td>••• › Enregistrer comme modèle</td><td>Range la séance dans vos modèles.</td></tr>
     <tr><td>••• › Partager</td><td>Voir <a href="#partage">Partager</a>.</td></tr>
@@ -230,12 +230,20 @@ footer{color:var(--hint);font-size:13px;padding-top:20px;border-top:1px solid va
 </section>
 
 <section id="modes">
-  <h2>Postes et circuits</h2>
+  <h2>Ateliers et circuits</h2>
   <p class="lead">Pour un entraînement en ateliers ou en circuit.</p>
-  <p>Dans l'en-tête de la séance, le bouton de mode (<span class="ui">Mode simple</span> par défaut) permet de choisir :</p>
+  <p>Dans l'en-tête de la séance, le bouton d'organisation (<span class="ui">Mode simple</span> par défaut) ouvre quatre choix :</p>
+  <table>
+    <tr><th>Organisation</th><th>Usage</th></tr>
+    <tr><td><b>Simple</b></td><td>Tout le groupe fait les exercices dans l'ordre.</td></tr>
+    <tr><td><b>Ateliers simultanés</b></td><td>Plusieurs groupes (2 à 8) travaillent en même temps, chacun sur ses exercices.</td></tr>
+    <tr><td><b>Ateliers en rotation</b></td><td>Les groupes tournent d'un atelier à l'autre. Réglez la durée par atelier ; la rotation automatique sonne et fait tourner à la fin du temps.</td></tr>
+    <tr><td><b>Circuits</b></td><td>Des exercices enchaînés sur plusieurs tours. Créez et nommez les circuits ici.</td></tr>
+  </table>
   <ul>
-    <li><b>Postes</b> : plusieurs groupes travaillent en même temps sur des ateliers différents. Répartissez les exercices en colonnes, réglez la durée par poste et, si vous le voulez, le minuteur automatique avec alarme et rotation.</li>
-    <li><b>Circuits</b> : un groupe d'exercices enchaînés plusieurs tours. Au lancement, les tours sont déroulés automatiquement.</li>
+    <li><b>Ateliers</b> : dans la séance, chaque exercice porte un sélecteur « Tous les groupes » pour choisir le ou les groupes qui le font.</li>
+    <li><b>Circuits</b> : le bouton rond à gauche d'un exercice le place dans un circuit (ou l'en sort). Chaque circuit affiche ses tours et son repos entre les tours, réglables directement. Au lancement, les tours sont déroulés automatiquement.</li>
+    <li>Pour revenir à une séance classique, rouvrez l'organisation et choisissez <b>Simple</b>.</li>
   </ul>
 </section>
 
@@ -311,7 +319,7 @@ footer{color:var(--hint);font-size:13px;padding-top:20px;border-top:1px solid va
   <ol>
     <li>Ouvrez le scoreur : <span class="ui">+</span> › Scoreur, ou depuis les outils.</li>
     <li>Avant le premier point, choisissez le format : 3 ou 2 sets gagnants.</li>
-    <li>Touchez le nom d'une équipe pour le changer ou choisir l'une de vos équipes.</li>
+    <li>Touchez le nom d'une équipe pour le changer ou choisir l'une de vos équipes : le match apparaîtra alors aussi dans l'historique de cette équipe.</li>
     <li><b>Touchez une moitié de l'écran</b> pour donner le point à cette équipe. Le service passe automatiquement à l'équipe qui marque.</li>
     <li>Quand un set est gagné (25 points, ou 15 au set décisif, avec 2 points d'écart), un bandeau propose <span class="ui">Valider la fin du set</span>. Vous pouvez aussi terminer un set plus tôt.</li>
     <li>En fin de match, touchez <span class="ui">Enregistrer le match</span>.</li>
@@ -464,7 +472,7 @@ footer{color:var(--hint);font-size:13px;padding-top:20px;border-top:1px solid va
   <details><summary>Comment retirer un coach d'une équipe ?</summary><div><p>Seul un propriétaire de l'équipe peut le faire : onglet Membres, croix à côté du coach.</p></div></details>
 </section>
 
-<footer>VolleyCoach Club · Guide utilisateur · version 3.7 · Carte des muscles : Open Muscle Map (licence MIT).</footer>
+<footer>VolleyCoach Club · Guide utilisateur · version 3.8 · Carte des muscles : Open Muscle Map (licence MIT).</footer>
 </main>
 </div>
 <script>

@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#111111">
-<title>VolleyCoach Club v3.7.2</title>
+<title>VolleyCoach Club v3.8.0</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23111111%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22220%22%20x2%3D%22422%22%20y2%3D%22220%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22180%22%20x2%3D%2290%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22422%22%20y1%3D%22180%22%20x2%3D%22422%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22130%22%20y1%3D%22220%22%20x2%3D%22130%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22180%22%20y1%3D%22220%22%20x2%3D%22180%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22230%22%20y1%3D%22220%22%20x2%3D%22230%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22280%22%20y1%3D%22220%22%20x2%3D%22280%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22330%22%20y1%3D%22220%22%20x2%3D%22330%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22380%22%20y1%3D%22220%22%20x2%3D%22380%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Ccircle%20cx%3D%22330%22%20cy%3D%22330%22%20r%3D%2270%22%20fill%3D%22%23F0A500%22/%3E%20%3Cpath%20d%3D%22M%20330%20260%20A%2070%2070%200%200%201%20396%20355%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3Cpath%20d%3D%22M%20264%20305%20A%2070%2070%200%200%200%20330%20400%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3C/svg%3E">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -937,6 +937,103 @@ button{color:inherit}
   .vc-row-actions .vc-btn--sm{padding:0 10px}
 }
 .vc-sheet .vc-fl .vc-chips{flex-wrap:wrap;overflow:visible}
+
+/* ── 3.8.0 : fenêtres refaites ── */
+.vc-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.vc-opts{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.vc-opt{position:relative;display:flex;align-items:flex-start;gap:12px;padding:12px 14px;cursor:pointer;border-top:1px solid var(--line);min-height:52px}
+.vc-opt:first-child{border-top:none}
+.vc-opt:hover{background:var(--surface-2)}
+.vc-opt-box{width:22px;height:22px;flex:0 0 22px;margin-top:1px;border-radius:7px;border:2px solid var(--line-strong);display:flex;align-items:center;justify-content:center;color:#fff}
+.vc-opt.is-on .vc-opt-box{background:var(--brand);border-color:var(--brand)}
+.vc-opt input:focus-visible+.vc-opt-box{outline:2px solid var(--accent);outline-offset:2px}
+.vc-opt-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.vc-opt-txt b{font-size:14.5px;font-weight:600}
+.vc-opt-txt span{font-size:12.5px;color:var(--muted);line-height:1.4}
+.vc-fl-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.vc-fl-row>span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.vc-rows--boxed{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.vc-rows--boxed .vc-row{padding:10px 12px}
+.vc-rows--boxed .vc-row--btn{min-height:56px}
+.vc-choices{display:flex;flex-direction:column;gap:8px}
+.vc-choice{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);font:inherit;text-align:left;cursor:pointer}
+.vc-choice:hover{background:var(--surface-2)}
+.vc-choice.is-primary{border-color:var(--brand)}
+.vc-choice-ic{width:38px;height:38px;flex:0 0 38px;border-radius:11px;background:var(--surface-2);display:flex;align-items:center;justify-content:center}
+.vc-choice.is-primary .vc-choice-ic{background:var(--brand);color:#fff}
+.vc-choice-txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.vc-choice-txt b{font-size:15px}
+.vc-choice-txt span{font-size:12.5px;color:var(--muted)}
+.vc-replace-secs{flex-wrap:wrap}
+.vc-replace-lib{margin:0 -4px}
+/* Note de séance */
+.vc-pres-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.vc-pres-row{gap:10px}
+.vc-pres-seg{display:flex;flex:none;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.vc-pres-seg button{height:36px;padding:0 10px;border:none;border-left:1px solid var(--line);background:var(--surface);color:var(--muted);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
+.vc-pres-seg button:first-child{border-left:none}
+.vc-pres-seg .is-present.is-on{background:var(--ok-soft);color:var(--ok-text)}
+.vc-pres-seg .is-retard.is-on{background:var(--accent-soft);color:var(--accent-text)}
+.vc-pres-seg .is-absent.is-on{background:var(--brand-soft);color:var(--brand-text)}
+/* Partage */
+.vc-share{display:flex;flex-direction:column;gap:18px}
+/* Organisation de séance */
+.vc-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.vc-mode-card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text);font:inherit;text-align:left;cursor:pointer;min-height:96px}
+.vc-mode-card svg{color:var(--muted);margin-bottom:2px}
+.vc-mode-card b{font-size:14.5px}
+.vc-mode-card span{font-size:12.5px;color:var(--muted);line-height:1.35}
+.vc-mode-card.is-on{border-color:var(--brand);background:var(--brand-soft)}
+.vc-mode-card.is-on svg{color:var(--brand-text)}
+.vc-dot--lg{width:14px;height:14px;flex-basis:14px}
+.vc-field--inline{height:38px;flex:1;min-width:0}
+.vc-field--sm{height:34px;font-size:13px;padding:0 10px}
+.vc-circ-row{flex-wrap:wrap;row-gap:8px}
+.vc-circ-line{flex-basis:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-left:26px}
+.vc-circ-btn{width:34px;height:34px;flex:none;border-radius:50%;border:1.5px solid var(--line);background:var(--surface);color:var(--muted);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.vc-circ-btn.is-in{border-width:2px}
+.vc-circ-colors{display:flex;gap:4px}
+.vc-circ-colors button{width:20px;height:20px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
+.vc-circ-colors button.is-on{border-color:var(--text);box-shadow:0 0 0 2px var(--surface) inset}
+/* Programme */
+.vc-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.vc-form-grid .vc-select{height:44px;border-radius:10px;width:100%;font-size:14px}
+.vc-prog-sess{align-items:flex-start}
+.vc-prog-sess .vc-dot--lg{margin-top:4px}
+.vc-prog-sched{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.vc-prog-sched .vc-field--sm:first-child{width:150px;flex:none}
+.vc-prog-sched .vc-field--sm:last-child{flex:1;min-width:140px}
+.vc-count{display:flex;align-items:center;flex:none;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.vc-count button{width:34px;height:34px;border:none;background:var(--surface);color:var(--text);font:inherit;font-size:16px;cursor:pointer}
+.vc-count b{min-width:30px;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}
+.vc-prog-pick{max-height:260px;overflow-y:auto}
+/* Sélecteurs groupe / circuit dans la séance */
+.vc-pick{position:relative;display:inline-flex}
+.vc-pick-btn{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;white-space:nowrap}
+.vc-pick-menu{position:absolute;top:calc(100% + 4px);left:0;z-index:60;min-width:200px;max-height:300px;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:4px}
+.vc-pick-menu button{display:flex;align-items:center;gap:8px;width:100%;min-height:40px;padding:0 10px;border:none;border-radius:8px;background:none;color:var(--text);font:inherit;font-size:13.5px;text-align:left;cursor:pointer}
+.vc-pick-menu button:hover{background:var(--surface-2)}
+.vc-pick-menu button svg{margin-left:auto;color:var(--ok-text)}
+.vc-pick-menu .vc-dot{background:var(--hint)}
+@media (max-width:760px){
+  .vc-modes{grid-template-columns:1fr}
+  .vc-mode-card{min-height:0;display:grid;grid-template-columns:24px 1fr;column-gap:12px;align-items:center;padding:10px 12px}
+  .vc-mode-card svg{grid-row:1/3;margin:0}
+  .vc-form-grid{grid-template-columns:1fr}
+  .vc-pres-row{flex-wrap:wrap}
+  .vc-pres-seg{width:100%}
+  .vc-pres-seg button{flex:1}
+}
+.vc-circ{border:1.5px solid var(--circ);border-radius:16px;background:color-mix(in srgb,var(--circ) 6%,var(--surface));margin:6px 0;overflow:visible}
+.vc-circ.is-over{box-shadow:0 0 0 3px color-mix(in srgb,var(--circ) 35%,transparent)}
+.vc-circ-head{display:flex;align-items:center;gap:8px;padding:8px 10px 4px 6px}
+.vc-circ-name{flex:1;min-width:0;height:36px;border:1px solid transparent;border-radius:8px;background:none;color:var(--text);font:inherit;font-size:15px;font-weight:700;padding:0 8px}
+.vc-circ-name:hover,.vc-circ-name:focus{border-color:var(--line);background:var(--surface);outline:none}
+.vc-circ-count{font-size:12.5px;color:var(--muted);white-space:nowrap}
+.vc-circ-set{display:flex;flex-wrap:wrap;gap:10px 18px;padding:4px 14px 12px 44px}
+.vc-circ-body{padding:0 10px 10px;display:flex;flex-direction:column;gap:8px}
+.vc-circ-empty{padding:14px;border:1.5px dashed var(--line-strong);border-radius:12px;text-align:center}
+@media (max-width:760px){.vc-circ-set{padding-left:14px}}
 </style>
 <script>(function(){var p="system";try{p=localStorage.getItem("vc_theme")||"system"}catch(e){}var t=p==="light"||p==="dark"?p:((window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches)?"light":"dark");document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#F6F5F2":"#0D0D0F");})();</script>
 </head>
@@ -972,7 +1069,7 @@ G.ReactDOM={
 <script src="config.js"></script>
 <script>const { useState, useEffect, useRef, useCallback, useMemo } = React;
 
-const APP_VERSION = "3.7.2";
+const APP_VERSION = "3.8.0";
 const APP_ICON_DATA_URI = "data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23111111%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22220%22%20x2%3D%22422%22%20y2%3D%22220%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22180%22%20x2%3D%2290%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22422%22%20y1%3D%22180%22%20x2%3D%22422%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22130%22%20y1%3D%22220%22%20x2%3D%22130%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22180%22%20y1%3D%22220%22%20x2%3D%22180%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22230%22%20y1%3D%22220%22%20x2%3D%22230%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22280%22%20y1%3D%22220%22%20x2%3D%22280%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22330%22%20y1%3D%22220%22%20x2%3D%22330%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22380%22%20y1%3D%22220%22%20x2%3D%22380%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Ccircle%20cx%3D%22330%22%20cy%3D%22330%22%20r%3D%2270%22%20fill%3D%22%23F0A500%22/%3E%20%3Cpath%20d%3D%22M%20330%20260%20A%2070%2070%200%200%201%20396%20355%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3Cpath%20d%3D%22M%20264%20305%20A%2070%2070%200%200%200%20330%20400%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3C/svg%3E";
 
 // ─── SUPABASE ─────────────────────────────────────────────────────────────────
@@ -3102,7 +3199,7 @@ function VcScorer({ teams, onClose, onSave }) {
         if (pts.A === pts.B) { vcToast("Le set ne peut pas se terminer sur une égalité.", "info"); return; }
         const w = pts.A > pts.B ? "A" : "B";
         setDone((d) => [...d, { setNumber: setNo, pointsA: pts.A, pointsB: pts.B, isTieBreak: decisive }]);
-        setSets((s) => ({ ...s, [w]: s[w] + 1 })); setPts({ A: 0, B: 0 }); setTos({ A: 0, B: 0 });
+        const ns = { ...sets, [w]: sets[w] + 1 }; setSets(ns); if (ns[w] < toWin) { setPts({ A: 0, B: 0 }); setTos({ A: 0, B: 0 }); }
     };
     const timeout = (t) => { if (tos[t] >= 2 || over) return; setTos((x) => ({ ...x, [t]: x[t] + 1 })); setTotalTos((n) => n + 1); setActiveTo(t); };
     const reset = async () => {
@@ -3555,8 +3652,8 @@ function VcTeamsPanel({ teams, history, programs, sections, myUserId, onSave, on
         React.createElement("div", { className: "vc-team-grid" }, teams.map((t) => {
             const sx = vcSectionOf(sections, t.sport || "volley");
             const np = (t.players || []).length, ob = t.objectives || [], od = ob.filter((o) => o.done).length;
-            const nh = history.filter((h) => h.teamId === t.id).length;
-            const last = history.filter((h) => h.teamId === t.id).reduce((a, h) => Math.max(a, h.date || 0), 0);
+            const th = history.filter((h) => h.teamId === t.id); const nh = th.filter((h) => !h.matchData).length; const nm = th.length - nh;
+            const last = th.reduce((a, h) => Math.max(a, h.date || 0), 0);
             return React.createElement("button", { key: t.id, type: "button", className: "vc-card vc-team-card", onClick: () => setOpenId(t.id) },
                 React.createElement("span", { className: "vc-team-ava", style: { background: sx.color } }, vcInitials(t.name)),
                 React.createElement("span", { className: "vc-row-main" },
@@ -3564,10 +3661,416 @@ function VcTeamsPanel({ teams, history, programs, sections, myUserId, onSave, on
                     React.createElement("span", { className: "vc-row-sub" }, vcSectionLabel(sx) + " · " + vcPlural(np, "joueur")),
                     React.createElement("span", { className: "vc-team-stats" },
                         ob.length > 0 && React.createElement("span", { className: od === ob.length ? "is-ok" : "" }, React.createElement(Icon, { name: "check", size: 12 }), od + "/" + ob.length + " objectifs"),
-                        React.createElement("span", null, React.createElement(Icon, { name: "history", size: 12 }), nh ? vcPlural(nh, "séance") + " · dernière le " + new Date(last).toLocaleDateString("fr-FR", { day: "numeric", month: "short" }) : "Aucune séance"))),
+                        React.createElement("span", null, React.createElement(Icon, { name: "history", size: 12 }), th.length ? [nh ? vcPlural(nh, "séance") : null, nm ? vcPlural(nm, "match", "matchs") : null].filter(Boolean).join(" · ") + " · dernière le " + new Date(last).toLocaleDateString("fr-FR", { day: "numeric", month: "short" }) : "Aucune séance"))),
                 React.createElement(Icon, { name: "chevron", size: 16, style: { color: "var(--hint)", flex: "none" } }));
         })),
         formEl);
+}
+
+
+// ─── 3.8.0 : FENÊTRES REFAITES (note, partage, impression, export, mode, programme) ───
+
+// Case à cocher en ligne (titre + sous-titre)
+function VcOpt({ checked, onChange, label, sub }) {
+    return React.createElement("label", { className: "vc-opt" + (checked ? " is-on" : "") },
+        React.createElement("input", { type: "checkbox", className: "vc-sr", checked: !!checked, onChange: () => onChange(!checked) }),
+        React.createElement("span", { className: "vc-opt-box", "aria-hidden": "true" }, checked && React.createElement(Icon, { name: "check", size: 13, stroke: 3 })),
+        React.createElement("span", { className: "vc-opt-txt" }, React.createElement("b", null, label), sub && React.createElement("span", null, sub)));
+}
+
+// Dialogue de choix (2 à 3 options)
+function VcChoiceDialog({ title, text, options, onClose }) {
+    return React.createElement(VcSheet, { title, onClose },
+        text && React.createElement("p", { className: "vc-fl-hint" }, text),
+        React.createElement("div", { className: "vc-choices" }, options.map((o, i) => React.createElement("button", { key: i, type: "button", className: "vc-choice" + (o.primary ? " is-primary" : ""), onClick: o.onClick },
+            React.createElement("span", { className: "vc-choice-ic" }, React.createElement(Icon, { name: o.icon || "chevron", size: 18 })),
+            React.createElement("span", { className: "vc-choice-txt" }, React.createElement("b", null, o.label), o.sub && React.createElement("span", null, o.sub)),
+            React.createElement(Icon, { name: "chevron", size: 16, style: { color: "var(--hint)", flex: "none" } })))));
+}
+
+function TemplateChoiceModal({ tpl, onNewSession, onPickExisting, onClose }) {
+    return React.createElement(VcChoiceDialog, { title: "« " + tpl.name + " »", text: "Que voulez-vous faire avec ce modèle ?", onClose, options: [
+        { icon: "plus", label: "Créer une nouvelle séance", sub: "Une séance à part, à partir du modèle", onClick: onNewSession, primary: true },
+        { icon: "sessions", label: "Ajouter à une séance existante", sub: "Ses exercices s'ajoutent à la fin", onClick: onPickExisting },
+    ] });
+}
+
+function KeepConfigModal({ oldItem, newEx, onChoice, onClose }) {
+    return React.createElement(VcChoiceDialog, { title: newEx.titre || newEx.name, text: "Séries, répétitions, durée et repos étaient réglés sur « " + (oldItem.titre || oldItem.name) + " ». Que faire ?", onClose, options: [
+        { icon: "check", label: "Garder mes réglages", sub: "Les mêmes séries, répétitions et repos", onClick: () => onChoice(true), primary: true },
+        { icon: "reset", label: "Reprendre le dosage conseillé", sub: "Celui de la fiche du nouvel exercice", onClick: () => onChoice(false) },
+    ] });
+}
+
+function TemplatePickSessionModal({ tpl, sessions, onPick, onClose }) {
+    return React.createElement(VcSheet, { title: "Ajouter à quelle séance ?", sub: "Les exercices de « " + tpl.name + " » seront ajoutés à la fin.", onClose },
+        !sessions.length ? React.createElement("p", { className: "vc-fl-hint" }, "Aucune séance existante pour le moment.")
+            : React.createElement("ul", { className: "vc-rows vc-rows--boxed" }, sessions.map((s) => React.createElement("li", { key: s.id },
+                React.createElement("button", { type: "button", className: "vc-row vc-row--btn", onClick: () => onPick(s.id) },
+                    React.createElement("span", { className: "vc-row-main" },
+                        React.createElement("span", { className: "vc-row-title" }, s.name || "Sans nom"),
+                        React.createElement("span", { className: "vc-row-sub" }, vcPlural((s.items || []).length, "exercice"))),
+                    React.createElement(Icon, { name: "chevron", size: 16, style: { color: "var(--hint)", flex: "none" } }))))));
+}
+
+function ReplaceExerciseModal({ oldItem, initialSection, DB, customExercises, sections, onPick, onClose }) {
+    const [section, setSection] = useState(initialSection || sections[0].k);
+    const db = DB[section] || [];
+    const dummySessIds = useMemo(() => new Set(), []);
+    const isInsert = !oldItem;
+    return React.createElement(VcSheet, { wide: true, title: isInsert ? "Ajouter un exercice" : "Remplacer l'exercice", sub: isInsert ? null : (oldItem.titre || oldItem.name), onClose },
+        React.createElement("div", { className: "vc-chips vc-chips--sm vc-replace-secs", role: "radiogroup", "aria-label": "Discipline" },
+            sections.map((s) => React.createElement("button", { key: s.k, type: "button", role: "radio", "aria-checked": section === s.k, className: "vc-chip" + (section === s.k ? " is-active" : ""), onClick: () => setSection(s.k) },
+                React.createElement("span", { className: "vc-dot", style: { background: s.color } }), vcSectionLabel(s)))),
+        React.createElement("div", { className: "vc-replace-lib" },
+            React.createElement(LibraryPanel, {
+                db, section, sessIds: dummySessIds, customExercises, onSaveCustom: () => { }, hideCreate: true, singlePick: !isInsert,
+                onAdd: (ex) => onPick(ex),
+                onAddEvolution: (ex, ev) => {
+                    if (ev === undefined) onPick(ex);
+                    else onPick({ ...ex, _evolution: ev, _evolutionLabel: `Év. ${ev.numero} — ${ev.titre}`, id: `${ex.id}_ev${ev.numero}` });
+                },
+            })));
+}
+
+// ── Note de séance (format de données inchangé) ──
+const VC_ETATS = ["😴 Fatigué", "😐 Neutre", "💪 Motivé", "🔥 En feu"];
+function SessionNoteModal({ session, teamId, teams, onSave, onClose }) {
+    const team = teams.find((t) => t.id === teamId) || null;
+    const [note, setNote] = useState(() => ({ etat_groupe: "", positifs: "", negatifs: "", libre: "", presence: {}, ...(session?.note || {}) }));
+    const players = team?.players || [];
+    const set = (k, v) => setNote((n) => ({ ...n, [k]: v }));
+    const setPresence = (pid, st) => setNote((n) => ({ ...n, presence: { ...n.presence, [pid]: st } }));
+    const pres = Object.values(note.presence || {});
+    const cnt = (k) => pres.filter((v) => v === k).length;
+    const PRES = [["present", "Présent"], ["retard", "Retard"], ["absent", "Absent"]];
+    return React.createElement(VcSheet, { title: "Note de séance", sub: [session?.name, team?.name].filter(Boolean).join(" · "), onClose,
+        footer: React.createElement(React.Fragment, null,
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--md", onClick: onClose }, "Annuler"),
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: () => onSave(note) }, React.createElement(Icon, { name: "check", size: 16 }), "Enregistrer la séance")) },
+        React.createElement("p", { className: "vc-fl-hint" }, "La séance sera enregistrée comme réalisée dans l'historique, avec cette note."),
+        players.length > 0 ? React.createElement("div", { className: "vc-fl" },
+            React.createElement("span", null, "Présences"),
+            React.createElement("div", { className: "vc-pres-bar" },
+                React.createElement("span", null, cnt("present") + " présent" + (cnt("present") > 1 ? "s" : "") + " · " + cnt("retard") + " en retard · " + cnt("absent") + " absent" + (cnt("absent") > 1 ? "s" : "") + (pres.length < players.length ? " · " + (players.length - pres.filter(Boolean).length) + " non renseigné" + (players.length - pres.filter(Boolean).length > 1 ? "s" : "") : "")),
+                React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--sm", onClick: () => setNote((n) => ({ ...n, presence: Object.fromEntries(players.map((p) => [p.id, n.presence?.[p.id] || "present"])) })) }, "Tous présents")),
+            React.createElement("ul", { className: "vc-rows vc-rows--boxed" }, players.map((p) => {
+                const st = note.presence?.[p.id] || null;
+                return React.createElement("li", { key: p.id, className: "vc-row vc-pres-row" },
+                    React.createElement("span", { className: "vc-row-main" }, React.createElement("span", { className: "vc-row-title" }, p.name), p.poste && React.createElement("span", { className: "vc-row-sub" }, p.poste)),
+                    React.createElement("div", { className: "vc-pres-seg", role: "radiogroup", "aria-label": "Présence de " + p.name },
+                        PRES.map(([k, l]) => React.createElement("button", { key: k, type: "button", role: "radio", "aria-checked": st === k, className: "is-" + k + (st === k ? " is-on" : ""), onClick: () => setPresence(p.id, st === k ? null : k) }, l))));
+            })))
+            : React.createElement("div", { className: "vc-note-box" }, team ? "Aucun joueur dans « " + team.name + " » : ajoutez l'effectif dans la fiche de l'équipe pour noter les présences." : "Associez la séance à une équipe (en-tête de la séance) pour noter les présences."),
+        React.createElement("div", { className: "vc-fl" }, React.createElement("span", null, "État du groupe"),
+            React.createElement("div", { className: "vc-chips vc-chips--sm" }, VC_ETATS.map((v) => React.createElement("button", { key: v, type: "button", className: "vc-chip" + (note.etat_groupe === v ? " is-active" : ""), "aria-pressed": note.etat_groupe === v, onClick: () => set("etat_groupe", note.etat_groupe === v ? "" : v) }, v)))),
+        React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Ce qui a bien fonctionné"),
+            React.createElement("textarea", { className: "vc-field vc-field--area", rows: 2, value: note.positifs, onChange: (e) => set("positifs", e.target.value) })),
+        React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "À travailler"),
+            React.createElement("textarea", { className: "vc-field vc-field--area", rows: 2, value: note.negatifs, onChange: (e) => set("negatifs", e.target.value) })),
+        React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Notes libres"),
+            React.createElement("textarea", { className: "vc-field vc-field--area", rows: 3, value: note.libre, placeholder: "Observations, blessures, conditions…", onChange: (e) => set("libre", e.target.value) })));
+}
+
+// ── Export joueurs ──
+function PlayersExportModal({ sessions, program, onClose, onConfirm }) {
+    const [opts, setOpts] = useState({ includeDescription: true, includeSteps: true, includeTips: false, includeAdaptations: false, includeVariations: false, includeContraindications: false });
+    const total = sessions.reduce((a, s) => a + (s.items || []).length, 0);
+    const isProgram = sessions.length > 1;
+    const OPTIONS = [
+        ["includeDescription", "Description", "Objectif et contexte de l'exercice"],
+        ["includeSteps", "Étapes d'exécution", "Instructions pas à pas"],
+        ["includeTips", "Conseils", "Astuces et points de vigilance"],
+        ["includeAdaptations", "Adaptations par niveau", "Débutant, intermédiaire, avancé (volley)"],
+        ["includeVariations", "Variantes", "Alternatives à l'exercice"],
+        ["includeContraindications", "Contre-indications", "Précautions médicales"],
+    ];
+    const all = Object.fromEntries(OPTIONS.map(([k]) => [k, true]));
+    const allOn = OPTIONS.every(([k]) => opts[k]);
+    return React.createElement(VcSheet, { title: "Envoyer aux joueurs", sub: (isProgram ? program?.name : sessions[0]?.name) + " · " + vcPlural(total, "exercice"), onClose,
+        footer: React.createElement(React.Fragment, null,
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--md", onClick: onClose }, "Annuler"),
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: () => onConfirm(opts) }, React.createElement(Icon, { name: "download", size: 16 }), "Exporter")) },
+        React.createElement("p", { className: "vc-fl-hint" }, "Le fichier contient toujours le nom des exercices, les séries, répétitions ou durées, les repos et vos notes. Les joueurs l'ouvrent dans l'interface Joueurs, sans connexion."),
+        React.createElement("div", { className: "vc-fl" },
+            React.createElement("div", { className: "vc-fl-row" }, React.createElement("span", null, "À inclure en plus"),
+                React.createElement("button", { type: "button", className: "vc-link-btn", onClick: () => setOpts(allOn ? Object.fromEntries(OPTIONS.map(([k]) => [k, false])) : all) }, allOn ? "Tout décocher" : "Tout cocher")),
+            React.createElement("div", { className: "vc-opts" }, OPTIONS.map(([k, l, s]) => React.createElement(VcOpt, { key: k, checked: opts[k], label: l, sub: s, onChange: (v) => setOpts((o) => ({ ...o, [k]: v })) })))));
+}
+
+// ── Partage (logique inchangée) ──
+function ShareControls({ objectId, table, sharesTable, isShared, onToggleShared, onTargetShared = null, isPublic = null, onTogglePublic = null }) {
+    const [shares, setShares] = useState([]);
+    const [loading, setLoading] = useState(true);
+    const [nameQuery, setNameQuery] = useState("");
+    const [suggestions, setSuggestions] = useState([]);
+    const [searching, setSearching] = useState(false);
+    const [addError, setAddError] = useState(null);
+    const [addLoading, setAddLoading] = useState(false);
+    const idField = { custom_exercises: "exercise_id", templates: "template_id", programs: "program_id", sessions: "session_id" }[table] || "template_id";
+    const loadShares = useCallback(async () => {
+        setLoading(true);
+        try {
+            const { data, error } = await supabaseClient.from(sharesTable).select("shared_with").eq(idField, objectId);
+            if (error) throw error;
+            const rows = data || [];
+            if (rows.length > 0) {
+                const { data: names, error: namesErr } = await supabaseClient.rpc("resolve_coach_names", { p_ids: rows.map((r) => r.shared_with) });
+                if (!namesErr && names) { const byId = Object.fromEntries(names.map((n) => [n.id, n.display_name])); setShares(rows.map((r) => ({ ...r, display_name: byId[r.shared_with] || null }))); }
+                else setShares(rows);
+            } else setShares([]);
+        } catch (err) { console.warn(`Échec du chargement des partages (${sharesTable}) :`, err.message || err); }
+        finally { setLoading(false); }
+    }, [objectId, sharesTable, idField]);
+    useEffect(() => { loadShares(); }, [loadShares]);
+    useEffect(() => {
+        const q = nameQuery.trim();
+        if (q.length < 2) { setSuggestions([]); return; }
+        setSearching(true);
+        const timer = setTimeout(async () => {
+            try { const { data, error } = await supabaseClient.rpc("search_coaches_by_name", { p_query: q }); if (error) throw error; setSuggestions(data || []); }
+            catch (err) { console.warn("Échec de la recherche de coachs :", err.message || err); setSuggestions([]); }
+            finally { setSearching(false); }
+        }, 300);
+        return () => clearTimeout(timer);
+    }, [nameQuery]);
+    const handleAddShare = async (coachId) => {
+        setAddError(null); setAddLoading(true);
+        try {
+            const { error } = await supabaseClient.from(sharesTable).insert({ [idField]: objectId, shared_with: coachId });
+            if (error) { if (error.code === "23505") setAddError("Déjà partagé avec ce coach."); else throw error; return; }
+            setNameQuery(""); setSuggestions([]);
+            await loadShares();
+            if (onTargetShared) await onTargetShared(coachId);
+        } catch (err) { setAddError(err.message || "Une erreur est survenue."); }
+        finally { setAddLoading(false); }
+    };
+    const handleRevoke = async (sw) => {
+        try { const { error } = await supabaseClient.from(sharesTable).delete().eq(idField, objectId).eq("shared_with", sw); if (error) throw error; await loadShares(); }
+        catch (err) { vcToast("Retrait du partage impossible : " + (err.message || "erreur inconnue"), "error"); }
+    };
+    const taken = new Set(shares.map((s) => s.shared_with));
+    const sugg = suggestions.filter((s) => !taken.has(s.id));
+    return React.createElement("div", { className: "vc-share" },
+        React.createElement("div", { className: "vc-opts" },
+            React.createElement(VcOpt, { checked: !!isShared, onChange: (v) => onToggleShared(v), label: "Coachs de mes équipes", sub: "Visible par tout coach qui partage au moins une équipe avec vous" }),
+            onTogglePublic && React.createElement(VcOpt, { checked: !!isPublic, onChange: (v) => onTogglePublic(v), label: "Tous les coachs du club", sub: "Disponible dans la bibliothèque de chaque coach" })),
+        React.createElement("div", { className: "vc-fl" }, React.createElement("span", null, "Partager avec un coach précis"),
+            React.createElement("label", { className: "vc-search" }, React.createElement(Icon, { name: "search", size: 18 }),
+                React.createElement("input", { type: "search", value: nameQuery, placeholder: "Nom du coach (2 lettres minimum)", "aria-label": "Chercher un coach", onChange: (e) => setNameQuery(e.target.value) })),
+            searching && React.createElement("p", { className: "vc-fl-hint" }, "Recherche…"),
+            !searching && sugg.length > 0 && React.createElement("ul", { className: "vc-rows vc-rows--boxed" }, sugg.map((s) => React.createElement("li", { key: s.id, className: "vc-row" },
+                React.createElement("span", { className: "vc-ava vc-ava--ghost" }, vcInitials(s.display_name)),
+                React.createElement("span", { className: "vc-row-main" }, React.createElement("span", { className: "vc-row-title" }, s.display_name)),
+                React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--sm", disabled: addLoading, onClick: () => handleAddShare(s.id) }, "Partager")))),
+            !searching && nameQuery.trim().length >= 2 && sugg.length === 0 && React.createElement("p", { className: "vc-fl-hint" }, "Aucun coach trouvé, ou déjà dans la liste."),
+            addError && React.createElement("p", { className: "vc-fl-hint vc-danger-text" }, addError)),
+        React.createElement("div", { className: "vc-fl" }, React.createElement("span", null, "Partagé avec"),
+            loading ? React.createElement("p", { className: "vc-fl-hint" }, "Chargement…")
+                : shares.length === 0 ? React.createElement("p", { className: "vc-fl-hint" }, "Personne en particulier.")
+                : React.createElement("ul", { className: "vc-rows vc-rows--boxed" }, shares.map((s) => React.createElement("li", { key: s.shared_with, className: "vc-row" },
+                    React.createElement("span", { className: "vc-ava" }, vcInitials(s.display_name || "Coach")),
+                    React.createElement("span", { className: "vc-row-main" }, React.createElement("span", { className: "vc-row-title" }, s.display_name || "Coach")),
+                    React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--sm", onClick: () => handleRevoke(s.shared_with) }, "Retirer"))))));
+}
+function VcShareSheet({ title, onClose, children }) {
+    return React.createElement(VcSheet, { title: "Partager", sub: title, onClose,
+        footer: React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: onClose }, "Terminé") }, children);
+}
+
+// ── Mode de la séance : simultané, rotation, circuits (données inchangées) ──
+function MultiPosteSetupModal({ session, teams, onSave, onClose }) {
+    const POSTE_COLORS = ["#C8102E", "#7C3AED", "#3B82F6", "#10B981", "#F97316", "#EC4899", "#F59E0B", "#6366F1"];
+    const makeCol = (label, idx) => ({ id: "col_" + generateId(), label, color: POSTE_COLORS[idx % POSTE_COLORS.length], postes: [] });
+    const DEFAULT_LABELS = ["Groupe A", "Groupe B", "Groupe C", "Groupe D", "Groupe E", "Groupe F", "Groupe G", "Groupe H"];
+    const isActive = session.columns?.length > 0 || session.circuits?.length > 0;
+    const [mode, setMode] = useState(isActive ? (session.multiMode || (session.circuits?.length ? "circuit" : "simultane")) : "simple");
+    const [rotMin, setRotMin] = useState(session.rotationMinutes || 5);
+    const [rotAuto, setRotAuto] = useState(session.rotationAuto !== false);
+    const [cols, setCols] = useState(session.columns?.length > 0 ? session.columns : [makeCol("Groupe A", 0), makeCol("Groupe B", 1)]);
+    const [circuits, setCircuits] = useState(session.circuits || []);
+    const addCol = () => { if (cols.length < 8) setCols((p) => [...p, makeCol(DEFAULT_LABELS[p.length] || "Groupe " + (p.length + 1), p.length)]); };
+    const removeCol = (id) => { if (cols.length > 2) setCols((p) => p.filter((c) => c.id !== id)); };
+    const renameCol = (id, label) => setCols((p) => p.map((c) => c.id === id ? { ...c, label } : c));
+    const save = () => {
+        if (mode === "simple") { onSave({ multiMode: null, columns: null, rotationMinutes: null, rotationAuto: null, circuits: null, _clearColumnIds: true }); return; }
+        if (mode === "circuit") { onSave({ multiMode: "circuit", columns: null, circuits, _clearColumnIds: true }); return; }
+        onSave({ multiMode: mode, columns: cols, rotationMinutes: rotMin, rotationAuto: rotAuto, circuits: null });
+    };
+    const MODES = [
+        ["simple", "Simple", "Tout le groupe fait les exercices dans l'ordre", "sessions"],
+        ["simultane", "Ateliers simultanés", "Chaque groupe a ses exercices, en même temps", "teams"],
+        ["rotation", "Ateliers en rotation", "Les groupes tournent d'un atelier à l'autre", "reset"],
+        ["circuit", "Circuits", "Des exercices enchaînés sur plusieurs tours", "timer"],
+    ];
+    return React.createElement(VcSheet, { title: "Organisation de la séance", sub: session.name, onClose,
+        footer: React.createElement(React.Fragment, null,
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--md", onClick: onClose }, "Annuler"),
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: save, disabled: mode === "circuit" && circuits.length === 0 }, "Appliquer")) },
+        React.createElement("div", { className: "vc-modes", role: "radiogroup", "aria-label": "Organisation" }, MODES.map(([k, l, s, ic]) => React.createElement("button", { key: k, type: "button", role: "radio", "aria-checked": mode === k, className: "vc-mode-card" + (mode === k ? " is-on" : ""), onClick: () => setMode(k) },
+            React.createElement(Icon, { name: ic, size: 20 }), React.createElement("b", null, l), React.createElement("span", null, s)))),
+        mode === "rotation" && React.createElement("div", { className: "vc-fl" }, React.createElement("span", null, "Rotation"),
+            React.createElement("div", { className: "vc-fl-row" },
+                React.createElement(VcStepper, { label: "Durée par atelier (min)", value: rotMin, min: 1, max: 30, onChange: setRotMin })),
+            React.createElement("div", { className: "vc-opts" }, React.createElement(VcOpt, { checked: rotAuto, onChange: setRotAuto, label: "Rotation automatique", sub: "Alarme et changement d'atelier à la fin du temps. Sinon, vous passez à l'atelier suivant à la main." }))),
+        (mode === "simultane" || mode === "rotation") && React.createElement("div", { className: "vc-fl" },
+            React.createElement("span", null, "Groupes (" + cols.length + "/8)"),
+            React.createElement("ul", { className: "vc-rows vc-rows--boxed" }, cols.map((col) => React.createElement("li", { key: col.id, className: "vc-row" },
+                React.createElement("span", { className: "vc-dot vc-dot--lg", style: { background: col.color } }),
+                React.createElement("input", { className: "vc-field vc-field--inline", value: col.label, "aria-label": "Nom du groupe", onChange: (e) => renameCol(col.id, e.target.value) }),
+                cols.length > 2 && React.createElement("button", { type: "button", className: "vc-icon-btn", "aria-label": "Retirer " + col.label, onClick: () => removeCol(col.id) }, React.createElement(Icon, { name: "close", size: 16 }))))),
+            cols.length < 8 && React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--sm", style: { alignSelf: "flex-start" }, onClick: addCol }, React.createElement(Icon, { name: "plus", size: 14 }), "Ajouter un groupe"),
+            React.createElement("p", { className: "vc-fl-hint" }, "Ensuite, dans la séance, choisissez pour chaque exercice le ou les groupes qui le font.")),
+        mode === "circuit" && React.createElement(CircuitsBuilder, { circuits, onChange: setCircuits }));
+}
+
+function CircuitsBuilder({ circuits, onChange }) {
+    const add = () => {
+        const used = circuits.map((c) => c.color);
+        const color = CIRCUIT_COLORS.find((c) => !used.includes(c)) || CIRCUIT_COLORS[circuits.length % CIRCUIT_COLORS.length];
+        onChange([...circuits, { id: "circuit_" + generateId(), label: "Circuit " + (circuits.length + 1), sets: 3, restBetweenRounds: 30, itemIds: [], color }]);
+    };
+    const upd = (id, p) => onChange(circuits.map((c) => c.id === id ? { ...c, ...p } : c));
+    return React.createElement("div", { className: "vc-fl" },
+        React.createElement("span", null, "Circuits (" + circuits.length + ")"),
+        circuits.length === 0 && React.createElement("p", { className: "vc-fl-hint" }, "Créez au moins un circuit."),
+        circuits.length > 0 && React.createElement("ul", { className: "vc-rows vc-rows--boxed" }, circuits.map((c) => React.createElement("li", { key: c.id, className: "vc-row vc-circ-row" },
+            React.createElement("span", { className: "vc-dot vc-dot--lg", style: { background: c.color } }),
+            React.createElement("input", { className: "vc-field vc-field--inline", value: c.label, "aria-label": "Nom du circuit", onChange: (e) => upd(c.id, { label: e.target.value }) }),
+            React.createElement("button", { type: "button", className: "vc-icon-btn", "aria-label": "Supprimer " + c.label, onClick: () => onChange(circuits.filter((x) => x.id !== c.id)) }, React.createElement(Icon, { name: "close", size: 16 })),
+            React.createElement("div", { className: "vc-circ-line" },
+                React.createElement("div", { className: "vc-circ-colors", role: "radiogroup", "aria-label": "Couleur de " + c.label }, CIRCUIT_COLORS.slice(0, 6).map((col) => React.createElement("button", { key: col, type: "button", role: "radio", "aria-checked": c.color === col, "aria-label": "Couleur", className: c.color === col ? "is-on" : "", style: { background: col }, onClick: () => upd(c.id, { color: col }) }))),
+                React.createElement("span", { className: "vc-row-sub" }, vcPlural((c.itemIds || []).length, "exercice")))))),
+        React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--sm", style: { alignSelf: "flex-start" }, onClick: add }, React.createElement(Icon, { name: "plus", size: 14 }), "Créer un circuit"),
+        React.createElement("p", { className: "vc-fl-hint" }, "Les séries et le repos entre les tours se règlent dans la séance, sur chaque circuit. Pour y mettre un exercice, utilisez le bouton circuit de sa carte."));
+}
+
+// ── Formulaire de programme ──
+function VcProgramForm({ form, setForm, sessions, teams, sections, isNew, onSave, onClose }) {
+    const team = (teams || []).find((t) => t.id === form.teamId);
+    const [q, setQ] = useState("");
+    const ids = form.sessionIds || [];
+    const sched = (sid) => (form.schedule || []).find((s) => s.sessId === sid) || {};
+    const updSched = (sid, k, v) => setForm((f) => { const sc = [...(f.schedule || [])]; const i = sc.findIndex((s) => s.sessId === sid); if (i >= 0) sc[i] = { ...sc[i], [k]: v }; else sc.push({ sessId: sid, [k]: v }); return { ...f, schedule: sc }; });
+    const addS = (sid) => setForm((f) => ({ ...f, sessionIds: [...(f.sessionIds || []), sid] }));
+    const removeOne = (sid) => setForm((f) => { const i = f.sessionIds.lastIndexOf(sid); return i < 0 ? f : { ...f, sessionIds: f.sessionIds.filter((_, j) => j !== i) }; });
+    const removeAll = (sid) => setForm((f) => ({ ...f, sessionIds: f.sessionIds.filter((x) => x !== sid) }));
+    const set = (k, v) => setForm((f) => ({ ...f, [k]: v }));
+    const ql = q.trim().toLowerCase();
+    const list = sessions.filter((s) => !ql || (s.name || "").toLowerCase().includes(ql));
+    const included = sessions.filter((s) => ids.includes(s.id));
+    return React.createElement(VcSheet, { wide: true, title: isNew ? "Nouveau programme" : "Modifier le programme", onClose,
+        footer: React.createElement(React.Fragment, null,
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--md", onClick: onClose }, "Annuler"),
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", disabled: !(form.name || "").trim(), onClick: onSave }, isNew ? "Créer le programme" : "Enregistrer")) },
+        React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Nom du programme"),
+            React.createElement("input", { className: "vc-field", value: form.name || "", maxLength: 80, onChange: (e) => set("name", e.target.value) })),
+        React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Objectif ou description"),
+            React.createElement("input", { className: "vc-field", value: form.description || "", placeholder: "Préparation d'avant-saison, retour de blessure…", onChange: (e) => set("description", e.target.value) })),
+        React.createElement("div", { className: "vc-form-grid" },
+            React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Équipe"),
+                React.createElement("select", { className: "vc-select", value: form.teamId || "", onChange: (e) => setForm((f) => ({ ...f, teamId: e.target.value, playerId: "" })) },
+                    React.createElement("option", { value: "" }, "Aucune équipe"), (teams || []).map((t) => React.createElement("option", { key: t.id, value: t.id }, t.name)))),
+            team && React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Pour un joueur"),
+                React.createElement("select", { className: "vc-select", value: form.playerId || "", onChange: (e) => set("playerId", e.target.value) },
+                    React.createElement("option", { value: "" }, "Toute l'équipe"), (team.players || []).map((p) => React.createElement("option", { key: p.id, value: p.id }, p.name)))),
+            React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Durée (semaines)"),
+                React.createElement("input", { className: "vc-field", type: "number", inputMode: "numeric", min: 1, max: 52, value: form.durationWeeks || "", placeholder: "8", onChange: (e) => set("durationWeeks", e.target.value) })),
+            React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Séances par semaine"),
+                React.createElement("input", { className: "vc-field", type: "number", inputMode: "numeric", min: 1, max: 14, value: form.sessionsPerWeek || "", placeholder: "3", onChange: (e) => set("sessionsPerWeek", e.target.value) })),
+            React.createElement("label", { className: "vc-fl" }, React.createElement("span", null, "Coach affiché"),
+                React.createElement("input", { className: "vc-field", value: form.coach_name || "", placeholder: "Facultatif", onChange: (e) => set("coach_name", e.target.value) }))),
+        form.durationWeeks && form.sessionsPerWeek && React.createElement("p", { className: "vc-fl-hint" }, "Avec une durée et un nombre de séances par semaine, le programme s'affiche en calendrier : vous placerez les séances semaine par semaine depuis la liste des programmes."),
+        React.createElement("div", { className: "vc-fl" },
+            React.createElement("span", null, "Séances du programme (" + ids.length + ")"),
+            included.length > 0 && React.createElement("ul", { className: "vc-rows vc-rows--boxed" }, included.map((s) => {
+                const n = ids.filter((x) => x === s.id).length; const sc = sched(s.id); const sx = vcSectionOf(sections, s.section || "volley");
+                return React.createElement("li", { key: s.id, className: "vc-row vc-prog-sess" },
+                    React.createElement("span", { className: "vc-dot vc-dot--lg", style: { background: sx.color } }),
+                    React.createElement("span", { className: "vc-row-main" },
+                        React.createElement("span", { className: "vc-row-title" }, s.name),
+                        React.createElement("span", { className: "vc-row-sub" }, vcSectionLabel(sx) + " · " + vcPlural((s.items || []).length, "exercice")),
+                        React.createElement("div", { className: "vc-prog-sched" },
+                            React.createElement("input", { className: "vc-field vc-field--sm", type: "date", value: sc.date || "", "aria-label": "Date prévue", onChange: (e) => updSched(s.id, "date", e.target.value) }),
+                            React.createElement("input", { className: "vc-field vc-field--sm", value: sc.note || "", placeholder: "Note : focus, objectif…", "aria-label": "Note", onChange: (e) => updSched(s.id, "note", e.target.value) }))),
+                    React.createElement("div", { className: "vc-count", "aria-label": "Nombre de fois dans le programme" },
+                        React.createElement("button", { type: "button", "aria-label": "Une fois de moins", onClick: () => removeOne(s.id) }, "−"),
+                        React.createElement("b", null, n + "×"),
+                        React.createElement("button", { type: "button", "aria-label": "Une fois de plus", onClick: () => addS(s.id) }, "+")),
+                    React.createElement("button", { type: "button", className: "vc-icon-btn", "aria-label": "Retirer " + s.name, onClick: () => removeAll(s.id) }, React.createElement(Icon, { name: "close", size: 16 })));
+            })),
+            sessions.length === 0 ? React.createElement("p", { className: "vc-fl-hint" }, "Aucune séance disponible : créez d'abord des séances.")
+                : React.createElement(React.Fragment, null,
+                    React.createElement("label", { className: "vc-search" }, React.createElement(Icon, { name: "search", size: 18 }),
+                        React.createElement("input", { type: "search", value: q, placeholder: "Ajouter une séance", "aria-label": "Chercher une séance à ajouter", onChange: (e) => setQ(e.target.value) })),
+                    React.createElement("ul", { className: "vc-rows vc-rows--boxed vc-prog-pick" }, list.filter((s) => !ids.includes(s.id)).slice(0, 30).map((s) => React.createElement("li", { key: s.id },
+                        React.createElement("button", { type: "button", className: "vc-row vc-row--btn", onClick: () => addS(s.id) },
+                            React.createElement(Icon, { name: "plus", size: 16, style: { color: "var(--muted)", flex: "none" } }),
+                            React.createElement("span", { className: "vc-row-main" }, React.createElement("span", { className: "vc-row-title" }, s.name),
+                                React.createElement("span", { className: "vc-row-sub" }, vcSectionLabel(vcSectionOf(sections, s.section || "volley")) + " · " + vcPlural((s.items || []).length, "exercice"))))))))));
+}
+
+// ── Boutons « groupe » et « circuit » sur les exercices d'une séance ──
+function ColumnAssignPill({ item, columns, onUpdate }) {
+    const [open, setOpen] = useState(false);
+    const ref = useRef(null);
+    useEffect(() => { const h = (e) => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); }; document.addEventListener("mousedown", h); document.addEventListener("touchstart", h); return () => { document.removeEventListener("mousedown", h); document.removeEventListener("touchstart", h); }; }, []);
+    const ids = item.columnIds || ["all"];
+    const isAll = ids.includes("all") || ids.length === 0;
+    const toggle = (cid) => {
+        let next;
+        if (cid === "all") next = ["all"];
+        else { const cur = ids.filter((x) => x !== "all"); next = cur.includes(cid) ? cur.filter((x) => x !== cid) : [...cur, cid]; if (!next.length) next = ["all"]; }
+        onUpdate({ columnIds: next });
+    };
+    const one = !isAll && ids.length === 1 && columns.find((c) => c.id === ids[0]);
+    const label = isAll ? "Tous les groupes" : one ? one.label : ids.length + " groupes";
+    return React.createElement("div", { ref, className: "vc-pick" },
+        React.createElement("button", { type: "button", className: "vc-pick-btn", "aria-expanded": open, onClick: (e) => { e.stopPropagation(); setOpen((v) => !v); } },
+            React.createElement("span", { className: "vc-dot", style: { background: one ? one.color : "var(--hint)" } }), label, React.createElement(Icon, { name: "chevron", size: 12, style: { transform: "rotate(90deg)" } })),
+        open && React.createElement("div", { className: "vc-pick-menu", role: "menu" },
+            React.createElement("button", { type: "button", role: "menuitemcheckbox", "aria-checked": isAll, onClick: (e) => { e.stopPropagation(); toggle("all"); setOpen(false); } }, React.createElement("span", { className: "vc-dot" }), "Tous les groupes", isAll && React.createElement(Icon, { name: "check", size: 14 })),
+            columns.map((c) => { const on = !isAll && ids.includes(c.id); return React.createElement("button", { key: c.id, type: "button", role: "menuitemcheckbox", "aria-checked": on, onClick: (e) => { e.stopPropagation(); toggle(c.id); } }, React.createElement("span", { className: "vc-dot", style: { background: c.color } }), c.label || c.id, on && React.createElement(Icon, { name: "check", size: 14 })); })));
+}
+function CircuitAssignButton({ item, circuits, onAssign }) {
+    const [open, setOpen] = useState(false);
+    const ref = useRef(null);
+    useEffect(() => { if (!open) return; const h = (e) => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); }; document.addEventListener("mousedown", h); document.addEventListener("touchstart", h); return () => { document.removeEventListener("mousedown", h); document.removeEventListener("touchstart", h); }; }, [open]);
+    const cur = circuits.find((c) => (c.itemIds || []).includes(item.id));
+    return React.createElement("div", { ref, className: "vc-pick" },
+        React.createElement("button", { type: "button", className: "vc-circ-btn" + (cur ? " is-in" : ""), style: cur ? { borderColor: cur.color, color: cur.color } : null, "aria-expanded": open, "aria-label": cur ? "Circuit : " + cur.label + ". Changer" : "Ajouter à un circuit", title: cur ? "Dans le circuit : " + cur.label : "Ajouter à un circuit", onClick: (e) => { e.stopPropagation(); setOpen((o) => !o); } },
+            React.createElement(Icon, { name: "reset", size: 16 })),
+        open && React.createElement("div", { className: "vc-pick-menu", role: "menu", onClick: (e) => e.stopPropagation() },
+            circuits.length === 0 ? React.createElement("p", { className: "vc-fl-hint", style: { padding: "6px 10px" } }, "Aucun circuit : créez-en un depuis l'organisation de la séance.")
+                : React.createElement(React.Fragment, null,
+                    circuits.map((c) => React.createElement("button", { key: c.id, type: "button", role: "menuitemradio", "aria-checked": c.id === cur?.id, onClick: () => { onAssign(c.id === cur?.id ? null : c.id); setOpen(false); } }, React.createElement("span", { className: "vc-dot", style: { background: c.color } }), c.label, c.id === cur?.id && React.createElement(Icon, { name: "check", size: 14 }))),
+                    cur && React.createElement("button", { type: "button", role: "menuitem", onClick: () => { onAssign(null); setOpen(false); } }, React.createElement("span", { className: "vc-dot" }), "Sortir du circuit"))));
+}
+
+// ── Bloc circuit dans la séance (glisser-déposer conservé) ──
+function CircuitCard({ circuit, memberItems, onUpdateCircuit, onRemoveCircuit, onRemoveItemFromCircuit, onDropItem, renderMemberRow }) {
+    const [collapsed, setCollapsed] = useState(false);
+    const [dragOver, setDragOver] = useState(false);
+    const col = circuit.color || "#F0A500";
+    const step = (k, d, min, max, def) => onUpdateCircuit({ [k]: Math.max(min, Math.min(max, (circuit[k] ?? def) + d)) });
+    return React.createElement("section", { className: "vc-circ" + (dragOver ? " is-over" : ""), style: { "--circ": col },
+        onDragOver: (e) => { e.preventDefault(); e.stopPropagation(); e.dataTransfer.dropEffect = "move"; setDragOver(true); },
+        onDragLeave: (e) => { if (!e.currentTarget.contains(e.relatedTarget)) setDragOver(false); },
+        onDrop: (e) => { e.preventDefault(); e.stopPropagation(); setDragOver(false); if (onDropItem) onDropItem(); window._dsi = null; } },
+        React.createElement("header", { className: "vc-circ-head" },
+            React.createElement("button", { type: "button", className: "vc-icon-btn", "aria-expanded": !collapsed, "aria-label": collapsed ? "Déplier le circuit" : "Replier le circuit", onClick: () => setCollapsed((c) => !c) },
+                React.createElement(Icon, { name: "chevron", size: 16, style: { transform: collapsed ? "none" : "rotate(90deg)" } })),
+            React.createElement("span", { className: "vc-dot vc-dot--lg", style: { background: col } }),
+            React.createElement("input", { className: "vc-circ-name", value: circuit.label, "aria-label": "Nom du circuit", onChange: (e) => onUpdateCircuit({ label: e.target.value }) }),
+            React.createElement("span", { className: "vc-circ-count" }, vcPlural(memberItems.length, "exercice")),
+            React.createElement("button", { type: "button", className: "vc-icon-btn", "aria-label": "Supprimer le circuit", onClick: onRemoveCircuit }, React.createElement(Icon, { name: "close", size: 16 }))),
+        React.createElement("div", { className: "vc-circ-set" },
+            React.createElement(VcStepper, { label: "Tours", value: circuit.sets || 3, min: 1, max: 10, onChange: (v) => onUpdateCircuit({ sets: v }) }),
+            React.createElement(VcStepper, { label: "Repos entre tours (s)", value: circuit.restBetweenRounds ?? 30, min: 0, max: 300, step: 5, onChange: (v) => onUpdateCircuit({ restBetweenRounds: v }) })),
+        !collapsed && React.createElement("div", { className: "vc-circ-body" },
+            memberItems.length === 0
+                ? React.createElement("p", { className: "vc-fl-hint vc-circ-empty" }, "Glissez un exercice ici, ou utilisez le bouton circuit à gauche d'un exercice.")
+                : memberItems.map((item, idx) => renderMemberRow(item, idx))));
 }
 
 // ─── ERROR BOUNDARY ───────────────────────────────────────────────────────────
@@ -3697,16 +4200,7 @@ function ExerciseModal({ ex, section, onClose, onAdd, inSession = false, myCusto
                     } }, React.createElement(Icon, { name: "print", size: 16 }), vcIsNative ? "Afficher" : "Générer le PDF"))))));
 }
 
-// ─── FILTER CHIP ──────────────────────────────────────────────────────────────
-function FilterChip({ label, active, onClick }) {
-    return (React.createElement("button", { onClick: onClick, style: {
-            padding: "5px 12px", borderRadius: 99, fontSize: 12, fontWeight: 600,
-            border: active ? `1.5px solid ${C.rouge}` : `1.5px solid ${C.border}`,
-            background: active ? C.rougeLight : C.surface,
-            color: active ? C.rouge : C.muted,
-            cursor: "pointer", whiteSpace: "nowrap", transition: "all 0.15s",
-        } }, label));
-}
+
 // ─── EXERCISE CARD ────────────────────────────────────────────────────────────
 function ExCard({ ex, section, onAdd, onEdit, onDuplicate, inSession, onShowDetail, onAddEvolution: onAddEvolutionProp, singlePick }) {
     // Une variante choisie arrive avec ses muscles, son dosage et « ce qui change » (base jamais modifiée).
@@ -3857,48 +4351,9 @@ function ExCard({ ex, section, onAdd, onEdit, onDuplicate, inSession, onShowDeta
                     React.createElement(ClubBtn, { onClick: addAllVars, variant: "ghost", size: "sm" }, "Tout ajouter")))))));
 }
 // ─── LIBRARY PANEL ────────────────────────────────────────────────────────────
-function ReplaceExerciseModal({ oldItem, initialSection, DB, customExercises, sections, onPick, onClose }) {
-    const [section, setSection] = useState(initialSection || sections[0].k);
-    const db = DB[section] || [];
-    const dummySessIds = useMemo(() => new Set(), []);
-    const isInsert = !oldItem;
-    return React.createElement('div', { style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2000, display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '20px 12px', overflowY: 'auto' }, onClick: onClose },
-        React.createElement('div', { style: { background: C.surface, borderRadius: 14, width: '100%', maxWidth: 700, maxHeight: '90vh', display: 'flex', flexDirection: 'column', overflow: 'hidden' }, onClick: (e) => e.stopPropagation() },
-            React.createElement('div', { style: { background: C.noir, padding: '14px 18px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 } },
-                React.createElement('div', null,
-                    React.createElement('div', { style: { color: '#fff', fontWeight: 700, fontSize: 15 } }, isInsert ? '+ Ajouter un exercice' : '\u21c6 Remplacer'),
-                    !isInsert && React.createElement('div', { style: { color: C.or, fontSize: 12, marginTop: 2 } }, oldItem.titre || oldItem.name)),
-                React.createElement('button', { onClick: onClose, style: { background: 'rgba(255,255,255,0.15)', border: 'none', color: '#fff', borderRadius: 7, width: 30, height: 30, cursor: 'pointer', fontSize: 15 } }, '\u2715')),
-            React.createElement('div', { style: { display: 'flex', gap: 5, flexWrap: 'wrap', padding: '10px 14px', borderBottom: `1px solid ${C.border}`, flexShrink: 0 } },
-                sections.map((s) => React.createElement(FilterChip, { key: s.k, label: s.l, active: section === s.k, onClick: () => setSection(s.k) }))),
-            React.createElement('div', { style: { padding: '12px 14px', overflowY: 'auto', flex: 1, minHeight: 0 } },
-                React.createElement(LibraryPanel, {
-                    db: db, section: section, sessIds: dummySessIds,
-                    customExercises: customExercises, onSaveCustom: () => {}, hideCreate: true, singlePick: !isInsert,
-                    onAdd: (ex) => onPick(ex),
-                    onAddEvolution: (ex, ev) => {
-                        if (ev === undefined) {
-                            // Item déjà entièrement construit (variante, ou base explicite depuis le panneau singlePick).
-                            onPick(ex);
-                        }
-                        else {
-                            // Vraie évolution volley : construire l'item final avec son label, comme le fait addSelectedEvos.
-                            onPick({ ...ex, _evolution: ev, _evolutionLabel: `Év. ${ev.numero} — ${ev.titre}`, id: `${ex.id}_ev${ev.numero}` });
-                        }
-                    },
-                }))));
-}
 
-function KeepConfigModal({ oldItem, newEx, onChoice, onClose }) {
-    return React.createElement('div', { style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2100, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 }, onClick: onClose },
-        React.createElement('div', { style: { background: C.surface, borderRadius: 14, padding: 22, maxWidth: 380, width: '100%' }, onClick: (e) => e.stopPropagation() },
-            React.createElement('div', { style: { fontWeight: 700, fontSize: 15, color: C.text, marginBottom: 4 } }, (newEx.titre || newEx.name)),
-            React.createElement('div', { style: { fontSize: 13, color: C.muted, marginBottom: 18 } }, `S\u00E9ries, r\u00E9p\u00E9titions, dur\u00E9e et repos \u00E9taient d\u00E9j\u00E0 r\u00E9gl\u00E9s sur \u00AB ${oldItem.titre || oldItem.name} \u00BB. Que faire\u00A0?`),
-            React.createElement('div', { style: { display: 'flex', flexDirection: 'column', gap: 8 } },
-                React.createElement(ClubBtn, { onClick: () => onChoice(true), variant: 'primary' }, '\uD83D\uDCCB Garder les valeurs actuelles'),
-                React.createElement(ClubBtn, { onClick: () => onChoice(false), variant: 'ghost' }, '\u21BA R\u00E9initialiser aux valeurs par d\u00E9faut')),
-            React.createElement('button', { onClick: onClose, style: { marginTop: 14, width: '100%', background: 'none', border: 'none', color: C.muted, cursor: 'pointer', fontSize: 12, padding: 6 } }, 'Annuler')));
-}
+
+
 
 function LibraryPanel({ db, section, sessIds, onAdd, onAddEvolution, customExercises, onSaveCustom, hideCreate, singlePick }) {
     const [catFilter, setCatFilter] = useState("tous");
@@ -4317,7 +4772,7 @@ function SessionPreviewModal({ session, onClose, onShowExercise, onLaunch }) {
                 }))));
 }
 
-function ProgramBuilder({ sessions, programs, teams, onSave, onDelete, onExport, onLaunch, onShowExercise, onCascadeShareIsShared, onCascadeShareTargeted, openNewSignal, onOpenNewConsumed }) {
+function ProgramBuilder({ sections, sessions, programs, teams, onSave, onDelete, onExport, onLaunch, onShowExercise, onCascadeShareIsShared, onCascadeShareTargeted, openNewSignal, onOpenNewConsumed }) {
     const isMobile = useIsMobile();
     const [collapsedProgs, setCollapsedProgs] = useState({});
     const toggleCollapse = (pid) => setCollapsedProgs(p => ({ ...p, [pid]: !p[pid] }));
@@ -4376,23 +4831,7 @@ function ProgramBuilder({ sessions, programs, teams, onSave, onDelete, onExport,
     };
     const getSchedule = (sessId) => form.schedule?.find((s) => s.sessId === sessId) || {};
     const editing = showNew || editId;
-    return (React.createElement("div", null, React.createElement("div", { className: "vc-progs-head" }, React.createElement("h2", null, "Programmes d'entraînement"), React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: startNew }, React.createElement(Icon, { name: "plus", size: 16 }), "Nouveau programme")), editing && (React.createElement("div", { style: { background: C.surface, border: `2px solid ${C.or}`, borderRadius: 12, padding: 16, marginBottom: 14 } }, React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, marginBottom: 12 } }, React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 3, fontSize: 12, color: C.muted } }, "Nom du programme", React.createElement("input", { value: form.name, onChange: (e) => setForm((f) => ({ ...f, name: e.target.value })), style: { padding: "8px 12px", border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13 } })), React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 3, fontSize: 12, color: C.muted } }, "Nom du coach (optionnel)", React.createElement("input", { value: form.coach_name || "", onChange: (e) => setForm((f) => ({ ...f, coach_name: e.target.value })), style: { padding: "8px 12px", border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13 }, placeholder: "Nom du coach..." })), React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 3, fontSize: 12, color: C.muted } }, "\u00C9quipe (optionnel)", React.createElement("select", { value: form.teamId || "", onChange: (e) => setForm((f) => ({ ...f, teamId: e.target.value, playerId: "" })), style: { padding: "8px 12px", border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13, cursor: "pointer" } }, React.createElement("option", { value: "" }, "\u2014 Aucune \u00E9quipe \u2014"), (teams || []).map(t => React.createElement("option", { key: t.id, value: t.id }, t.name)))), form.teamId && (React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 3, fontSize: 12, color: C.muted } }, "Joueur (programme personnel, optionnel)", React.createElement("select", { value: form.playerId || "", onChange: (e) => setForm((f) => ({ ...f, playerId: e.target.value })), style: { padding: "8px 12px", border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13, cursor: "pointer" } }, React.createElement("option", { value: "" }, "\u2014 Programme d'\u00E9quipe \u2014"), ((teams || []).find(t => t.id === form.teamId)?.players || []).map(p => React.createElement("option", { key: p.id, value: p.id }, "\uD83D\uDC64 ", p.name))))), React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 3, fontSize: 12, color: C.muted } }, "Description (optionnel)", React.createElement("input", { value: form.description, onChange: (e) => setForm((f) => ({ ...f, description: e.target.value })), style: { padding: "8px 12px", border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13 }, placeholder: "Objectif, dur\u00E9e totale..." })), React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10 } }, React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 3, fontSize: 12, color: C.muted } }, "Dur\u00E9e (semaines)", React.createElement("input", { type: "number", min: 1, max: 52, value: form.durationWeeks || "", onChange: e => setForm(f => ({ ...f, durationWeeks: e.target.value })), style: { padding: "8px 12px", border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13 }, placeholder: "ex: 8" })), React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 3, fontSize: 12, color: C.muted } }, "S\u00E9ances / semaine", React.createElement("input", { type: "number", min: 1, max: 14, value: form.sessionsPerWeek || "", onChange: e => setForm(f => ({ ...f, sessionsPerWeek: e.target.value })), style: { padding: "8px 12px", border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13 }, placeholder: "ex: 3" })))), React.createElement(SectionLabel, null, "S\u00E9ances incluses (", form.sessionIds.length, ")"), React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 6, marginBottom: 12 } }, sessions.length === 0 && React.createElement("div", { style: { color: C.hint, fontSize: 12 } }, "Aucune s\u00E9ance disponible. Cr\u00E9ez d'abord des s\u00E9ances."), sessions.map((s) => {
-        const count = form.sessionIds.filter(x => x === s.id).length;
-        const included = count > 0;
-        const sched = getSchedule(s.id);
-        return (React.createElement("div", { key: s.id, style: {
-                background: included ? C.rougeLight : C.bg, border: `1.5px solid ${included ? C.rouge : C.border}`,
-                borderRadius: 8, padding: "10px 12px"
-            } }, React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, React.createElement("input", { type: "checkbox", checked: included, onChange: () => toggleSess(s.id), style: { accentColor: C.rouge } }), included && (React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 4 } }, React.createElement("button", { onClick: e => {
-                e.preventDefault();
-                setForm(f => {
-                    const idx = f.sessionIds.lastIndexOf(s.id);
-                    if (idx < 0)
-                        return f;
-                    return { ...f, sessionIds: f.sessionIds.filter((_, i) => i !== idx) };
-                });
-            }, style: { width: 18, height: 18, borderRadius: 4, border: `1px solid ${C.border}`, background: C.surface, cursor: "pointer", fontSize: 13, color: C.rougeText, display: "flex", alignItems: "center", justifyContent: "center" } }, "\u2212"), React.createElement("span", { style: { fontSize: 11, fontWeight: 800, color: C.rougeText, minWidth: 14, textAlign: "center" } }, count, "\u00D7"), React.createElement("button", { onClick: e => { e.preventDefault(); toggleSess(s.id); }, style: { width: 18, height: 18, borderRadius: 4, border: `1px solid ${C.border}`, background: C.surface, cursor: "pointer", fontSize: 13, color: "#10B981", display: "flex", alignItems: "center", justifyContent: "center" } }, "+"))), React.createElement("span", { style: { fontWeight: 600, fontSize: 13 } }, s.name), React.createElement("span", { style: { fontSize: 11, color: C.muted } }, s.items?.length || 0, " ex."), React.createElement("span", { style: { fontSize: 10, color: C.hint, background: C.bg, borderRadius: 4, padding: "1px 6px" } }, s.section)), included && (React.createElement("div", { style: { display: "flex", gap: 10, marginTop: 8, flexWrap: "wrap" } }, React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 2, fontSize: 11, color: C.muted } }, "Date pr\u00E9vue (optionnel)", React.createElement("input", { type: "date", value: sched.date || "", onChange: (e) => updateSchedule(s.id, "date", e.target.value), style: { padding: "4px 8px", border: `1px solid ${C.border}`, borderRadius: 6, fontSize: 12 } })), React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 2, fontSize: 11, color: C.muted } }, "Espacement (jours)", React.createElement("input", { type: "number", min: 1, max: 30, value: sched.gapDays || "", onChange: (e) => updateSchedule(s.id, "gapDays", +e.target.value || null), style: { padding: "4px 8px", border: `1px solid ${C.border}`, borderRadius: 6, fontSize: 12, width: 72 }, placeholder: "ex: 3" })), React.createElement("label", { style: { display: "flex", flexDirection: "column", gap: 2, fontSize: 11, color: C.muted } }, "Note", React.createElement("input", { type: "text", value: sched.note || "", onChange: (e) => updateSchedule(s.id, "note", e.target.value), style: { padding: "4px 8px", border: `1px solid ${C.border}`, borderRadius: 6, fontSize: 12, width: 130 }, placeholder: "Focus, objectif..." }))))));
-    })), React.createElement("div", { style: { display: "flex", gap: 8 } }, React.createElement(ClubBtn, { onClick: save, variant: "primary" }, "\uD83D\uDCBE Enregistrer le programme"), React.createElement(ClubBtn, { onClick: () => { setShowNew(false); setEditId(null); }, variant: "ghost" }, "Annuler")))), programs.length === 0 && !editing && (React.createElement("div", { className: "vc-card vc-empty-card" }, React.createElement(Icon, { name: "programs", size: 32 }), React.createElement("h3", null, "Aucun programme"), React.createElement("p", { style: { margin: 0 } }, "Un programme organise plusieurs séances sur des semaines."), React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: startNew }, React.createElement(Icon, { name: "plus", size: 16 }), "Créer un programme"))), programs.map((prog) => (React.createElement("div", { key: prog.id, className: "vc-prog-card" }, React.createElement(VcProgramHead, { prog, teams, isDone, isMobile, collapsed: !!collapsedProgs[prog.id], onToggle: () => toggleCollapse(prog.id), onEdit: () => startEdit(prog), onShare: () => setShareProgModal(prog), onExportCoach: () => onExport(prog, "coach"), onExportPlayers: () => onExport(prog, "players"), onDelete: () => onDelete(prog.id) }), prog.sessionIds?.length > 0 && !collapsedProgs[prog.id] && (React.createElement("div", { style: { marginTop: 10 } }, prog.durationWeeks && prog.sessionsPerWeek
+    return (React.createElement("div", null, React.createElement("div", { className: "vc-progs-head" }, React.createElement("h2", null, "Programmes d'entraînement"), React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: startNew }, React.createElement(Icon, { name: "plus", size: 16 }), "Nouveau programme")), editing && React.createElement(VcProgramForm, { form, setForm, sessions, teams, sections, isNew: !!showNew, onSave: save, onClose: () => { setShowNew(false); setEditId(null); } }), programs.length === 0 && !editing && (React.createElement("div", { className: "vc-card vc-empty-card" }, React.createElement(Icon, { name: "programs", size: 32 }), React.createElement("h3", null, "Aucun programme"), React.createElement("p", { style: { margin: 0 } }, "Un programme organise plusieurs séances sur des semaines."), React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: startNew }, React.createElement(Icon, { name: "plus", size: 16 }), "Créer un programme"))), programs.map((prog) => (React.createElement("div", { key: prog.id, className: "vc-prog-card" }, React.createElement(VcProgramHead, { prog, teams, isDone, isMobile, collapsed: !!collapsedProgs[prog.id], onToggle: () => toggleCollapse(prog.id), onEdit: () => startEdit(prog), onShare: () => setShareProgModal(prog), onExportCoach: () => onExport(prog, "coach"), onExportPlayers: () => onExport(prog, "players"), onDelete: () => onDelete(prog.id) }), prog.sessionIds?.length > 0 && !collapsedProgs[prog.id] && (React.createElement("div", { style: { marginTop: 10 } }, prog.durationWeeks && prog.sessionsPerWeek
         ? renderWeeklyView(prog, sessions, slotDrag, setSlotDrag, onSave,
         function(sess, k) { onLaunch(sess); },
         function(k) { return isDone(prog, k); },
@@ -4423,18 +4862,7 @@ function ProgramBuilder({ sessions, programs, teams, onSave, onDelete, onExport,
         }))
         : null))))),
     previewSess && React.createElement(SessionPreviewModal, { session: previewSess, onClose: function() { setPreviewSess(null); }, onShowExercise: onShowExercise, onLaunch: onLaunch }),
-    shareProgModal && React.createElement("div", {
-        onClick: () => setShareProgModal(null),
-        style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2500, display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '20px 12px', overflowY: 'auto' }
-    }, React.createElement("div", {
-        onClick: e => e.stopPropagation(),
-        style: { width: '100%', maxWidth: 420, background: C.surface, borderRadius: 14, overflow: 'hidden' }
-    },
-        React.createElement("div", { style: { background: C.noir, padding: '14px 18px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' } },
-            React.createElement("div", { style: { color: '#fff', fontWeight: 700, fontSize: 15 } }, "\uD83D\uDD17 Partager \u2014 ", shareProgModal.name),
-            React.createElement("button", { onClick: () => setShareProgModal(null), style: { background: 'rgba(255,255,255,0.15)', border: 'none', color: '#fff', borderRadius: 7, width: 30, height: 30, cursor: 'pointer', fontSize: 15 } }, "\u2715")),
-        React.createElement("div", { style: { padding: '14px 16px' } },
-            React.createElement(ShareControls, {
+    shareProgModal && React.createElement(VcShareSheet, { title: shareProgModal.name, onClose: () => setShareProgModal(null) }, React.createElement(ShareControls, {
                 objectId: shareProgModal.id, table: "programs", sharesTable: "program_shares",
                 isShared: !!shareProgModal.is_shared,
                 onToggleShared: async (val) => {
@@ -4443,9 +4871,7 @@ function ProgramBuilder({ sessions, programs, teams, onSave, onDelete, onExport,
                     await onCascadeShareIsShared?.(shareProgModal, val);
                 },
                 onTargetShared: (coachId) => onCascadeShareTargeted?.(shareProgModal, coachId),
-            })
-        )
-    ))));
+            }))));
 }
 // ── PresetPanel ──
 function PresetPanel({ type, db, onUse }) {
@@ -4474,37 +4900,7 @@ function PresetPanel({ type, db, onUse }) {
 
 // ─────────────────────────── SESSION NOTE MODAL ───────────────────────────
 // ── SessionNoteModal ──
-function SessionNoteModal({ session, teamId, teams, onSave, onClose }) {
-    const team = teams.find(t => t.id === teamId) || null;
-    const [note, setNote] = useState({
-        etat_groupe: '',
-        positifs: '',
-        negatifs: '',
-        libre: '',
-        presence: {}, // { playerId: 'present' | 'absent' | 'retard' }
-    });
-    useEffect(() => {
-        if (session?.note)
-            setNote({ ...note, ...session.note });
-    }, []);
-    const players = team?.players || [];
-    const setPresence = (pid, status) => setNote(n => ({ ...n, presence: { ...n.presence, [pid]: status } }));
-    const presenceColor = { present: '#10B981', absent: C.rouge, retard: C.or };
-    const presenceLabel = { present: '✓ Présent', absent: '✗ Absent', retard: '⏰ Retard' };
-    return (React.createElement("div", { onClick: onClose, style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2500, display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '20px 12px', overflowY: 'auto' } }, React.createElement("div", { onClick: e => e.stopPropagation(), style: { width: '100%', maxWidth: 560, background: C.surface, borderRadius: 14, overflow: 'hidden' } }, React.createElement("div", { style: { background: C.noir, padding: '14px 18px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' } }, React.createElement("div", null, React.createElement("div", { style: { color: '#fff', fontWeight: 700, fontSize: 15 } }, "\uD83D\uDCDD Note de s\u00E9ance"), React.createElement("div", { style: { color: C.or, fontSize: 12, marginTop: 2 } }, session?.name)), React.createElement("button", { onClick: onClose, style: { background: 'rgba(255,255,255,0.15)', border: 'none', color: '#fff', borderRadius: 7, width: 30, height: 30, cursor: 'pointer', fontSize: 15 } }, "\u2715")), React.createElement("div", { style: { padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 14 } }, React.createElement("label", { style: { display: 'flex', flexDirection: 'column', gap: 5, fontSize: 12, color: C.muted } }, "\uD83C\uDF21\uFE0F \u00C9tat du groupe", React.createElement("div", { style: { display: 'flex', gap: 6 } }, ['😴 Fatigué', '😐 Neutre', '💪 Motivé', '🔥 En feu'].map(v => (React.createElement("button", { key: v, onClick: () => setNote(n => ({ ...n, etat_groupe: v })), style: {
-            flex: 1, padding: '6px 4px', fontSize: 11, fontWeight: 600, cursor: 'pointer',
-            border: `2px solid ${note.etat_groupe === v ? C.rouge : C.border}`,
-            background: note.etat_groupe === v ? C.rougeLight : C.bg, borderRadius: 7, color: note.etat_groupe === v ? C.rouge : C.muted
-        } }, v))))), React.createElement("label", { style: { display: 'flex', flexDirection: 'column', gap: 5, fontSize: 12, color: C.muted } }, "\u2705 Points positifs", React.createElement("textarea", { value: note.positifs, onChange: e => setNote(n => ({ ...n, positifs: e.target.value })), style: { padding: '8px 10px', border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13, minHeight: 60, resize: 'vertical' }, placeholder: "Ce qui a bien fonctionn\u00E9..." })), React.createElement("label", { style: { display: 'flex', flexDirection: 'column', gap: 5, fontSize: 12, color: C.muted } }, "\u26A0\uFE0F Points \u00E0 am\u00E9liorer", React.createElement("textarea", { value: note.negatifs, onChange: e => setNote(n => ({ ...n, negatifs: e.target.value })), style: { padding: '8px 10px', border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13, minHeight: 60, resize: 'vertical' }, placeholder: "Ce qui doit progresser..." })), React.createElement("label", { style: { display: 'flex', flexDirection: 'column', gap: 5, fontSize: 12, color: C.muted } }, "\uD83D\uDCCB Note libre", React.createElement("textarea", { value: note.libre, onChange: e => setNote(n => ({ ...n, libre: e.target.value })), style: { padding: '8px 10px', border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13, minHeight: 70, resize: 'vertical' }, placeholder: "Observations g\u00E9n\u00E9rales, m\u00E9t\u00E9o, anecdotes..." })), players.length > 0 && (React.createElement("div", null, React.createElement("div", { style: { fontSize: 12, color: C.muted, marginBottom: 8, fontWeight: 600 } }, "\uD83D\uDC65 Pr\u00E9sence \u2014 ", team.name), React.createElement("div", { style: { display: 'flex', flexDirection: 'column', gap: 5 } }, players.map(p => {
-        const status = note.presence[p.id] || null;
-        return (React.createElement("div", { key: p.id, style: { display: 'flex', alignItems: 'center', gap: 8, padding: '6px 10px', background: C.bg, borderRadius: 8 } }, React.createElement("span", { style: { flex: 1, fontSize: 13, fontWeight: 600 } }, p.name), p.poste && React.createElement("span", { style: { fontSize: 10, color: C.hint, background: C.surface, borderRadius: 4, padding: '1px 6px' } }, p.poste), ['present', 'absent', 'retard'].map(s => (React.createElement("button", { key: s, onClick: () => setPresence(p.id, status === s ? null : s), style: {
-                padding: '3px 9px', fontSize: 11, fontWeight: 600, cursor: 'pointer', borderRadius: 6,
-                border: `1.5px solid ${status === s ? presenceColor[s] : C.border}`,
-                background: status === s ? presenceColor[s] + '20' : C.surface,
-                color: status === s ? presenceColor[s] : C.muted
-            } }, presenceLabel[s])))));
-    })), React.createElement("div", { style: { fontSize: 11, color: C.muted, marginTop: 6 } }, "\u2713 ", Object.values(note.presence).filter(v => v === 'present').length, " pr\u00E9sents \u00B7 \u2717 ", Object.values(note.presence).filter(v => v === 'absent').length, " absents \u00B7 \u23F0 ", Object.values(note.presence).filter(v => v === 'retard').length, " retards"))), React.createElement("div", { style: { display: 'flex', gap: 8 } }, React.createElement(ClubBtn, { onClick: () => onSave(note), variant: "primary" }, "\uD83D\uDCBE Enregistrer la note"), React.createElement(ClubBtn, { onClick: onClose, variant: "ghost" }, "Annuler"))))));
-}
+
 // ─────────────────────────── TEAMS PANEL ───────────────────────────
 const POSTES_VOLLEY = ['Pointu', 'Central', 'Passeur', 'Libéro', 'Réceptionneur-attaquant', 'Opposé'];
 
@@ -4612,90 +5008,19 @@ function PrintModal({ session, onClose }) {
     </body></html>`;
         vcOpenPrintable(html, "Impression — " + (session?.name || "séance"));
     };
-    return (React.createElement("div", { onClick: onClose, style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2500, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 20 } }, React.createElement("div", { onClick: e => e.stopPropagation(), style: { background: C.surface, borderRadius: 14, overflow: 'hidden', width: '100%', maxWidth: 420 } }, React.createElement("div", { style: { background: C.noir, padding: '14px 18px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' } }, React.createElement("span", { style: { color: '#fff', fontWeight: 700, fontSize: 15 } }, "\uD83D\uDDA8\uFE0F Imprimer la s\u00E9ance"), React.createElement("button", { onClick: onClose, style: { background: 'rgba(255,255,255,0.15)', border: 'none', color: '#fff', borderRadius: 7, width: 30, height: 30, cursor: 'pointer', fontSize: 15 } }, "\u2715")), React.createElement("div", { style: { padding: '16px 18px' } }, React.createElement("p", { style: { fontSize: 13, color: C.muted, marginBottom: 14 } }, "Choisissez les informations \u00E0 inclure en plus de la liste des exercices :"), React.createElement("div", { style: { display: 'flex', flexDirection: 'column', gap: 10 } }, [
-        ['description', '📝 Description de l\'exercice'],
-        ['points_cles', '🔑 Points clés / Étapes d\'exécution'],
-        ['conseils', '💡 Conseils (2 premiers)'],
-        ['adaptations', '🎚️ Adaptations par niveau (Volley)'],
-        ['evolutions', '🔁 Évolutions (Volley)'],
-    ].map(([k, label]) => (React.createElement("label", { key: k, style: { display: 'flex', alignItems: 'center', gap: 10, cursor: 'pointer', padding: '8px 12px', background: opts[k] ? C.rougeLight : C.bg, border: `1.5px solid ${opts[k] ? C.rouge : C.border}`, borderRadius: 8 } }, React.createElement("input", { type: "checkbox", checked: opts[k], onChange: () => toggle(k), style: { accentColor: C.rouge, width: 16, height: 16 } }), React.createElement("span", { style: { fontSize: 13, color: opts[k] ? C.rouge : C.text, fontWeight: opts[k] ? 600 : 400 } }, label))))), React.createElement("div", { style: { display: 'flex', gap: 8, marginTop: 16 } }, React.createElement(ClubBtn, { onClick: doPrint, variant: "primary", size: "lg" }, "\uD83D\uDDA8\uFE0F Imprimer / Enregistrer PDF"), React.createElement(ClubBtn, { onClick: onClose, variant: "ghost" }, "Annuler")), React.createElement("p", { style: { fontSize: 11, color: C.hint, marginTop: 10 } }, "Dans la fen\u00EAtre d'impression, choisissez \"Enregistrer en PDF\" comme destination pour obtenir un fichier PDF.")))));
+    const PRINT_OPTS = [["description", "Description de l'exercice"], ["points_cles", "Points clés et étapes d'exécution"], ["conseils", "Conseils", "Les deux premiers"], ["adaptations", "Adaptations par niveau", "Volley"], ["evolutions", "Évolutions", "Volley"]];
+    return React.createElement(VcSheet, { title: "Imprimer la séance", sub: session.name + " · " + vcPlural((session.items || []).length, "exercice"), onClose,
+        footer: React.createElement(React.Fragment, null,
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--ghost vc-btn--md", onClick: onClose }, "Annuler"),
+            React.createElement("button", { type: "button", className: "vc-btn vc-btn--primary vc-btn--md", onClick: doPrint }, React.createElement(Icon, { name: "print", size: 16 }), "Imprimer ou PDF")) },
+        React.createElement("p", { className: "vc-fl-hint" }, "La fiche contient toujours la liste des exercices avec séries, quantités, repos et notes. Pour un PDF, choisissez « Enregistrer en PDF » comme imprimante."),
+        React.createElement("div", { className: "vc-fl" }, React.createElement("span", null, "À ajouter"),
+            React.createElement("div", { className: "vc-opts" }, PRINT_OPTS.map(([k, l, sub]) => React.createElement(VcOpt, { key: k, checked: opts[k], label: l, sub, onChange: () => toggle(k) })))));
 }
 
 // ─── COLUMN ASSIGN PILL (inline in SessionRow) ───────────────────
 // ── ColumnAssignPill ──
-function ColumnAssignPill({ item, columns, onUpdate }) {
-    const [open, setOpen] = useState(false);
-    const [dropPos, setDropPos] = useState({ top: 0, left: 0, openUp: false });
-    const btnRef = useRef(null);
-    const ref = useRef(null);
-    useEffect(() => {
-        const h = e => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); };
-        document.addEventListener("mousedown", h);
-        document.addEventListener("touchstart", h);
-        return () => { document.removeEventListener("mousedown", h); document.removeEventListener("touchstart", h); };
-    }, []);
-    const assignedIds = item.columnIds || ["all"];
-    const isAll = assignedIds.includes("all") || assignedIds.length === 0;
-    const toggle = (colId) => {
-        let next;
-        if (colId === "all") { next = ["all"]; }
-        else {
-            const current = assignedIds.filter(x => x !== "all");
-            next = current.includes(colId) ? current.filter(x => x !== colId) : [...current, colId];
-            if (next.length === 0) next = ["all"];
-        }
-        onUpdate({ columnIds: next });
-        setOpen(false);
-    };
-    const handleOpen = (e) => {
-        e.stopPropagation();
-        if (btnRef.current) {
-            const rect = btnRef.current.getBoundingClientRect();
-            const dropH = Math.min(columns.length * 44 + 52, 300);
-            const spaceBelow = window.innerHeight - rect.bottom;
-            const openUp = spaceBelow < dropH + 8 && rect.top > dropH + 8;
-            setDropPos({ top: openUp ? rect.top - dropH - 4 : rect.bottom + 4, left: rect.left, openUp });
-        }
-        setOpen(v => !v);
-    };
-    const activeCol = !isAll && columns.find(c => assignedIds.includes(c.id));
-    const label = isAll ? "\uD83D\uDC65 Tous" : assignedIds.length > 1
-        ? assignedIds.length + " groupes"
-        : (activeCol ? activeCol.label : "?");
-    const labelColor = isAll ? C.muted : (activeCol ? activeCol.color : C.rouge);
-    return (React.createElement("div", { ref: ref, style: { position: "relative", flexShrink: 0 } },
-        React.createElement("button", { ref: btnRef, onClick: handleOpen, style: {
-                padding: "2px 8px", fontSize: 11, fontWeight: 700, borderRadius: 99, cursor: "pointer",
-                border: "1.5px solid " + labelColor + "40",
-                background: isAll ? C.bg : labelColor + "15",
-                color: labelColor, whiteSpace: "nowrap"
-            } }, label, " \u25BE"),
-        open && React.createElement("div", { style: {
-                position: "fixed", top: dropPos.top, left: dropPos.left, zIndex: 9999,
-                background: C.surface, border: "1px solid " + C.border, borderRadius: 10,
-                boxShadow: "0 8px 32px rgba(0,0,0,0.25)", minWidth: 180,
-                maxHeight: 300, overflowY: "auto"
-            } },
-            React.createElement("button", { onClick: e => { e.stopPropagation(); toggle("all"); }, style: {
-                    display: "flex", alignItems: "center", gap: 8, width: "100%", padding: "10px 14px",
-                    border: "none", background: isAll ? C.bg : "none", textAlign: "left", cursor: "pointer",
-                    fontSize: 13, fontWeight: isAll ? 700 : 400, color: C.text,
-                    borderBottom: "1px solid " + C.border
-                } }, "\uD83D\uDC65 Tout le monde ", isAll ? "\u2713" : ""),
-            columns.map(function(col) {
-                const active = !isAll && assignedIds.includes(col.id);
-                return React.createElement("button", { key: col.id, onClick: e => { e.stopPropagation(); toggle(col.id); }, style: {
-                        display: "flex", alignItems: "center", gap: 8, width: "100%", padding: "10px 14px",
-                        border: "none", background: active ? col.color + "15" : "none",
-                        textAlign: "left", cursor: "pointer", fontSize: 13,
-                        fontWeight: active ? 700 : 400, color: active ? col.color : C.text,
-                        borderBottom: "1px solid " + C.border
-                    } },
-                    React.createElement("div", { style: { width: 12, height: 12, borderRadius: "50%", background: col.color, flexShrink: 0 } }),
-                    col.label || col.id,
-                    active ? " \u2713" : "");
-            }))));
-}
+
 // ─── MULTI-POSTE SETUP MODAL ─────────────────────────────────────
 // ── MultiPosteSetupModal ──
 // ─── Logique de séquencement d'un circuit ───
@@ -4728,38 +5053,7 @@ function ColumnAssignPill({ item, columns, onUpdate }) {
 // Bloc UI pour construire un ou plusieurs circuits à partir des items de la séance.
 const CIRCUIT_COLORS = ['#F0A500', '#C8102E', '#3B82F6', '#10B981', '#8B5CF6', '#EC4899', '#F97316', '#6366F1'];
 
-function CircuitsBuilder({ circuits, onChange }) {
-    function addCircuit() {
-        const usedColors = circuits.map((c) => c.color);
-        const nextColor = CIRCUIT_COLORS.find((c) => !usedColors.includes(c)) || CIRCUIT_COLORS[circuits.length % CIRCUIT_COLORS.length];
-        onChange([...circuits, { id: 'circuit_' + generateId(), label: 'Circuit ' + (circuits.length + 1), sets: 3, restBetweenRounds: 30, itemIds: [], color: nextColor }]);
-    }
-    function removeCircuit(id) {
-        onChange(circuits.filter((c) => c.id !== id));
-    }
-    function renameCircuit(id, label) {
-        onChange(circuits.map((c) => (c.id === id ? { ...c, label } : c)));
-    }
-    function recolorCircuit(id, color) {
-        onChange(circuits.map((c) => (c.id === id ? { ...c, color } : c)));
-    }
 
-    return React.createElement('div', { style: { display: 'flex', flexDirection: 'column', gap: 12 } },
-        React.createElement('div', { style: { fontSize: 12, color: C.muted } }, 'Cr\u00E9ez et nommez vos circuits ici. L\u2019affectation des exercices se fait ensuite directement dans la construction de la s\u00E9ance (bouton \uD83D\uDD01 sur chaque exercice).'),
-        circuits.map((circuit) => React.createElement('div', { key: circuit.id, style: { display: 'flex', flexDirection: 'column', gap: 8, padding: '10px 10px', background: C.bg, borderRadius: 8, border: '1px solid ' + C.border } },
-            React.createElement('div', { style: { display: 'flex', alignItems: 'center', gap: 8 } },
-                React.createElement('span', { style: { fontSize: 14 } }, '\uD83D\uDD01'),
-                React.createElement('input', { value: circuit.label, onChange: (e) => renameCircuit(circuit.id, e.target.value), style: { flex: 1, border: 'none', background: 'none', fontSize: 13, fontWeight: 600, outline: 'none', color: C.text } }),
-                React.createElement('span', { style: { fontSize: 11, color: C.muted } }, (circuit.itemIds || []).length + ' exercice' + ((circuit.itemIds || []).length > 1 ? 's' : '')),
-                React.createElement('button', { onClick: () => removeCircuit(circuit.id), style: { background: 'none', border: 'none', color: C.hint, cursor: 'pointer', fontSize: 15, padding: '0 2px' } }, '\u2715')),
-            React.createElement('div', { style: { display: 'flex', alignItems: 'center', gap: 6 } },
-                React.createElement('span', { style: { fontSize: 11, color: C.muted, marginRight: 2 } }, 'Couleur'),
-                CIRCUIT_COLORS.map((col) => React.createElement('button', {
-                    key: col, onClick: () => recolorCircuit(circuit.id, col),
-                    style: { width: 22, height: 22, borderRadius: '50%', background: col, border: (circuit.color || CIRCUIT_COLORS[0]) === col ? '2px solid ' + C.text : '2px solid transparent', cursor: 'pointer', boxShadow: (circuit.color || CIRCUIT_COLORS[0]) === col ? '0 0 0 2px ' + C.surface + ' inset' : 'none' }
-                }))))),
-        React.createElement('button', { onClick: addCircuit, style: { padding: '9px', borderRadius: 8, border: '2px dashed ' + C.border, background: 'none', color: C.hint, cursor: 'pointer', fontSize: 13, textAlign: 'center' } }, '+ Cr\u00E9er un circuit'));
-}
 
 
 // Carte visuelle d'un circuit dans la liste de construction de séance.
@@ -4822,130 +5116,14 @@ function expandCircuitsForExecution(items, circuits) {
 
 
 
-function CircuitCard({ circuit, memberItems, onUpdateCircuit, onRemoveCircuit, onRemoveItemFromCircuit, onDropItem, renderMemberRow }) {
-    const [collapsed, setCollapsed] = useState(false);
-    const [dragOver, setDragOver] = useState(false);
-    const circuitColor = circuit.color || C.or;
 
-    return React.createElement('div', {
-        style: { border: '2px solid ' + circuitColor, borderRadius: 12, marginBottom: 10, overflow: 'hidden', background: circuitColor + (dragOver ? '20' : '10'), boxShadow: dragOver ? '0 0 0 3px ' + circuitColor + '40' : 'none' },
-        onDragOver: (e) => { e.preventDefault(); e.stopPropagation(); e.dataTransfer.dropEffect = 'move'; setDragOver(true); },
-        onDragLeave: (e) => { if (!e.currentTarget.contains(e.relatedTarget)) setDragOver(false); },
-        onDrop: (e) => {
-            e.preventDefault();
-            e.stopPropagation();
-            setDragOver(false);
-            if (onDropItem) onDropItem();
-            window._dsi = null;
-        },
-    },
-        React.createElement('div', { style: { background: circuitColor + '22', padding: '10px 14px', display: 'flex', alignItems: 'center', gap: 10 } },
-            React.createElement('button', { onClick: () => setCollapsed((c) => !c), style: { background: 'none', border: 'none', color: circuitColor, cursor: 'pointer', fontSize: 14 } }, collapsed ? '▶' : '▼'),
-            React.createElement('span', { style: { fontSize: 14 } }, '🔁'),
-            React.createElement('input', {
-                value: circuit.label, onChange: (e) => onUpdateCircuit({ label: e.target.value }),
-                style: { flex: 1, border: 'none', background: 'none', fontSize: 14, fontWeight: 700, color: circuitColor, outline: 'none' }
-            }),
-            React.createElement('button', { onClick: onRemoveCircuit, style: { background: 'none', border: 'none', color: C.hint, cursor: 'pointer', fontSize: 15 } }, '✕')),
-
-        React.createElement('div', { style: { padding: '10px 14px', display: 'flex', gap: 16, flexWrap: 'wrap', borderBottom: `1px solid ${C.border}`, background: C.surface } },
-            React.createElement('div', { style: { display: 'flex', alignItems: 'center', gap: 8 } },
-                React.createElement('span', { style: { fontSize: 12, color: C.muted } }, 'Séries du circuit'),
-                React.createElement('button', { onClick: () => onUpdateCircuit({ sets: Math.max(1, (circuit.sets || 3) - 1) }), style: { width: 24, height: 24, borderRadius: 6, border: '1px solid ' + C.border, background: 'none', cursor: 'pointer' } }, '−'),
-                React.createElement('span', { style: { fontWeight: 700, fontSize: 13, minWidth: 20, textAlign: 'center' } }, circuit.sets || 3),
-                React.createElement('button', { onClick: () => onUpdateCircuit({ sets: Math.min(10, (circuit.sets || 3) + 1) }), style: { width: 24, height: 24, borderRadius: 6, border: '1px solid ' + C.border, background: 'none', cursor: 'pointer' } }, '+')),
-            React.createElement('div', { style: { display: 'flex', alignItems: 'center', gap: 8 } },
-                React.createElement('span', { style: { fontSize: 12, color: C.muted } }, 'Repos entre tours'),
-                React.createElement('button', { onClick: () => onUpdateCircuit({ restBetweenRounds: Math.max(0, (circuit.restBetweenRounds || 30) - 5) }), style: { width: 24, height: 24, borderRadius: 6, border: '1px solid ' + C.border, background: 'none', cursor: 'pointer' } }, '−'),
-                React.createElement('span', { style: { fontWeight: 700, fontSize: 13, minWidth: 34, textAlign: 'center' } }, (circuit.restBetweenRounds ?? 30) + 's'),
-                React.createElement('button', { onClick: () => onUpdateCircuit({ restBetweenRounds: Math.min(300, (circuit.restBetweenRounds || 30) + 5) }), style: { width: 24, height: 24, borderRadius: 6, border: '1px solid ' + C.border, background: 'none', cursor: 'pointer' } }, '+'))),
-
-        !collapsed && React.createElement('div', { style: { padding: '8px 14px 12px', minHeight: 40 } },
-            memberItems.length === 0
-                ? React.createElement('div', { style: { fontSize: 12, color: C.hint, textAlign: 'center', padding: '10px 0', border: dragOver ? '2px dashed ' + circuitColor : 'none', borderRadius: 8 } }, 'Glissez un exercice ici, ou utilisez le bouton 🔁 sur une carte d\'exercice pour l\'ajouter à ce circuit.')
-                : memberItems.map((item, idx) => renderMemberRow(item, idx))));
-}
 
 
 // Petit sélecteur pour affecter/retirer un exercice d'un circuit, à placer à côté de la poignée de drag.
-function CircuitAssignButton({ item, circuits, onAssign }) {
-    const [open, setOpen] = useState(false);
-    const currentCircuit = circuits.find((c) => c.itemIds.includes(item.id));
-
-    return React.createElement('div', { style: { position: 'relative', flexShrink: 0 } },
-        React.createElement('button', {
-            onClick: (e) => { e.stopPropagation(); setOpen((o) => !o); },
-            title: currentCircuit ? 'Dans le circuit : ' + currentCircuit.label : 'Ajouter à un circuit',
-            style: { background: 'none', border: 'none', cursor: 'pointer', fontSize: 15, padding: '8px 4px', color: currentCircuit ? C.or : C.hint }
-        }, '🔁'),
-        open && React.createElement('div', {
-            onClick: (e) => e.stopPropagation(),
-            style: { position: 'absolute', top: '100%', left: 0, zIndex: 50, background: C.surface, border: `1px solid ${C.border}`, borderRadius: 8, boxShadow: '0 4px 14px rgba(0,0,0,0.15)', padding: 6, minWidth: 160 }
-        },
-            circuits.length === 0
-                ? React.createElement('div', { style: { fontSize: 11, color: C.hint, padding: '6px 8px' } }, 'Aucun circuit créé. Ouvrez "⚙️ Mode" pour en créer un.')
-                : circuits.map((c) => React.createElement('button', {
-                    key: c.id,
-                    onClick: () => { onAssign(c.id === currentCircuit?.id ? null : c.id); setOpen(false); },
-                    style: { display: 'block', width: '100%', textAlign: 'left', padding: '6px 8px', borderRadius: 6, border: 'none', background: c.id === currentCircuit?.id ? C.or + '20' : 'none', color: c.id === currentCircuit?.id ? C.or : C.text, cursor: 'pointer', fontSize: 12, fontWeight: c.id === currentCircuit?.id ? 700 : 400 }
-                }, c.id === currentCircuit?.id ? '✓ ' : '', c.label))));
-}
 
 
-function MultiPosteSetupModal({ session, teams, onSave, onClose }) {
-    const POSTE_COLORS = ['#C8102E','#7C3AED','#3B82F6','#10B981','#F97316','#EC4899','#F59E0B','#6366F1'];
-    const makeCol = (label, idx) => ({ id: 'col_' + generateId(), label, color: POSTE_COLORS[idx % POSTE_COLORS.length], postes: [] });
-    const DEFAULT_LABELS = ['Groupe A','Groupe B','Groupe C','Groupe D','Groupe E','Groupe F','Groupe G','Groupe H'];
-    const [mode, setMode] = useState(session.multiMode || 'simultane');
-    const [rotMin, setRotMin] = useState(session.rotationMinutes || 5);
-    const [rotAuto, setRotAuto] = useState(session.rotationAuto !== false);
-    const [cols, setCols] = useState(session.columns?.length > 0 ? session.columns : [makeCol('Groupe A',0), makeCol('Groupe B',1)]);
-    const [circuits, setCircuits] = useState(session.circuits || []);
-    const addCol = () => { if (cols.length < 8) setCols(p => [...p, makeCol(DEFAULT_LABELS[p.length] || 'Groupe ' + (p.length+1), p.length)]); };
-    const removeCol = (id) => { if (cols.length > 2) setCols(p => p.filter(c => c.id !== id)); };
-    const renameCol = (id, label) => setCols(p => p.map(c => c.id === id ? { ...c, label } : c));
-    const save = () => {
-        if (mode === 'circuit') { onSave({ multiMode: 'circuit', columns: null, circuits: circuits, _clearColumnIds: true }); return; }
-        onSave({ multiMode: mode, columns: cols, rotationMinutes: rotMin, rotationAuto: rotAuto, circuits: null });
-    };
-    const isActive = session.columns?.length > 0 || session.circuits?.length > 0;
-    const disable = () => onSave({ multiMode: null, columns: null, rotationMinutes: null, rotationAuto: null, circuits: null, _clearColumnIds: true });
-    return (React.createElement("div", { onClick: onClose, style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 3000, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 } },
-        React.createElement("div", { onClick: e => e.stopPropagation(), style: { background: C.surface, borderRadius: 16, width: '100%', maxWidth: 480, maxHeight: '90vh', overflowY: 'auto', boxShadow: '0 20px 60px rgba(0,0,0,0.4)' } },
-            React.createElement("div", { style: { background: C.noir, padding: '14px 18px', borderRadius: '16px 16px 0 0', display: 'flex', justifyContent: 'space-between', alignItems: 'center' } },
-                React.createElement("span", { style: { color: '#fff', fontWeight: 700, fontSize: 15 } }, "\u2699\uFE0F Configuration du mode"),
-                React.createElement("button", { onClick: onClose, style: { background: 'rgba(255,255,255,0.15)', border: 'none', color: '#fff', borderRadius: 6, width: 28, height: 28, cursor: 'pointer', fontSize: 14 } }, "\u2715")),
-            React.createElement("div", { style: { padding: '16px 18px', display: 'flex', flexDirection: 'column', gap: 16 } },
-                React.createElement("div", null,
-                    React.createElement("div", { style: { fontSize: 12, fontWeight: 700, color: C.muted, textTransform: 'uppercase', letterSpacing: 1, marginBottom: 8 } }, "Mode"),
-                    React.createElement("div", { style: { display: 'flex', gap: 8 } },
-                        ["simultane","rotation","circuit"].map(m => React.createElement("button", { key: m, onClick: () => setMode(m), style: { flex: 1, padding: '9px 8px', borderRadius: 8, border: '2px solid ' + (mode===m ? C.rouge : C.border), background: mode===m ? C.rougeLight : C.surface, color: mode===m ? C.rouge : C.muted, fontWeight: mode===m ? 700 : 400, cursor: 'pointer', fontSize: 12 } },
-                            m === 'simultane' ? '\u26A1 Simultan\u00E9' : m === 'rotation' ? '\uD83D\uDD04 Rotation' : '\uD83D\uDD01 Circuits')))),
-                mode === 'rotation' && React.createElement("div", { style: { background: C.bg, borderRadius: 10, padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: 10 } },
-                    React.createElement("div", { style: { display: 'flex', alignItems: 'center', gap: 12 } },
-                        React.createElement("span", { style: { fontSize: 13, color: C.muted, flex: 1 } }, "Dur\u00E9e par poste"),
-                        React.createElement("div", { style: { display: 'flex', alignItems: 'center', gap: 6 } },
-                            React.createElement("button", { onClick: () => setRotMin(m => Math.max(1, m-1)), style: { width: 28, height: 28, borderRadius: 6, border: '1px solid ' + C.border, background: C.surface, cursor: 'pointer', fontSize: 16 } }, "\u2212"),
-                            React.createElement("span", { style: { fontWeight: 700, fontSize: 16, minWidth: 32, textAlign: 'center' } }, rotMin + " min"),
-                            React.createElement("button", { onClick: () => setRotMin(m => Math.min(30, m+1)), style: { width: 28, height: 28, borderRadius: 6, border: '1px solid ' + C.border, background: C.surface, cursor: 'pointer', fontSize: 16 } }, "+"))),
-                    React.createElement("label", { style: { display: 'flex', alignItems: 'center', gap: 10, cursor: 'pointer', fontSize: 13 } },
-                        React.createElement("input", { type: 'checkbox', checked: rotAuto, onChange: e => setRotAuto(e.target.checked), style: { accentColor: C.rouge, width: 16, height: 16 } }),
-                        React.createElement("span", null, "Timer automatique (alarme + rotation)"),
-                        !rotAuto && React.createElement("span", { style: { fontSize: 11, color: C.hint } }, "\u2014 manuel"))),
-                mode !== 'circuit' && React.createElement("div", null,
-                    React.createElement("div", { style: { fontSize: 12, fontWeight: 700, color: C.muted, textTransform: 'uppercase', letterSpacing: 1, marginBottom: 8 } }, "Groupes (" + cols.length + "/8)"),
-                    React.createElement("div", { style: { display: 'flex', flexDirection: 'column', gap: 6 } },
-                        cols.map((col, idx) => React.createElement("div", { key: col.id, style: { display: 'flex', alignItems: 'center', gap: 8, padding: '8px 10px', background: C.bg, borderRadius: 8, border: '1px solid ' + C.border } },
-                            React.createElement("div", { style: { width: 12, height: 12, borderRadius: '50%', background: col.color, flexShrink: 0 } }),
-                            React.createElement("input", { value: col.label, onChange: e => renameCol(col.id, e.target.value), style: { flex: 1, border: 'none', background: 'none', fontSize: 13, fontWeight: 600, outline: 'none', color: C.text } }),
-                            cols.length > 2 && React.createElement("button", { onClick: () => removeCol(col.id), style: { background: 'none', border: 'none', color: C.hint, cursor: 'pointer', fontSize: 15, padding: '0 2px' } }, "\u2715"))),
-                        cols.length < 8 && React.createElement("button", { onClick: addCol, style: { padding: '8px', borderRadius: 8, border: '2px dashed ' + C.border, background: 'none', color: C.hint, cursor: 'pointer', fontSize: 13, textAlign: 'center' } }, "+ Ajouter un groupe"))),
-                mode === 'circuit' && React.createElement(CircuitsBuilder, { circuits: circuits, onChange: setCircuits }),
-                isActive && React.createElement("button", { onClick: disable, style: { padding: '9px', borderRadius: 8, border: '1px solid ' + C.border, background: 'none', color: C.rougeText, cursor: 'pointer', fontSize: 13, fontWeight: 600 } }, "\u2715 D\u00E9sactiver le mode"),
-                React.createElement("div", { style: { display: 'flex', gap: 10 } },
-                    React.createElement("button", { onClick: onClose, style: { flex: 1, padding: '10px', borderRadius: 8, border: '1px solid ' + C.border, background: 'none', color: C.muted, cursor: 'pointer', fontSize: 13 } }, "Annuler"),
-                    React.createElement("button", { onClick: save, style: { flex: 2, padding: '10px', borderRadius: 8, border: 'none', background: C.rouge, color: '#fff', cursor: 'pointer', fontSize: 13, fontWeight: 700 } }, "\u2713 Configurer la s\u00E9ance"))))));
-}
+
+
 
 
 // ─── MULTI-POSTE SESSION VIEW (rendu alterné par blocs) ──────────
@@ -5678,32 +5856,9 @@ function ItemTimer({ item, idx, items, onDone, onClose, compact, size }) {
 
 
 
-function TemplateChoiceModal({ tpl, onNewSession, onPickExisting, onClose }) {
-    return React.createElement('div', { style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2000, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 }, onClick: onClose },
-        React.createElement('div', { style: { background: C.surface, borderRadius: 14, padding: 22, maxWidth: 380, width: '100%' }, onClick: (e) => e.stopPropagation() },
-            React.createElement('div', { style: { fontWeight: 700, fontSize: 15, color: C.text, marginBottom: 4 } }, `\u00AB ${tpl.name} \u00BB`),
-            React.createElement('div', { style: { fontSize: 13, color: C.muted, marginBottom: 18 } }, 'Que veux-tu faire avec ce mod\u00E8le\u00A0?'),
-            React.createElement('div', { style: { display: 'flex', flexDirection: 'column', gap: 8 } },
-                React.createElement(ClubBtn, { onClick: onNewSession, variant: 'primary' }, '\uD83C\uDD95 Cr\u00E9er une nouvelle s\u00E9ance'),
-                React.createElement(ClubBtn, { onClick: onPickExisting, variant: 'ghost' }, '\u2795 Ajouter \u00E0 une s\u00E9ance existante')),
-            React.createElement('button', { onClick: onClose, style: { marginTop: 14, width: '100%', background: 'none', border: 'none', color: C.muted, cursor: 'pointer', fontSize: 12, padding: 6 } }, 'Annuler')));
-}
 
-function TemplatePickSessionModal({ tpl, sessions, onPick, onClose }) {
-    return React.createElement('div', { style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2000, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16 }, onClick: onClose },
-        React.createElement('div', { style: { background: C.surface, borderRadius: 14, padding: 22, maxWidth: 420, width: '100%', maxHeight: '80vh', display: 'flex', flexDirection: 'column' }, onClick: (e) => e.stopPropagation() },
-            React.createElement('div', { style: { fontWeight: 700, fontSize: 15, color: C.text, marginBottom: 4 } }, 'Ajouter \u00E0 quelle s\u00E9ance\u00A0?'),
-            React.createElement('div', { style: { fontSize: 12, color: C.muted, marginBottom: 14 } }, `Les exercices de \u00AB ${tpl.name} \u00BB seront ajout\u00E9s \u00E0 la fin de la s\u00E9ance choisie.`),
-            !sessions.length && React.createElement('div', { style: { textAlign: 'center', padding: '20px 0', color: C.muted, fontSize: 13 } }, 'Aucune s\u00E9ance existante pour le moment.'),
-            React.createElement('div', { style: { overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 6 } },
-                sessions.map((s) => React.createElement('button', {
-                    key: s.id, onClick: () => onPick(s.id),
-                    style: { textAlign: 'left', background: C.bg, border: `1px solid ${C.border}`, borderRadius: 10, padding: '10px 12px', cursor: 'pointer', color: C.text }
-                },
-                    React.createElement('div', { style: { fontWeight: 600, fontSize: 13 } }, s.name || 'Sans nom'),
-                    React.createElement('div', { style: { fontSize: 11, color: C.muted, marginTop: 2 } }, (s.items || []).length, ' exercice', (s.items || []).length > 1 ? 's' : '')))),
-            React.createElement('button', { onClick: onClose, style: { marginTop: 14, width: '100%', background: 'none', border: 'none', color: C.muted, cursor: 'pointer', fontSize: 12, padding: 6 } }, 'Annuler')));
-}
+
+
 
 function TemplatesPanel({ templates, onUse, onDelete, onToggleTemplateShared, sections }) {
     const [expanded, setExpanded] = useState(new Set());
@@ -6881,160 +7036,7 @@ function LaunchSession({ session, allSessions, onClose, onMarkDone }) {
 //   ajoute une ligne dans la table de partage correspondante.
 // table doit être "custom_exercises" ou "templates" ; sharesTable la table de
 // partage ciblé associée ("custom_exercise_shares" / "template_shares").
-function ShareControls({ objectId, table, sharesTable, isShared, onToggleShared, onTargetShared = null, isPublic = null, onTogglePublic = null }) {
-    const [shares, setShares] = useState([]);
-    const [loading, setLoading] = useState(true);
-    const [nameQuery, setNameQuery] = useState("");
-    const [suggestions, setSuggestions] = useState([]);
-    const [searching, setSearching] = useState(false);
-    const [addError, setAddError] = useState(null);
-    const [addLoading, setAddLoading] = useState(false);
-    const idField = {
-        custom_exercises: "exercise_id",
-        templates: "template_id",
-        programs: "program_id",
-        sessions: "session_id",
-    }[table] || "template_id";
 
-    const loadShares = useCallback(async () => {
-        setLoading(true);
-        try {
-            const { data, error } = await supabaseClient
-                .from(sharesTable)
-                .select("shared_with")
-                .eq(idField, objectId);
-            if (error) throw error;
-            const rows = data || [];
-            if (rows.length > 0) {
-                const { data: names, error: namesErr } = await supabaseClient.rpc(
-                    "resolve_coach_names", { p_ids: rows.map((r) => r.shared_with) }
-                );
-                if (!namesErr && names) {
-                    const nameById = Object.fromEntries(names.map((n) => [n.id, n.display_name]));
-                    setShares(rows.map((r) => ({ ...r, display_name: nameById[r.shared_with] || null })));
-                } else {
-                    setShares(rows);
-                }
-            } else {
-                setShares([]);
-            }
-        } catch (err) {
-            console.warn(`Échec du chargement des partages (${sharesTable}) :`, err.message || err);
-        } finally {
-            setLoading(false);
-        }
-    }, [objectId, sharesTable, idField]);
-
-    useEffect(() => { loadShares(); }, [loadShares]);
-
-    // Recherche par nom, debounced pour ne pas spammer l'API à chaque frappe.
-    // display_name n'étant pas unique, on affiche une liste de suggestions
-    // plutôt qu'une résolution directe — le coach choisit le bon résultat.
-    useEffect(() => {
-        const q = nameQuery.trim();
-        if (q.length < 2) { setSuggestions([]); return; }
-        setSearching(true);
-        const timer = setTimeout(async () => {
-            try {
-                const { data, error } = await supabaseClient.rpc("search_coaches_by_name", { p_query: q });
-                if (error) throw error;
-                setSuggestions(data || []);
-            } catch (err) {
-                console.warn("Échec de la recherche de coachs :", err.message || err);
-                setSuggestions([]);
-            } finally {
-                setSearching(false);
-            }
-        }, 300);
-        return () => clearTimeout(timer);
-    }, [nameQuery]);
-
-    const handleAddShare = async (coachId) => {
-        setAddError(null);
-        setAddLoading(true);
-        try {
-            const { error: insertErr } = await supabaseClient
-                .from(sharesTable)
-                .insert({ [idField]: objectId, shared_with: coachId });
-            if (insertErr) {
-                if (insertErr.code === "23505") setAddError("Déjà partagé avec ce coach.");
-                else throw insertErr;
-                return;
-            }
-            setNameQuery("");
-            setSuggestions([]);
-            await loadShares();
-            if (onTargetShared) await onTargetShared(coachId);
-        } catch (err) {
-            setAddError(err.message || "Une erreur est survenue.");
-        } finally {
-            setAddLoading(false);
-        }
-    };
-
-    const handleRevoke = async (sharedWith) => {
-        try {
-            await supabaseClient.from(sharesTable).delete().eq(idField, objectId).eq("shared_with", sharedWith);
-            await loadShares();
-        } catch (err) {
-            console.warn("Échec de la révocation du partage :", err.message || err);
-        }
-    };
-
-    return React.createElement("div", { style: { background: "#1a1a1a", borderRadius: 10, padding: "12px 14px", marginTop: 12 } },
-        React.createElement("div", { style: { fontSize: 11, color: "#888", letterSpacing: 1, textTransform: "uppercase", marginBottom: 8 } }, "Partage"),
-        React.createElement("label", { style: { display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "#fff", cursor: "pointer", marginBottom: 10 } },
-            React.createElement("input", { type: "checkbox", checked: !!isShared, onChange: (e) => onToggleShared(e.target.checked) }),
-            "Visible par tout coach d'une équipe en commun"
-        ),
-        onTogglePublic && React.createElement("label", { style: { display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: isPublic ? "#10B981" : "#fff", cursor: "pointer", marginBottom: 10 } },
-            React.createElement("input", { type: "checkbox", checked: !!isPublic, onChange: (e) => onTogglePublic(e.target.checked) }),
-            "\uD83C\uDF0D Rendre disponible pour tous les coachs"
-        ),
-        React.createElement("div", { style: { position: "relative", marginBottom: 8 } },
-            React.createElement("input", {
-                type: "text", placeholder: "Chercher un coach par nom…", value: nameQuery,
-                onChange: (e) => setNameQuery(e.target.value),
-                style: { width: "100%", padding: "6px 8px", borderRadius: 6, border: "1px solid #444", background: "#111", color: "#fff", fontSize: 13 },
-            }),
-            searching && React.createElement("div", { style: { fontSize: 11, color: "#666", marginTop: 4 } }, "Recherche…"),
-            !searching && suggestions.length > 0 && React.createElement("div", {
-                style: { marginTop: 4, border: "1px solid #333", borderRadius: 6, overflow: "hidden" }
-            },
-                suggestions.map((s) => React.createElement("button", {
-                    key: s.id,
-                    disabled: addLoading,
-                    onClick: () => handleAddShare(s.id),
-                    style: {
-                        display: "block", width: "100%", textAlign: "left", padding: "7px 10px",
-                        background: "#111", border: "none", borderBottom: "1px solid #222",
-                        color: "#fff", fontSize: 13, cursor: addLoading ? "default" : "pointer",
-                    },
-                    onMouseEnter: e => e.currentTarget.style.background = "#1a1a1a",
-                    onMouseLeave: e => e.currentTarget.style.background = "#111",
-                }, s.display_name))
-            ),
-            !searching && nameQuery.trim().length >= 2 && suggestions.length === 0 && React.createElement("div", {
-                style: { fontSize: 11, color: "#666", marginTop: 4 }
-            }, "Aucun coach trouvé.")
-        ),
-        addError && React.createElement("div", { style: { color: C.rougeText, fontSize: 11, marginBottom: 8 } }, addError),
-        loading && React.createElement("div", { style: { color: "#666", fontSize: 12 } }, "Chargement…"),
-        !loading && shares.length === 0 && React.createElement("div", { style: { color: "#666", fontSize: 12 } }, "Pas de partage ciblé."),
-        !loading && shares.length > 0 && React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 4 } },
-            shares.map((s) => React.createElement("div", {
-                key: s.shared_with,
-                style: { display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: 12, color: "#ccc", padding: "4px 0" },
-            },
-                React.createElement("span", null, s.display_name || "Coach"),
-                React.createElement("button", {
-                    onClick: () => handleRevoke(s.shared_with),
-                    style: { background: "none", border: "none", color: C.rougeText, fontSize: 11, cursor: "pointer" },
-                }, "Retirer")
-            ))
-        )
-    );
-}
 
 function NotificationsMenu({ notifications, onMarkRead, onMarkAllRead, onRespondTeamInvite, isMobile }) {
     const [open, setOpen] = useState(false);
@@ -7343,33 +7345,7 @@ function exportPlayersSessionData(session, opts = {}) {
 }
 // ─────────────────────────── PLAYERS EXPORT MODAL ───────────────────────────
 // ── PlayersExportModal ──
-function PlayersExportModal({ sessions, program, onClose, onConfirm }) {
-    // sessions = array of session objects (single session → array of 1, or all program sessions)
-    const [opts, setOpts] = useState({
-        includeDescription: true,
-        includeSteps: true,
-        includeTips: false,
-        includeAdaptations: false,
-        includeVariations: false,
-        includeContraindications: false,
-    });
-    const toggle = k => setOpts(o => ({ ...o, [k]: !o[k] }));
-    const totalExercises = sessions.reduce((acc, s) => acc + (s.items || []).length, 0);
-    const isProgram = sessions.length > 1;
-    const OPTIONS = [
-        { k: "includeDescription", label: "📝 Description", sub: "Objectif et contexte de l'exercice" },
-        { k: "includeSteps", label: "🔑 Étapes d'exécution", sub: "Instructions pas-à-pas" },
-        { k: "includeTips", label: "💡 Conseils", sub: "Astuces et points de vigilance" },
-        { k: "includeAdaptations", label: "🎚️ Adaptations par niveau", sub: "Débutant / Intermédiaire / Avancé (Volley)" },
-        { k: "includeVariations", label: "🔁 Variantes", sub: "Alternatives à l'exercice" },
-        { k: "includeContraindications", label: "⚠️ Contre-indications", sub: "Précautions médicales" },
-    ];
-    return (React.createElement("div", { onClick: onClose, style: { position: "fixed", inset: 0, background: "rgba(0,0,0,0.6)", zIndex: 2500, display: "flex", alignItems: "flex-start", justifyContent: "center", padding: "20px 12px", overflowY: "auto" } }, React.createElement("div", { onClick: e => e.stopPropagation(), style: { width: "100%", maxWidth: 480, background: C.surface, borderRadius: 14, overflow: "hidden" } }, React.createElement("div", { style: { background: C.noir, padding: "14px 18px", display: "flex", justifyContent: "space-between", alignItems: "center" } }, React.createElement("div", null, React.createElement("div", { style: { color: "#fff", fontWeight: 700, fontSize: 15 } }, "\uD83D\uDC65 Export Joueurs"), React.createElement("div", { style: { color: C.or, fontSize: 12, marginTop: 2 } }, isProgram ? program?.name : sessions[0]?.name, " \u00B7 ", totalExercises, " exercice", totalExercises > 1 ? "s" : "")), React.createElement("button", { onClick: onClose, style: { background: "rgba(255,255,255,0.15)", border: "none", color: "#fff", borderRadius: 7, width: 30, height: 30, cursor: "pointer", fontSize: 15 } }, "\u2715")), React.createElement("div", { style: { padding: "16px 18px" } }, React.createElement("p", { style: { fontSize: 13, color: C.muted, marginBottom: 4 } }, "Le fichier JSON export\u00E9 contiendra toujours : ", React.createElement("strong", null, "nom, s\u00E9ries, reps/dur\u00E9e, repos, note du coach"), "."), React.createElement("p", { style: { fontSize: 13, color: C.muted, marginBottom: 14 } }, "Choisissez les informations suppl\u00E9mentaires \u00E0 inclure :"), React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, OPTIONS.map(({ k, label, sub }) => (React.createElement("label", { key: k, onClick: () => toggle(k), style: {
-            display: "flex", alignItems: "center", gap: 12, padding: "10px 14px", cursor: "pointer",
-            background: opts[k] ? C.rougeLight : C.bg,
-            border: `1.5px solid ${opts[k] ? C.rouge : C.border}`, borderRadius: 9
-        } }, React.createElement("input", { type: "checkbox", checked: opts[k], onChange: () => toggle(k), style: { accentColor: C.rouge, width: 16, height: 16, flexShrink: 0 } }), React.createElement("div", null, React.createElement("div", { style: { fontSize: 13, fontWeight: opts[k] ? 700 : 500, color: opts[k] ? C.rouge : C.text } }, label), React.createElement("div", { style: { fontSize: 11, color: C.muted, marginTop: 1 } }, sub)))))), React.createElement("div", { style: { display: "flex", gap: 8, marginTop: 16 } }, React.createElement(ClubBtn, { onClick: () => onConfirm(opts), variant: "primary", size: "lg" }, "\uD83D\uDCBE Exporter"), React.createElement(ClubBtn, { onClick: () => onConfirm({ includeDescription: true, includeSteps: true, includeTips: true, includeAdaptations: true, includeVariations: true, includeContraindications: true }), variant: "gold", size: "sm" }, "Tout inclure"), React.createElement(ClubBtn, { onClick: onClose, variant: "ghost" }, "Annuler")), React.createElement("p", { style: { fontSize: 11, color: C.hint, marginTop: 10 } }, "Les joueurs peuvent importer ce fichier dans l'interface Joueurs pour acc\u00E9der \u00E0 tous les d\u00E9tails sans connexion \u00E0 la base de donn\u00E9es.")))));
-}
+
 
 
 
@@ -9043,9 +9019,9 @@ Cela remplacera toutes vos données actuelles.`)) {
                 onOpen: () => { setShowTemplates(false); setActiveTab("session"); setSessMobileView("editor"); },
                 onLaunch: () => setLaunchSession(curSession),
                 onRemoveItem: (i) => removeItem(i),
-                onNew: () => setNewSessPickerOpen(true) })), activeTab === "programs" && (React.createElement(ProgramBuilder, { openNewSignal: progNewSignal, onOpenNewConsumed: () => setProgNewSignal(0), sessions: sessions, programs: programs, teams: teams, onSave: saveProgram, onDelete: deleteProgram, onExport: exportProgram, onLaunch: function(sess) { setLaunchSession(sess); }, onShowExercise: function(item, section) { setProgramDetailEx({ item, section }); }, onCascadeShareIsShared: cascadeShareProgramIsShared, onCascadeShareTargeted: cascadeShareProgramTargeted })), activeTab === "equipes" && (React.createElement(VcTeamsPanel, { teams: teams, history: history, programs: programs, sections: SECTIONS, myUserId: session.user.id, onSave: saveTeam, onLaunch: s => setLaunchSession(s), onExportPlayer: (sess) => setPlayersExportModal({ sessions: [sess], program: null }), onDeleteHistory: deleteHistoryEntry })), activeTab === "outils" && React.createElement(VcToolsPage, { onScorer: () => setShowScorer(true), onReferee: () => setShowRefereeSetup(true) }),
+                onNew: () => setNewSessPickerOpen(true) })), activeTab === "programs" && (React.createElement(ProgramBuilder, { sections: SECTIONS, openNewSignal: progNewSignal, onOpenNewConsumed: () => setProgNewSignal(0), sessions: sessions, programs: programs, teams: teams, onSave: saveProgram, onDelete: deleteProgram, onExport: exportProgram, onLaunch: function(sess) { setLaunchSession(sess); }, onShowExercise: function(item, section) { setProgramDetailEx({ item, section }); }, onCascadeShareIsShared: cascadeShareProgramIsShared, onCascadeShareTargeted: cascadeShareProgramTargeted })), activeTab === "equipes" && (React.createElement(VcTeamsPanel, { teams: teams, history: history, programs: programs, sections: SECTIONS, myUserId: session.user.id, onSave: saveTeam, onLaunch: s => setLaunchSession(s), onExportPlayer: (sess) => setPlayersExportModal({ sessions: [sess], program: null }), onDeleteHistory: deleteHistoryEntry })), activeTab === "outils" && React.createElement(VcToolsPage, { onScorer: () => setShowScorer(true), onReferee: () => setShowRefereeSetup(true) }),
     showScorer && React.createElement(VcScorer, { teams: teams, onClose: () => setShowScorer(false), onSave: (m, teamId, dur) => persistHistory({
-        sessionName: m.teamAName + " vs " + m.teamBName, section: "volley", teamId: null, note: null, programme: null,
+        sessionName: m.teamAName + " vs " + m.teamBName, section: "volley", teamId: teamId || null, note: null, programme: null,
         exerciseCount: 0, doneCount: 0, totalTime: dur || 0, totalTimeIsReal: true, date: m.date, exercises: [], matchData: m,
     }, teamId) }),
     showRefereeSetup && React.createElement(RefereeSetup, {
@@ -9084,18 +9060,7 @@ Cela remplacera toutes vos données actuelles.`)) {
             markDone(noteModal.session, null, note, noteModal.teamId || null);
             setNoteModal(null);
         }, onClose: () => setNoteModal(null) })), printModal && (React.createElement(PrintModal, { session: printModal, onClose: () => setPrintModal(null) })),
-        shareSessionModal && React.createElement("div", {
-            onClick: () => setShareSessionModal(null),
-            style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2500, display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '20px 12px', overflowY: 'auto' }
-        }, React.createElement("div", {
-            onClick: e => e.stopPropagation(),
-            style: { width: '100%', maxWidth: 420, background: C.surface, borderRadius: 14, overflow: 'hidden' }
-        },
-            React.createElement("div", { style: { background: C.noir, padding: '14px 18px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' } },
-                React.createElement("div", { style: { color: '#fff', fontWeight: 700, fontSize: 15 } }, "\uD83D\uDD17 Partager \u2014 ", shareSessionModal.name),
-                React.createElement("button", { onClick: () => setShareSessionModal(null), style: { background: 'rgba(255,255,255,0.15)', border: 'none', color: '#fff', borderRadius: 7, width: 30, height: 30, cursor: 'pointer', fontSize: 15 } }, "\u2715")),
-            React.createElement("div", { style: { padding: '14px 16px' } },
-                React.createElement(ShareControls, {
+        shareSessionModal && React.createElement(VcShareSheet, { title: shareSessionModal.name, onClose: () => setShareSessionModal(null) }, React.createElement(ShareControls, {
                     objectId: shareSessionModal.id, table: "sessions", sharesTable: "session_shares",
                     isShared: !!shareSessionModal.is_shared,
                     onToggleShared: async (val) => {
@@ -9104,9 +9069,7 @@ Cela remplacera toutes vos données actuelles.`)) {
                         await cascadeShareSessionExercisesIsShared(shareSessionModal, val);
                     },
                     onTargetShared: (coachId) => cascadeShareSessionExercisesTargeted(shareSessionModal, coachId),
-                })
-            )
-        )),
+                })),
         multiPosteModal && (React.createElement(MultiPosteSetupModal, { session: multiPosteModal, teams: teams, onSave: (patch) => {
             const id = multiPosteModal.id;
             const { _clearColumnIds, ...sessionPatch } = patch;
