@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#111111">
-<title>VolleyCoach Club v3.8.2</title>
+<title>VolleyCoach Club v3.9.0</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23111111%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22220%22%20x2%3D%22422%22%20y2%3D%22220%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22180%22%20x2%3D%2290%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22422%22%20y1%3D%22180%22%20x2%3D%22422%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22130%22%20y1%3D%22220%22%20x2%3D%22130%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22180%22%20y1%3D%22220%22%20x2%3D%22180%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22230%22%20y1%3D%22220%22%20x2%3D%22230%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22280%22%20y1%3D%22220%22%20x2%3D%22280%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22330%22%20y1%3D%22220%22%20x2%3D%22330%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22380%22%20y1%3D%22220%22%20x2%3D%22380%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Ccircle%20cx%3D%22330%22%20cy%3D%22330%22%20r%3D%2270%22%20fill%3D%22%23F0A500%22/%3E%20%3Cpath%20d%3D%22M%20330%20260%20A%2070%2070%200%200%201%20396%20355%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3Cpath%20d%3D%22M%20264%20305%20A%2070%2070%200%200%200%20330%20400%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3C/svg%3E">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -1069,7 +1069,7 @@ G.ReactDOM={
 <script src="config.js"></script>
 <script>const { useState, useEffect, useRef, useCallback, useMemo } = React;
 
-const APP_VERSION = "3.8.2";
+const APP_VERSION = "3.9.0";
 const APP_ICON_DATA_URI = "data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23111111%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22220%22%20x2%3D%22422%22%20y2%3D%22220%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22180%22%20x2%3D%2290%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22422%22%20y1%3D%22180%22%20x2%3D%22422%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22130%22%20y1%3D%22220%22%20x2%3D%22130%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22180%22%20y1%3D%22220%22%20x2%3D%22180%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22230%22%20y1%3D%22220%22%20x2%3D%22230%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22280%22%20y1%3D%22220%22%20x2%3D%22280%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22330%22%20y1%3D%22220%22%20x2%3D%22330%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22380%22%20y1%3D%22220%22%20x2%3D%22380%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Ccircle%20cx%3D%22330%22%20cy%3D%22330%22%20r%3D%2270%22%20fill%3D%22%23F0A500%22/%3E%20%3Cpath%20d%3D%22M%20330%20260%20A%2070%2070%200%200%201%20396%20355%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3Cpath%20d%3D%22M%20264%20305%20A%2070%2070%200%200%200%20330%20400%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3C/svg%3E";
 
 // ─── SUPABASE ─────────────────────────────────────────────────────────────────
@@ -4074,6 +4074,105 @@ function CircuitCard({ circuit, memberItems, onUpdateCircuit, onRemoveCircuit, o
                 : memberItems.map((item, idx) => renderMemberRow(item, idx))));
 }
 
+
+// ─── 3.9.0 : ANNONCES VOCALES (Lancer) ─────────────────────────────────────────
+// Android (APK) : module natif @capacitor-community/text-to-speech. Web : synthèse vocale du navigateur.
+Object.assign(VC_ICON_PATHS, {
+    volume: "M11 5 6 9H3v6h3l5 4V5zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13",
+    volumeOff: "M11 5 6 9H3v6h3l5 4V5zM16 9l5 6M21 9l-5 6",
+});
+const VcVoice = (function () {
+    const KEY = "vc_voice";
+    let webVoice = null;
+    const nativeTts = () => {
+        const cap = window.Capacitor;
+        if (!cap || !cap.isNativePlatform || !cap.isNativePlatform()) return null;
+        return (cap.Plugins && cap.Plugins.TextToSpeech) || (cap.registerPlugin ? cap.registerPlugin("TextToSpeech") : null);
+    };
+    const pickWebVoice = () => {
+        if (!("speechSynthesis" in window)) return null;
+        const vs = window.speechSynthesis.getVoices() || [];
+        return vs.find((v) => /^fr(-|_)FR/i.test(v.lang) && v.localService) || vs.find((v) => /^fr/i.test(v.lang)) || null;
+    };
+    if ("speechSynthesis" in window) { try { window.speechSynthesis.onvoiceschanged = () => { webVoice = pickWebVoice(); }; } catch (e) { } }
+    const api = {
+        enabled() { try { return localStorage.getItem(KEY) !== "0"; } catch (e) { return true; } },
+        setEnabled(v) { try { localStorage.setItem(KEY, v ? "1" : "0"); } catch (e) { } if (!v) api.stop(); },
+        available() { return !!nativeTts() || "speechSynthesis" in window; },
+        // À appeler dans un geste du coach (bouton Démarrer) : certains navigateurs mobiles l'exigent.
+        unlock() {
+            if (nativeTts() || !("speechSynthesis" in window)) return;
+            try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; window.speechSynthesis.speak(u); } catch (e) { }
+        },
+        stop() {
+            const t = nativeTts();
+            if (t) { try { t.stop().catch(() => { }); } catch (e) { } return; }
+            if ("speechSynthesis" in window) { try { window.speechSynthesis.cancel(); } catch (e) { } }
+        },
+        speak(text) {
+            if (!text || !api.enabled()) return;
+            const t = nativeTts();
+            if (t) {
+                try { t.stop().catch(() => { }); } catch (e) { }
+                t.speak({ text, lang: "fr-FR", rate: 1.0, pitch: 1.0, volume: 1.0, category: "playback", queueStrategy: 0 }).catch((err) => console.warn("Synthèse vocale :", err && err.message || err));
+                return;
+            }
+            if (!("speechSynthesis" in window)) return;
+            try {
+                window.speechSynthesis.cancel();
+                const u = new SpeechSynthesisUtterance(text);
+                u.lang = "fr-FR"; u.rate = 1.0;
+                webVoice = webVoice || pickWebVoice();
+                if (webVoice) u.voice = webVoice;
+                window.speechSynthesis.speak(u);
+            } catch (e) { console.warn("Synthèse vocale :", e.message || e); }
+        },
+    };
+    return api;
+})();
+
+// Durées dites à voix haute : « 45 secondes », « 1 minute 30 », « 2 minutes ».
+function vcSpokenDur(sec) {
+    sec = Math.round(+sec || 0);
+    if (sec < 60) return sec + " seconde" + (sec > 1 ? "s" : "");
+    const m = Math.floor(sec / 60), s = sec % 60;
+    return m + " minute" + (m > 1 ? "s" : "") + (s ? " " + s : "");
+}
+const vcSpokenSentence = (t) => { t = String(t || "").trim(); return t ? (/[.!?…]$/.test(t) ? t : t + ".") : ""; };
+
+// Annonce d'un élément de séance quand il devient « En cours ».
+function vcAnnounceItem(it) {
+    if (!it) return "";
+    if (it._type === "pause") {
+        const d = +(it.pause_duration || 60);
+        return (it._circuitLabel ? "Repos entre les tours, " : "Pause, ") + vcSpokenDur(d) + ".";
+    }
+    const parts = [];
+    if (it._circuitLabel) parts.push(vcSpokenSentence(it._circuitLabel + (it._circuitTotalRounds ? ", tour " + it._circuitRound + " sur " + it._circuitTotalRounds : "")));
+    const name = it.titre || it.name || "Exercice";
+    parts.push(vcSpokenSentence(name + (it._variantLabel ? ", " + it._variantLabel : it._evolutionLabel ? ", " + String(it._evolutionLabel).replace(/^Év\.\s*\d+\s*—\s*/, "") : "")));
+    const sets = it._circuitLabel ? 1 : +(it.session_sets || 3);
+    const dur = it.session_mode === "reps" ? 0 : +(it.session_duration || it.duration_seconds || it.hold_seconds || 0);
+    const reps = it.session_mode !== "time" && it.session_reps ? it.session_reps : null;
+    let dose = "";
+    if (sets > 1) dose = sets + " séries de " + (dur ? vcSpokenDur(dur) : reps ? reps + " répétitions" : "");
+    else dose = dur ? vcSpokenDur(dur) : reps ? reps + " répétitions" : "";
+    const rest = +(it.session_rest ?? it.rest_seconds ?? 0);
+    if (dose) parts.push(vcSpokenSentence(dose.replace(/ de $/, "") + (rest > 0 && sets > 1 ? ", " + vcSpokenDur(rest) + " de repos" : "")));
+    const base = it.consigne_courte, vari = it._variantConsigne;
+    if (base) parts.push(vcSpokenSentence(base));
+    if (vari && vari !== base) parts.push(vcSpokenSentence(vari));
+    return parts.join(" ");
+}
+
+function VcVoiceToggle() {
+    const [on, setOn] = useState(VcVoice.enabled());
+    if (!VcVoice.available()) return null;
+    return React.createElement("button", { type: "button", className: "vc-run-icon" + (on ? "" : " is-off"), "aria-pressed": on, "aria-label": on ? "Couper les annonces vocales" : "Activer les annonces vocales", title: on ? "Annonces vocales activées" : "Annonces vocales coupées",
+        onClick: () => { const v = !on; VcVoice.setEnabled(v); setOn(v); if (v) { VcVoice.unlock(); VcVoice.speak("Annonces vocales activées."); } } },
+        React.createElement(Icon, { name: on ? "volume" : "volumeOff", size: 20 }));
+}
+
 // ─── ERROR BOUNDARY ───────────────────────────────────────────────────────────
 class ErrorBoundary extends React.Component {
     constructor(props) { super(props); this.state = { error: null }; }
@@ -5599,6 +5698,21 @@ function ItemTimer({ item, idx, items, onDone, onClose, compact, size }) {
     var [curSet, setCurSet] = useState(1);
     var [tLeft, setTLeft] = useState(serDur);
     var ref = useRef(null);
+    var voiceRef = useRef('');
+    useEffect(function() {
+        if (compact || isPause) return;
+        var key = phase + '_' + curSet;
+        if (voiceRef.current === key) return;
+        if (phase === 'rest') {
+            voiceRef.current = key;
+            var last = curSet >= totalSets;
+            var nx = last && next && next._type !== 'pause' ? (next.titre || next.name) : null;
+            VcVoice.speak('Repos, ' + vcSpokenDur(rest) + '.' + (nx ? ' Ensuite, ' + nx + '.' : ''));
+        } else if ((phase === 'work' || phase === 'reps-wait') && curSet > 1) {
+            voiceRef.current = key;
+            VcVoice.speak('Série ' + curSet + ' sur ' + totalSets + '.');
+        }
+    }, [phase, curSet]);
 
     function clr() { clearInterval(ref.current); }
 
@@ -6841,6 +6955,7 @@ function LaunchSession({ session, allSessions, onClose, onMarkDone }) {
     // le minuteur du premier exercice éligible, en sautant d'éventuelles pauses ou exercices
     // déjà cochés (cas très improbable à ce stade mais gardé par cohérence avec markDoneAndAdvance).
     function startSession() {
+        VcVoice.unlock();
         setSessionStarted(true);
         var idx = 0;
         while (idx < items.length) {
@@ -6901,6 +7016,16 @@ function LaunchSession({ session, allSessions, onClose, onMarkDone }) {
     // Exercice en cours = minuteur actif, sinon premier non fait. « Ensuite » = le suivant non fait.
     var curIdx = activeTimerIdx !== null ? activeTimerIdx : nextIdx;
     var upNextIdx = (function() { if (curIdx < 0) return -1; for (var k = curIdx + 1; k < items.length; k++) { if (!checkedIds.has(items[k].id + k)) return k; } return -1; })();
+    // Annonce vocale : à chaque nouvel élément « En cours », puis en fin de séance.
+    var announcedRef = useRef(-2);
+    useEffect(function() {
+        if (!sessionStarted) return;
+        if (curIdx < 0) { if (announcedRef.current !== -1 && totalCount > 0) { announcedRef.current = -1; VcVoice.speak("Tous les exercices sont faits. Bravo."); } return; }
+        if (announcedRef.current === curIdx) return;
+        announcedRef.current = curIdx;
+        VcVoice.speak(vcAnnounceItem(items[curIdx]));
+    }, [curIdx, sessionStarted]);
+    useEffect(function() { return function() { VcVoice.stop(); }; }, []);
     var runListRef = useRef(null);
     // Téléphone, séance démarrée : seulement « En cours » et « Ensuite », la liste complète se déplie à la demande.
     var [runExpanded, setRunExpanded] = useState(false);
@@ -6945,6 +7070,7 @@ function LaunchSession({ session, allSessions, onClose, onMarkDone }) {
                         ? React.createElement('button', { type: 'button', className: 'vc-run-status is-live', onClick: function() { setShowElapsed(function(v) { return !v; }); }, title: showElapsed ? 'Voir le statut' : 'Voir le temps écoulé' }, showElapsed ? fmtTime(elapsedSec) : 'EN COURS')
                         : React.createElement('span', { className: 'vc-run-status' }, 'EN ATTENTE'),
                     doneCount + '/' + totalCount + ' réalisé' + (doneCount > 1 ? 's' : ''))),
+            React.createElement(VcVoiceToggle, null),
             isMobile && sessionStarted && React.createElement('button', { type: 'button', className: 'vc-run-icon vc-run-icon--more', 'aria-expanded': !runCompact, 'aria-label': runCompact ? 'Voir toute la séance' : 'Revenir à l\'exercice en cours', onClick: function() { setRunExpanded(function(v) { return !v; }); } }, runCompact ? '•••' : React.createElement(Icon, { name: 'close', size: 18 })),
             !isMobile && mainAction),
         React.createElement('div', { className: 'vc-run-progress', 'aria-hidden': 'true' },
