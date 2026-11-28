@@ -43,10 +43,10 @@ jobs:
       - name: Assembler le site
         run: |
           mkdir -p _site
-          rsync -a --exclude '.git' --exclude '.github' src-main/ _site/
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'outils' src-main/ _site/
           if [ -d src-dev ] && [ -f src-dev/index.html ]; then
             mkdir -p _site/dev
-            rsync -a --exclude '.git' --exclude '.github' src-dev/ _site/dev/
+            rsync -a --exclude '.git' --exclude '.github' --exclude 'outils' src-dev/ _site/dev/
           fi
           ls -la _site _site/dev 2>/dev/null || true
 
