@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#111111">
-<title>VolleyCoach Club v3.7.1</title>
+<title>VolleyCoach Club v3.7.2</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23111111%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22220%22%20x2%3D%22422%22%20y2%3D%22220%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22180%22%20x2%3D%2290%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22422%22%20y1%3D%22180%22%20x2%3D%22422%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22130%22%20y1%3D%22220%22%20x2%3D%22130%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22180%22%20y1%3D%22220%22%20x2%3D%22180%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22230%22%20y1%3D%22220%22%20x2%3D%22230%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22280%22%20y1%3D%22220%22%20x2%3D%22280%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22330%22%20y1%3D%22220%22%20x2%3D%22330%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22380%22%20y1%3D%22220%22%20x2%3D%22380%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Ccircle%20cx%3D%22330%22%20cy%3D%22330%22%20r%3D%2270%22%20fill%3D%22%23F0A500%22/%3E%20%3Cpath%20d%3D%22M%20330%20260%20A%2070%2070%200%200%201%20396%20355%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3Cpath%20d%3D%22M%20264%20305%20A%2070%2070%200%200%200%20330%20400%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3C/svg%3E">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -972,7 +972,7 @@ G.ReactDOM={
 <script src="config.js"></script>
 <script>const { useState, useEffect, useRef, useCallback, useMemo } = React;
 
-const APP_VERSION = "3.7.1";
+const APP_VERSION = "3.7.2";
 const APP_ICON_DATA_URI = "data:image/svg+xml,%3Csvg%20width%3D%22512%22%20height%3D%22512%22%20viewBox%3D%220%200%20512%20512%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%2296%22%20fill%3D%22%23111111%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22220%22%20x2%3D%22422%22%20y2%3D%22220%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22/%3E%20%3Cline%20x1%3D%2290%22%20y1%3D%22180%22%20x2%3D%2290%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22422%22%20y1%3D%22180%22%20x2%3D%22422%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%2210%22%20stroke-linecap%3D%22round%22/%3E%20%3Cline%20x1%3D%22130%22%20y1%3D%22220%22%20x2%3D%22130%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22180%22%20y1%3D%22220%22%20x2%3D%22180%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22230%22%20y1%3D%22220%22%20x2%3D%22230%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22280%22%20y1%3D%22220%22%20x2%3D%22280%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22330%22%20y1%3D%22220%22%20x2%3D%22330%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Cline%20x1%3D%22380%22%20y1%3D%22220%22%20x2%3D%22380%22%20y2%3D%22260%22%20stroke%3D%22%23F5F5F5%22%20stroke-width%3D%226%22/%3E%20%3Ccircle%20cx%3D%22330%22%20cy%3D%22330%22%20r%3D%2270%22%20fill%3D%22%23F0A500%22/%3E%20%3Cpath%20d%3D%22M%20330%20260%20A%2070%2070%200%200%201%20396%20355%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3Cpath%20d%3D%22M%20264%20305%20A%2070%2070%200%200%200%20330%20400%22%20fill%3D%22none%22%20stroke%3D%22%23C8102E%22%20stroke-width%3D%228%22/%3E%20%3C/svg%3E";
 
 // ─── SUPABASE ─────────────────────────────────────────────────────────────────
@@ -1455,127 +1455,7 @@ function applyCatalogRows(rows) {
     });
 }
 
-// ── Migration one-shot : blob backups → tables détaillées ──────────────────
-// À exécuter UNE FOIS, manuellement depuis la console du navigateur, une fois
-// connecté : migrateBackupToTables()
-// Lit le blob existant dans "backups" (ancien mécanisme de sync) et pousse
-// son contenu vers custom_exercises / sessions / templates. Remappe les ids
-// texte des exercices custom (ex: "custom_xxxxx") vers de vrais UUID, et
-// réécrit les références correspondantes dans sessions.data.items[].id —
-// même logique que migrateCustomIds côté client, appliquée ici côté migration
-// serveur. N'écrase jamais une ligne déjà présente (vérifie l'existant avant
-// d'insérer), donc sans risque de doublon si relancée par erreur ou si le
-// nouveau code a déjà écrit quelques données entre-temps.
-async function migrateBackupToTables() {
-    const { data: { user } } = await supabaseClient.auth.getUser();
-    if (!user) { console.error("Pas de session active — connecte-toi d'abord."); return; }
 
-    const { data: backupRow, error: backupErr } = await supabaseClient
-        .from("backups")
-        .select("data")
-        .eq("owner_id", user.id)
-        .maybeSingle();
-    if (backupErr) { console.error("Échec de lecture du backup :", backupErr); return; }
-    if (!backupRow) { console.log("Aucun backup trouvé pour ce compte — rien à migrer."); return; }
-
-    const backup = backupRow.data || {};
-    const customExercises = backup.customExercises || [];
-    const sessions = backup.sessions || [];
-    const templates = (backup.templates || []).filter((t) => !t.is_default);
-
-    // 1. Exercices custom : vérifie ce qui existe déjà (par name+section, faute
-    // de pouvoir comparer sur l'ancien id texte qui n'existe pas en base).
-    const { data: existingExercises } = await supabaseClient
-        .from("custom_exercises")
-        .select("id, name, section")
-        .eq("owner_id", user.id);
-    const existingExerciseKeys = new Set((existingExercises || []).map((e) => `${e.section}::${e.name}`));
-
-    const exerciseIdMap = {};
-    const exerciseRows = [];
-    for (const ex of customExercises) {
-        const key = `${ex._section}::${ex.titre || ex.name || "Exercice"}`;
-        if (existingExerciseKeys.has(key)) {
-            console.log("Exercice déjà présent, ignoré :", key);
-            continue;
-        }
-        const newId = crypto.randomUUID();
-        exerciseIdMap[ex.id] = newId;
-        exerciseRows.push({
-            id: newId,
-            owner_id: user.id,
-            section: ex._section,
-            name: ex.titre || ex.name || "Exercice",
-            data: { ...ex, id: newId },
-            is_shared: false,
-        });
-    }
-    if (exerciseRows.length > 0) {
-        const { error } = await supabaseClient.from("custom_exercises").insert(exerciseRows);
-        if (error) { console.error("Échec migration exercices :", error); return; }
-        console.log(`${exerciseRows.length} exercice(s) custom migré(s).`);
-    }
-
-    // 2. Séances : vérifie ce qui existe déjà par nom (même limite que ci-dessus).
-    const { data: existingSessions } = await supabaseClient
-        .from("sessions")
-        .select("id, name")
-        .eq("owner_id", user.id);
-    const existingSessionNames = new Set((existingSessions || []).map((s) => s.name));
-
-    const sessionRows = [];
-    for (const s of sessions) {
-        if (existingSessionNames.has(s.name)) {
-            console.log("Séance déjà présente, ignorée :", s.name);
-            continue;
-        }
-        const remappedItems = (s.items || []).map((item) =>
-            exerciseIdMap[item.id] ? { ...item, id: exerciseIdMap[item.id] } : item
-        );
-        sessionRows.push({
-            id: crypto.randomUUID(),
-            owner_id: user.id,
-            team_id: null,
-            name: s.name || "Séance",
-            data: { ...s, items: remappedItems },
-        });
-    }
-    if (sessionRows.length > 0) {
-        const { error } = await supabaseClient.from("sessions").insert(sessionRows);
-        if (error) { console.error("Échec migration séances :", error); return; }
-        console.log(`${sessionRows.length} séance(s) migrée(s).`);
-    }
-
-    // 3. Templates du coach (hors templates par défaut, déjà en base séparément).
-    const { data: existingTemplates } = await supabaseClient
-        .from("templates")
-        .select("id, name")
-        .eq("owner_id", user.id);
-    const existingTemplateNames = new Set((existingTemplates || []).map((t) => t.name));
-
-    const templateRows = [];
-    for (const t of templates) {
-        if (existingTemplateNames.has(t.name)) {
-            console.log("Template déjà présent, ignoré :", t.name);
-            continue;
-        }
-        templateRows.push({
-            id: crypto.randomUUID(),
-            owner_id: user.id,
-            name: t.name || "Modèle",
-            data: t,
-            is_default: false,
-            is_shared: false,
-        });
-    }
-    if (templateRows.length > 0) {
-        const { error } = await supabaseClient.from("templates").insert(templateRows);
-        if (error) { console.error("Échec migration templates :", error); return; }
-        console.log(`${templateRows.length} template(s) migré(s).`);
-    }
-
-    console.log("Migration terminée. Recharge la page pour voir les données migrées.");
-}
 
 // DEFAULT_TEMPLATES retiré du code — les templates par défaut vivent désormais dans la table Supabase "templates" (is_default = true), chargés via loadTemplatesFromSupabase.
 const PRESET_SESSIONS = {
@@ -1833,14 +1713,8 @@ function ClubBtn({ onClick, children, variant = "primary", size = "md", disabled
 function SectionLabel({ children, style: s = {} }) {
     return (React.createElement("div", { style: { fontSize: 10, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1.5, color: C.muted, marginBottom: 8, ...s } }, children));
 }
-function Chip({ icon, label, color = C.muted }) {
-    return (React.createElement("span", { style: { display: "inline-flex", alignItems: "center", gap: 3, background: C.bg, border: `1px solid ${C.border}`, borderRadius: 99, padding: "2px 8px", fontSize: 11, color } },
-        icon && React.createElement("span", null, icon),
-        label));
-}
-function Pill({ label, color = C.muted, bg = C.bg }) {
-    return (React.createElement("span", { style: { background: bg, color, borderRadius: 99, padding: "2px 8px", fontSize: 11, fontWeight: 600 } }, label));
-}
+
+
 function LevelBadge({ level }) {
     const lab = vcLabel(level);
     const first = lab.split(" ")[0];
@@ -1848,13 +1722,7 @@ function LevelBadge({ level }) {
     const [col, bg] = map[first] || [C.muted, "var(--surface-2)"];
     return React.createElement("span", { style: { background: bg, color: col, borderRadius: 99, padding: "1px 8px", fontSize: 11, fontWeight: 700 } }, lab);
 }
-function LabelInput({ label, value, onChange, placeholder = "", type = "text", min, max, style: s = {} }) {
-    return (React.createElement("label", { className: "vc-lbl" },
-        label,
-        React.createElement("input", { type: type || "number", value: value, min: min, max: max, className: "vc-num",
-            onChange: function(e) { var v = type === "text" ? e.target.value : (parseFloat(e.target.value) || 0); onChange(v); },
-            placeholder: placeholder, style: s })));
-}
+
 function DurationInput({ valueSeconds, value, onChange, label }) {
     const vs = valueSeconds ?? value ?? 0;
     const mins = Math.floor(vs / 60);
@@ -4402,19 +4270,8 @@ function SessionRow({ item, idx, total, onUpdate, onRemove, onReplace, onMoveUp,
                 React.createElement("input", { type: "text", className: "vc-field", value: item.session_note || "", onChange: (e) => onUpdate({ session_note: e.target.value }), placeholder: "Optionnel" })))));
 }
 
-// ── arrowBtnStyle ──
-const arrowBtnStyle = { background: C.bg, border: `1px solid ${C.border}`, borderRadius: 4, width: 22, height: 22, fontSize: 9, color: C.muted };
-// ── SessionSummary ──
-function SessionSummary({ items }) {
-    const total = sessionEstimatedTime(items);
-    const muscles = collectMuscles(items);
-    const totalSets = (items || []).filter(function(e){return e._type!=="pause";}).reduce((a, e) => a + (+(e.session_sets || e.sets_default || 3)), 0);
-    return (React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 12, flexWrap: "wrap" } }, [
-        { l: "Exercices", v: (items || []).filter(function(e) { return e._type !== "pause"; }).length },
-        { l: "Durée ≈", v: `${Math.ceil(total / 60)} min` },
-        { l: "Séries", v: totalSets },
-    ].map((s) => (React.createElement("div", { key: s.l, style: { background: C.bg, border: `1px solid ${C.border}`, borderRadius: 8, padding: "7px 12px", textAlign: "center", flex: 1, minWidth: 65 } }, React.createElement("div", { style: { fontSize: 10, color: C.hint, marginBottom: 2 } }, s.l), React.createElement("div", { style: { fontSize: 14, fontWeight: 700, color: C.text } }, s.v)))), muscles.length > 0 && (React.createElement("div", { style: { background: C.bg, border: `1px solid ${C.border}`, borderRadius: 8, padding: "7px 12px", flex: 2, minWidth: 130 } }, React.createElement("div", { style: { fontSize: 10, color: C.hint, marginBottom: 4 } }, "Muscles cibl\u00E9s"), React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 3 } }, muscles.slice(0, 8).map((m) => React.createElement("span", { key: m, style: { fontSize: 10, background: C.rougeLight, color: C.rougeText, borderRadius: 4, padding: "1px 5px" } }, vcLabel(m))), muscles.length > 8 && React.createElement("span", { style: { fontSize: 10, color: C.hint } }, "+", muscles.length - 8))))));
-}
+
+
 // ─────────────────────────── GUIDED MODE ───────────────────────────
 
 // ─────────────────────────── PROGRAM BUILDER ───────────────────────────
@@ -4607,276 +4464,14 @@ function PresetPanel({ type, db, onUse }) {
                 React.createElement(ClubBtn, { onClick: () => onUse(preset, exercises), variant: "outline", size: "sm" }, "Utiliser"))));
     }))));
 }
-// ─────────────────────────── HISTORY PANEL ───────────────────────────
-// ── HistoryPanel ──
-function StatsPanel({ history, teams, sections }) {
-    const stats = useMemo(() => {
-        const total = history.length;
-        const totalTime = history.reduce((a, h) => a + (h.totalTime || 0), 0);
-        const totalExercises = history.reduce((a, h) => a + (h.exerciseCount || 0), 0);
-        const totalDone = history.reduce((a, h) => a + (h.doneCount || 0), 0);
-        const completionRate = totalExercises > 0 ? Math.round((totalDone / totalExercises) * 100) : 0;
-
-        // Répartition par sport (section)
-        const bySport = {};
-        history.forEach((h) => { const k = h.section || 'volley'; bySport[k] = (bySport[k] || 0) + 1; });
-
-        // Répartition par équipe
-        const byTeam = {};
-        history.forEach((h) => {
-            const t = teams.find((tm) => tm.id === h.teamId);
-            const label = t ? t.name : 'Sans équipe';
-            byTeam[label] = (byTeam[label] || 0) + 1;
-        });
-
-        // Séances des 7 / 30 derniers jours
-        const now = Date.now();
-        const day = 24 * 3600 * 1000;
-        const last7 = history.filter((h) => now - h.date <= 7 * day).length;
-        const last30 = history.filter((h) => now - h.date <= 30 * day).length;
-
-        // Fréquence par semaine sur les 8 dernières semaines (pour un mini-graphique en barres)
-        const weeks = Array.from({ length: 8 }, (_, i) => {
-            const weekStart = now - (7 - i) * 7 * day;
-            const weekEnd = weekStart + 7 * day;
-            const count = history.filter((h) => h.date >= weekStart && h.date < weekEnd).length;
-            return count;
-        });
-        const maxWeek = Math.max(1, ...weeks);
-
-        return { total, totalTime, completionRate, bySport, byTeam, last7, last30, weeks, maxWeek };
-    }, [history, teams]);
-
-    if (!history.length) {
-        return React.createElement('div', { style: { textAlign: 'center', color: C.hint, marginTop: 48, fontSize: 14 } },
-            React.createElement('div', { style: { fontSize: 40, marginBottom: 10 } }, '📊'),
-            'Pas encore de statistiques.',
-            React.createElement('br'),
-            React.createElement('span', { style: { fontSize: 12 } }, 'Complétez des séances pour voir vos stats ici.'));
-    }
-
-    const fmtHours = (seconds) => {
-        const h = Math.floor(seconds / 3600);
-        const m = Math.round((seconds % 3600) / 60);
-        return h > 0 ? `${h}h${m > 0 ? String(m).padStart(2, '0') : ''}` : `${m}min`;
-    };
-
-    const cardStyle = { background: C.surface, border: `1px solid ${C.border}`, borderRadius: 12, padding: '14px 16px' };
-
-    return React.createElement('div', { style: { display: 'flex', flexDirection: 'column', gap: 12 } },
-        // Ligne de chiffres clés
-        React.createElement('div', { style: { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(100px, 1fr))', gap: 8 } },
-            [
-                { label: 'Séances', value: stats.total },
-                { label: 'Temps total', value: fmtHours(stats.totalTime) },
-                { label: 'Complétion', value: stats.completionRate + '%' },
-                { label: '7 derniers jours', value: stats.last7 },
-            ].map((k, i) => React.createElement('div', { key: i, style: { ...cardStyle, textAlign: 'center' } },
-                React.createElement('div', { style: { fontSize: 20, fontWeight: 800, color: C.rougeText } }, k.value),
-                React.createElement('div', { style: { fontSize: 11, color: C.muted, marginTop: 2 } }, k.label)))),
-
-        // Fréquence sur 8 semaines (mini barres)
-        React.createElement('div', { style: cardStyle },
-            React.createElement('div', { style: { fontSize: 13, fontWeight: 700, marginBottom: 10, color: C.text } }, 'Fréquence — 8 dernières semaines'),
-            React.createElement('div', { style: { display: 'flex', alignItems: 'flex-end', gap: 5, height: 60 } },
-                stats.weeks.map((count, i) => React.createElement('div', { key: i, style: { flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 3 } },
-                    React.createElement('div', { style: {
-                        width: '100%', borderRadius: 3,
-                        height: Math.max(3, (count / stats.maxWeek) * 44),
-                        background: i === 7 ? C.rouge : C.or,
-                    } }),
-                    React.createElement('div', { style: { fontSize: 9, color: C.muted } }, count))))),
-
-        // Répartition par sport
-        React.createElement('div', { style: cardStyle },
-            React.createElement('div', { style: { fontSize: 13, fontWeight: 700, marginBottom: 10, color: C.text } }, 'Répartition par sport'),
-            React.createElement('div', { style: { display: 'flex', flexDirection: 'column', gap: 6 } },
-                Object.entries(stats.bySport).sort((a, b) => b[1] - a[1]).map(([k, count]) => {
-                    const sec = sections.find((s) => s.k === k);
-                    const pct = Math.round((count / stats.total) * 100);
-                    return React.createElement('div', { key: k },
-                        React.createElement('div', { style: { display: 'flex', justifyContent: 'space-between', fontSize: 12, marginBottom: 3 } },
-                            React.createElement('span', { style: { color: C.text } }, sec?.l || k),
-                            React.createElement('span', { style: { color: C.muted } }, count + ' (' + pct + '%)')),
-                        React.createElement('div', { style: { height: 6, background: C.bg, borderRadius: 3, overflow: 'hidden' } },
-                            React.createElement('div', { style: { height: '100%', width: pct + '%', background: sec?.color || C.rouge } })));
-                }))),
-
-        // Répartition par équipe (si des séances ont une équipe)
-        Object.keys(stats.byTeam).length > 0 && React.createElement('div', { style: cardStyle },
-            React.createElement('div', { style: { fontSize: 13, fontWeight: 700, marginBottom: 10, color: C.text } }, 'Répartition par équipe'),
-            React.createElement('div', { style: { display: 'flex', flexDirection: 'column', gap: 6 } },
-                Object.entries(stats.byTeam).sort((a, b) => b[1] - a[1]).map(([label, count]) => React.createElement('div', { key: label, style: { display: 'flex', justifyContent: 'space-between', fontSize: 12 } },
-                    React.createElement('span', { style: { color: C.text } }, label),
-                    React.createElement('span', { style: { color: C.muted } }, count + ' séance' + (count > 1 ? 's' : '')))))));
-}
 
 
-function MatchHistoryCard({ h, isExp, onToggle }) {
-    const m = h.matchData;
-    const winnerName = m.winner === 'A' ? m.teamAName : m.teamBName;
-    const winnerColor = m.winner === 'A' ? m.teamAColor : m.teamBColor;
-    return React.createElement('div', { style: { background: C.surface, border: `1px solid ${C.border}`, borderRadius: 10, marginBottom: 8, borderLeft: `4px solid ${winnerColor}`, overflow: 'hidden' } },
-        React.createElement('div', { style: { padding: '12px 14px', cursor: 'pointer' }, onClick: onToggle },
-            React.createElement('div', { style: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 4 } },
-                React.createElement('span', { style: { fontWeight: 700, fontSize: 13, color: C.text } }, '🏐 ', m.teamAName, ' ', m.finalScore.setsA, ' - ', m.finalScore.setsB, ' ', m.teamBName),
-                React.createElement('span', { style: { fontSize: 11, color: C.muted } }, new Date(h.date).toLocaleDateString('fr-FR'))),
-            React.createElement('div', { style: { fontSize: 12, color: winnerColor, fontWeight: 600, marginTop: 4 } }, '🏆 ', winnerName, ' gagne'),
-            React.createElement('div', { style: { fontSize: 11, color: C.muted, marginTop: 2 } },
-                m.setResults.map((s) => s.pointsA + '-' + s.pointsB).join('  •  '))),
-        isExp && React.createElement('div', { style: { padding: '0 14px 14px', borderTop: `1px solid ${C.border}` } },
-            React.createElement('div', { style: { fontSize: 12, fontWeight: 700, marginTop: 12, marginBottom: 6, color: C.text } }, 'Détail des sets'),
-            m.setResults.map((s, i) => React.createElement('div', { key: i, style: { fontSize: 12, color: C.muted, marginBottom: 3 } },
-                'Set ', s.setNumber, s.isTieBreak ? ' (décisif)' : '', ' : ', s.pointsA, ' - ', s.pointsB)),
-
-            React.createElement('div', { style: { fontSize: 12, fontWeight: 700, marginTop: 12, marginBottom: 6, color: C.text } }, 'Succession des points par set'),
-            m.setResults.map((s, si) => {
-                const setPoints = m.pointSequence.filter((p) => p.set === s.setNumber);
-                return React.createElement('div', { key: si, style: { marginBottom: 8 } },
-                    React.createElement('div', { style: { fontSize: 11, color: C.muted, marginBottom: 3 } }, 'Set ', s.setNumber, ' :'),
-                    React.createElement('div', { style: { display: 'flex', flexWrap: 'wrap', gap: 3 } },
-                        setPoints.map((p, pi) => React.createElement('span', { key: pi, style: {
-                            width: 18, height: 18, borderRadius: 4, fontSize: 9, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center',
-                            background: p.team === 'A' ? m.teamAColor + '30' : m.teamBColor + '30', color: p.team === 'A' ? m.teamAColor : m.teamBColor,
-                        } }, p.team))));
-            }),
-
-            React.createElement('div', { style: { display: 'flex', gap: 16, marginTop: 12, fontSize: 12, color: C.muted } },
-                React.createElement('span', null, '🔁 ', m.totalSubstitutions, ' remplacement', m.totalSubstitutions > 1 ? 's' : ''),
-                React.createElement('span', null, '⏱️ ', m.totalTimeouts, ' temps mort', m.totalTimeouts > 1 ? 's' : '')),
-
-            m.substitutions.length > 0 && React.createElement('div', { style: { marginTop: 10 } },
-                React.createElement('div', { style: { fontSize: 11, fontWeight: 700, color: C.text, marginBottom: 4 } }, 'Remplacements'),
-                m.substitutions.map((sub, si) => React.createElement('div', { key: si, style: { fontSize: 11, color: C.muted } },
-                    'Set ', sub.set, ' — ', sub.team === 'A' ? m.teamAName : m.teamBName, ' : #', sub.playerOut, ' → #', sub.playerIn, ' (poste ', sub.pos, ')')))));
-}
 
 
-function HistoryPanel({ history, teams, onClear, sections }) {
-    const [expanded, setExpanded] = useState(null);
-    const [histDetailEx, setHistDetailEx] = useState(null);
-    const [showStats, setShowStats] = useState(false);
-    if (!history.length)
-        return (React.createElement("div", { style: { textAlign: "center", color: C.hint, marginTop: 48, fontSize: 14 } }, React.createElement("div", { style: { fontSize: 40, marginBottom: 10 } }, "\uD83D\uDCC5"), "Aucune s\u00E9ance dans l'historique.", React.createElement("br", null), React.createElement("span", { style: { fontSize: 12 } }, "Compl\u00E9tez une s\u00E9ance pour qu'elle apparaisse ici.")));
-    return (React.createElement(React.Fragment, null,
-        React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 12 } },
-            React.createElement("button", { onClick: () => setShowStats(false), style: {
-                padding: "6px 14px", borderRadius: 8, fontSize: 12, fontWeight: 700, cursor: "pointer",
-                border: `1px solid ${!showStats ? C.rouge : C.border}`,
-                background: !showStats ? C.rouge + "15" : "transparent",
-                color: !showStats ? C.rouge : C.muted,
-            } }, "\uD83D\uDCC5 Historique"),
-            React.createElement("button", { onClick: () => setShowStats(true), style: {
-                padding: "6px 14px", borderRadius: 8, fontSize: 12, fontWeight: 700, cursor: "pointer",
-                border: `1px solid ${showStats ? C.or : C.border}`,
-                background: showStats ? C.or + "15" : "transparent",
-                color: showStats ? C.or : C.muted,
-            } }, "\uD83D\uDCCA Statistiques")),
-        showStats && React.createElement(StatsPanel, { history: history, teams: teams, sections: sections }),
-        !showStats && React.createElement("div", null, React.createElement("div", { style: { display: "flex", justifyContent: "space-between", marginBottom: 12 } }, React.createElement("span", { style: { fontSize: 13, color: C.muted } }, history.length, " s\u00E9ance", history.length > 1 ? "s" : "", " r\u00E9alis\u00E9e", history.length > 1 ? "s" : ""), React.createElement(ClubBtn, { onClick: onClear, variant: "danger", size: "sm" }, "Effacer")), [...history].reverse().map((h, i) => {
-        const isExp = expanded === i;
-        if (h.matchData) {
-            return React.createElement(MatchHistoryCard, { key: i, h: h, isExp: isExp, onToggle: () => setExpanded(isExp ? null : i) });
-        }
-        const doneExs = (h.exercises || []).filter(e => e.done !== false);
-        const skippedExs = (h.exercises || []).filter(e => e.done === false);
-        return (React.createElement("div", { key: i, style: { background: C.surface, border: `1px solid ${C.border}`, borderRadius: 10, marginBottom: 8, borderLeft: `4px solid ${C.rouge}`, overflow: "hidden" } }, React.createElement("div", { style: { padding: "12px 14px", cursor: "pointer" }, onClick: () => setExpanded(isExp ? null : i) }, React.createElement("div", { style: { display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 4 } }, React.createElement("span", { style: { fontWeight: 700, fontSize: 13 } }, h.sessionName), React.createElement("span", { style: { fontSize: 11, color: C.hint } }, new Date(h.date).toLocaleString("fr-FR"))), React.createElement("div", { style: { fontSize: 12, color: C.muted, marginTop: 4, display: "flex", gap: 10, flexWrap: "wrap" } }, React.createElement("span", null, h.doneCount ?? h.exerciseCount, "/", h.exerciseCount, " exercices"), React.createElement("span", null, "\u00B7"), React.createElement("span", null, Math.ceil(h.totalTime / 60), " min", h.totalTimeIsReal ? " \u23F1\uFE0F" : ""), React.createElement("span", null, "\u00B7"), React.createElement("span", { style: { color: C.rougeText } }, h.section), h.teamId && (() => {
-            const t = (teams || []).find(x => x.id === h.teamId);
-            return t ? React.createElement("span", { style: { color: "#3B82F6" } }, "\u00B7 \uD83D\uDC65 ", t.name) : null;
-        })(), h.performedByName && React.createElement("span", { style: { color: "var(--violet-text)" } }, "\u00B7 \uD83D\uDC64 ", h.performedByName), skippedExs.length > 0 && React.createElement("span", { style: { color: "#F59E0B" } }, "\u00B7 ", skippedExs.length, " pass\u00E9", skippedExs.length > 1 ? "s" : ""), React.createElement("span", { style: { marginLeft: "auto", color: C.muted } }, isExp ? "▲" : "▼"))), isExp && h.exercises && (React.createElement("div", { style: { borderTop: `1px solid ${C.border}`, padding: "10px 14px", background: C.bg } }, React.createElement("div", { style: { fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1, color: C.muted, marginBottom: 8 } }, "D\u00E9tail des exercices"), h.exercises.map((ex, j) => (React.createElement("div", { key: j, style: {
-                display: "flex", alignItems: "flex-start", gap: 8, padding: "6px 0",
-                borderBottom: j < h.exercises.length - 1 ? `1px solid ${C.border}` : "none",
-                opacity: ex.done === false ? 0.45 : 1, cursor: "pointer"
-            }, onClick: () => setHistDetailEx(ex)
-            }, React.createElement("span", { style: { fontSize: 14, flexShrink: 0, marginTop: 1 } }, ex.done === false ? "○" : "✓"), React.createElement("div", { style: { flex: 1, minWidth: 0 } }, React.createElement("div", { style: { fontSize: 13, fontWeight: 600, color: ex.done === false ? C.muted : C.text } }, ex.name, ex.done === false && React.createElement("span", { style: { fontSize: 10, color: "#F59E0B", marginLeft: 6, fontWeight: 400 } }, "pass\u00E9")), ex.evolution && React.createElement("div", { style: { fontSize: 11, color: C.or } }, "\uD83D\uDD01 ", ex.evolution), React.createElement("div", { style: { display: "flex", gap: 8, marginTop: 3, flexWrap: "wrap" } }, ex.sets && React.createElement("span", { style: { fontSize: 11, color: C.muted } }, ex.sets, " s\u00E9ries"), ex.reps && React.createElement("span", { style: { fontSize: 11, color: C.muted } }, ex.reps, " r\u00E9p."), ex.duration && React.createElement("span", { style: { fontSize: 11, color: C.muted } }, fmtTime(ex.duration)), ex.rest > 0 && React.createElement("span", { style: { fontSize: 11, color: C.muted } }, ex.rest, "s repos"), ex.note && React.createElement("span", { style: { fontSize: 11, color: C.hint, fontStyle: "italic" } }, ex.note))))))))));
-    })),
-    histDetailEx && React.createElement(ExerciseModal, { ex: histDetailEx, section: histDetailEx.section || "volley", onClose: () => setHistDetailEx(null), inSession: true })));
-}
-// ─────────────────────────── MAIN APP ───────────────────────────
-// ═══════════════════════════════════════════════════════════════
-// NEW FEATURE ADDITIONS — patch block
-// ═══════════════════════════════════════════════════════════════
-// ─── MUSCLE FILTER (fitness-specific) ───────────────────────────
-// Replaces LibraryPanel's filter section with muscle group filter added for fitness
-// ─── LAUNCH SESSION MODE ────────────────────────────────────────
-// ═══════════════════════════════════════════════════════════════════════
-// NEW FEATURES v2
-// ═══════════════════════════════════════════════════════════════════════
-// ─────────────────────────── WAKE LOCK ───────────────────────────
-// ── GeneralTimer ──
-function GeneralTimer() {
-    const [mode, setMode] = useState('stopwatch'); // stopwatch | countdown
-    const [running, setRunning] = useState(false);
-    const [elapsed, setElapsed] = useState(0); // ms for stopwatch
-    const [countTarget, setCountTarget] = useState(300); // seconds
-    const [countLeft, setCountLeft] = useState(300);
-    const [inputMin, setInputMin] = useState(5);
-    const [inputSec, setInputSecG] = useState(0);
-    const intervalRef = useRef(null);
-    const startRef = useRef(null);
-    const { bipEnd, bipStart, bip } = useBip();
-    useWakeLock(running);
-    const clear = () => clearInterval(intervalRef.current);
-    const startStop = () => {
-        if (running) {
-            clear();
-            setRunning(false);
-            return;
-        }
-        setRunning(true);
-        if (mode === 'stopwatch') {
-            startRef.current = Date.now() - elapsed;
-            intervalRef.current = setInterval(() => setElapsed(Date.now() - startRef.current), 50);
-        }
-        else {
-            intervalRef.current = setInterval(() => {
-                setCountLeft(p => {
-                    if (p <= 1) {
-                        clear();
-                        setRunning(false);
-                        bipEnd();
-                        return 0;
-                    }
-                    if (p <= 4)
-                        bip(660 + (4 - p) * 40, 0.1);
-                    return p - 1;
-                });
-            }, 1000);
-        }
-        bipStart();
-    };
-    const reset = () => {
-        clear();
-        setRunning(false);
-        if (mode === 'stopwatch')
-            setElapsed(0);
-        else {
-            const t = inputMin * 60 + inputSec;
-            setCountTarget(t);
-            setCountLeft(t);
-        }
-    };
-    const applyCountdown = () => {
-        const t = inputMin * 60 + inputSec;
-        setCountTarget(t);
-        setCountLeft(t);
-        setRunning(false);
-        clear();
-    };
-    useEffect(() => () => clear(), []);
-    const fmtMs = ms => {
-        const h = Math.floor(ms / 3600000), m = Math.floor((ms % 3600000) / 60000), s = Math.floor((ms % 60000) / 1000), cs = Math.floor((ms % 1000) / 10);
-        return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
-            : `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}.${String(cs).padStart(2, '0')}`;
-    };
-    const progress = mode === 'countdown' ? 1 - (countLeft / countTarget) : 0;
-    const R = 56, circ = 2 * Math.PI * R;
-    const displayColor = running ? C.rouge : (countLeft === 0 ? '#10B981' : C.or);
-    return (React.createElement("div", { style: { background: C.surface, border: `1px solid ${C.border}`, borderRadius: 14, padding: '18px 20px' } }, React.createElement("div", { style: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 } }, React.createElement("span", { style: { fontWeight: 700, fontSize: 15 } }, "\u23F1 Chronom\u00E8tre / Minuteur"), React.createElement("div", { style: { display: 'flex', background: C.bg, borderRadius: 8, padding: 3, gap: 2 } }, [['stopwatch', 'Chrono'], ['countdown', 'Minuteur']].map(([k, l]) => (React.createElement("button", { key: k, onClick: () => { setMode(k); reset(); }, style: {
-            padding: '4px 12px', borderRadius: 6, border: 'none', fontSize: 12, fontWeight: 600, cursor: 'pointer',
-            background: mode === k ? C.rouge : 'transparent', color: mode === k ? '#fff' : C.muted
-        } }, l))))), React.createElement("div", { style: { display: 'flex', gap: 20, alignItems: 'center', flexWrap: 'wrap' } }, React.createElement("div", { style: { position: 'relative', width: 130, height: 130, flexShrink: 0 } }, React.createElement("svg", { width: "130", height: "130", style: { transform: 'rotate(-90deg)' } }, React.createElement("circle", { cx: "65", cy: "65", r: R, fill: "none", strokeWidth: "6", style: { stroke: C.border } }), mode === 'countdown' && (React.createElement("circle", { cx: "65", cy: "65", r: R, fill: "none", stroke: displayColor, strokeWidth: "6", strokeDasharray: circ, strokeDashoffset: circ * (1 - progress), strokeLinecap: "round", style: { transition: 'stroke-dashoffset 0.9s linear' } }))), React.createElement("div", { style: { position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center' } }, React.createElement("span", { style: { fontSize: mode === 'stopwatch' ? 18 : 22, fontWeight: 800, color: displayColor, letterSpacing: 1 } }, mode === 'stopwatch' ? fmtMs(elapsed) : fmtTime(countLeft)), running && React.createElement("div", { style: { width: 8, height: 8, borderRadius: '50%', background: C.rouge, marginTop: 4, animation: 'pulse 1s infinite' } }))), React.createElement("div", { style: { flex: 1, display: 'flex', flexDirection: 'column', gap: 10 } }, mode === 'countdown' && (React.createElement("div", { style: { display: 'flex', gap: 6, alignItems: 'flex-end' } }, React.createElement("label", { style: { display: 'flex', flexDirection: 'column', gap: 3, fontSize: 11, color: C.muted } }, "min ", React.createElement("input", { type: "number", min: 0, max: 99, value: inputMin, onChange: e => setInputMin(+e.target.value), style: { width: 52, padding: '5px 8px', border: `1px solid ${C.border}`, borderRadius: 7, fontSize: 14, fontWeight: 700 } })), React.createElement("span", { style: { paddingBottom: 8, fontSize: 18, color: C.muted } }, ":"), React.createElement("label", { style: { display: 'flex', flexDirection: 'column', gap: 3, fontSize: 11, color: C.muted } }, "sec ", React.createElement("input", { type: "number", min: 0, max: 59, value: inputSec, onChange: e => setInputSecG(+e.target.value), style: { width: 52, padding: '5px 8px', border: `1px solid ${C.border}`, borderRadius: 7, fontSize: 14, fontWeight: 700 } })), React.createElement(ClubBtn, { onClick: applyCountdown, variant: "ghost", size: "sm", style: { marginBottom: 1 } }, "\u2713"))), React.createElement("div", { style: { display: 'flex', gap: 8 } }, React.createElement(ClubBtn, { onClick: startStop, variant: running ? 'gold' : 'primary', size: "lg" }, running ? '⏸ Pause' : (elapsed > 0 || (mode === 'countdown' && countLeft < countTarget && countLeft > 0)) ? '▶ Reprendre' : '▶ Démarrer'), React.createElement(ClubBtn, { onClick: reset, variant: "ghost" }, "\u21BA")), mode === 'stopwatch' && elapsed > 0 && (React.createElement("div", { style: { fontSize: 12, color: C.hint } }, "D\u00E9marr\u00E9 il y a ", Math.floor(elapsed / 60000), " min ", Math.floor((elapsed % 60000) / 1000), " s"))))));
-}
+
+
+
+
 // ─────────────────────────── SESSION NOTE MODAL ───────────────────────────
 // ── SessionNoteModal ──
 function SessionNoteModal({ session, teamId, teams, onSave, onClose }) {
@@ -4912,390 +4507,11 @@ function SessionNoteModal({ session, teamId, teams, onSave, onClose }) {
 }
 // ─────────────────────────── TEAMS PANEL ───────────────────────────
 const POSTES_VOLLEY = ['Pointu', 'Central', 'Passeur', 'Libéro', 'Réceptionneur-attaquant', 'Opposé'];
-const POSTES_FITNESS = ['Tous', 'Débutant', 'Intermédiaire', 'Avancé'];
-// ─── TEAMS PANEL (complet avec sous-onglets) ─────────────────────
-// ── TeamMembersTab ──
-// Gestion des membres d'une équipe : liste avec rôles, invitation (recherche
-// par nom → team_join_requests, approbation par l'invité), gestion des rôles
-// et retrait réservés au owner. myUserId sert à déterminer si l'utilisateur
-// actuel est owner de cette équipe précise (pas de prop dédiée nécessaire :
-// on la déduit de la liste des membres chargée).
-function TeamMembersTab({ teamId, myUserId }) {
-    const [members, setMembers] = useState([]);
-    const [loading, setLoading] = useState(true);
-    const [nameQuery, setNameQuery] = useState("");
-    const [suggestions, setSuggestions] = useState([]);
-    const [searching, setSearching] = useState(false);
-    const [inviteError, setInviteError] = useState(null);
-    const [inviteLoading, setInviteLoading] = useState(false);
-    const [pendingInvites, setPendingInvites] = useState([]);
-    const [loadingInvites, setLoadingInvites] = useState(true);
 
-    const loadMembers = useCallback(async () => {
-        setLoading(true);
-        try {
-            const { data, error } = await supabaseClient
-                .from("team_members")
-                .select("coach_id, role")
-                .eq("team_id", teamId);
-            if (error) throw error;
-            const rows = data || [];
-            if (rows.length > 0) {
-                const { data: names } = await supabaseClient.rpc("resolve_coach_names", { p_ids: rows.map((r) => r.coach_id) });
-                const nameById = Object.fromEntries((names || []).map((n) => [n.id, n.display_name]));
-                setMembers(rows.map((r) => ({ ...r, display_name: nameById[r.coach_id] || "Coach" })));
-            } else {
-                setMembers([]);
-            }
-        } catch (err) {
-            console.warn("Échec du chargement des membres :", err.message || err);
-        } finally {
-            setLoading(false);
-        }
-    }, [teamId]);
 
-    useEffect(() => { loadMembers(); }, [loadMembers]);
 
-    // Invitations envoyées pour cette équipe, pas encore résolues — permet
-    // au coach qui invite de voir qu'une demande est en cours, et de
-    // l'annuler si besoin, plutôt que de n'avoir aucune visibilité tant que
-    // l'invité n'a pas répondu.
-    const loadPendingInvites = useCallback(async () => {
-        setLoadingInvites(true);
-        try {
-            const { data, error } = await supabaseClient
-                .from("team_join_requests")
-                .select("id, invited_coach_id")
-                .eq("team_id", teamId)
-                .eq("status", "pending");
-            if (error) throw error;
-            const rows = data || [];
-            if (rows.length > 0) {
-                const { data: names } = await supabaseClient.rpc("resolve_coach_names", { p_ids: rows.map((r) => r.invited_coach_id) });
-                const nameById = Object.fromEntries((names || []).map((n) => [n.id, n.display_name]));
-                setPendingInvites(rows.map((r) => ({ ...r, display_name: nameById[r.invited_coach_id] || "Coach" })));
-            } else {
-                setPendingInvites([]);
-            }
-        } catch (err) {
-            console.warn("Échec du chargement des invitations en attente :", err.message || err);
-        } finally {
-            setLoadingInvites(false);
-        }
-    }, [teamId]);
 
-    useEffect(() => { loadPendingInvites(); }, [loadPendingInvites]);
 
-    const handleCancelInvite = async (requestId) => {
-        try {
-            await supabaseClient.from("team_join_requests").update({ status: "denied", resolved_at: new Date().toISOString() }).eq("id", requestId);
-            await loadPendingInvites();
-        } catch (err) {
-            console.warn("Échec de l'annulation de l'invitation :", err.message || err);
-        }
-    };
-
-    const myRole = members.find((m) => m.coach_id === myUserId)?.role;
-    const isOwner = myRole === "owner";
-
-    useEffect(() => {
-        const q = nameQuery.trim();
-        if (q.length < 2) { setSuggestions([]); return; }
-        setSearching(true);
-        const timer = setTimeout(async () => {
-            try {
-                const { data, error } = await supabaseClient.rpc("search_coaches_by_name", { p_query: q });
-                if (error) throw error;
-                const memberIds = new Set(members.map((m) => m.coach_id));
-                setSuggestions((data || []).filter((c) => !memberIds.has(c.id)));
-            } catch (err) {
-                console.warn("Échec de la recherche de coachs :", err.message || err);
-                setSuggestions([]);
-            } finally {
-                setSearching(false);
-            }
-        }, 300);
-        return () => clearTimeout(timer);
-    }, [nameQuery, members]);
-
-    const handleInvite = async (coachId) => {
-        setInviteError(null);
-        setInviteLoading(true);
-        try {
-            const { error } = await supabaseClient.from("team_join_requests").insert({
-                team_id: teamId, invited_coach_id: coachId, invited_by: myUserId,
-            });
-            if (error) {
-                if (error.code === "23505") setInviteError("Une invitation est déjà en attente pour ce coach.");
-                else throw error;
-                return;
-            }
-            setNameQuery("");
-            setSuggestions([]);
-            await loadPendingInvites();
-        } catch (err) {
-            setInviteError(err.message || "Une erreur est survenue.");
-        } finally {
-            setInviteLoading(false);
-        }
-    };
-
-    const handleChangeRole = async (coachId, newRole) => {
-        try {
-            await supabaseClient.from("team_members").update({ role: newRole }).eq("team_id", teamId).eq("coach_id", coachId);
-            await loadMembers();
-        } catch (err) {
-            console.warn("Échec du changement de rôle :", err.message || err);
-        }
-    };
-
-    const handleRemoveMember = async (coachId) => {
-        if (!(await vcConfirm("Retirer ce coach de l'équipe ?", { confirmLabel: "Retirer" }))) return;
-        try {
-            await supabaseClient.from("team_members").delete().eq("team_id", teamId).eq("coach_id", coachId);
-            await loadMembers();
-        } catch (err) {
-            console.warn("Échec du retrait du membre :", err.message || err);
-        }
-    };
-
-    const roleLabel = { owner: "Propriétaire", editor: "Éditeur", viewer: "Lecteur" };
-
-    return React.createElement("div", { style: { padding: "12px 14px" } },
-        loading && React.createElement("div", { style: { color: C.hint, fontSize: 13 } }, "Chargement…"),
-        !loading && React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 6, marginBottom: 14 } },
-            members.map((m) => React.createElement("div", {
-                key: m.coach_id,
-                style: { display: "flex", alignItems: "center", justifyContent: "space-between", background: C.bg, border: `1px solid ${C.border}`, borderRadius: 8, padding: "8px 12px" }
-            },
-                React.createElement("div", null,
-                    React.createElement("div", { style: { fontWeight: 600, fontSize: 13 } }, m.display_name, m.coach_id === myUserId && React.createElement("span", { style: { color: C.hint, fontWeight: 400 } }, " (vous)")),
-                    React.createElement("div", { style: { fontSize: 11, color: C.muted } }, roleLabel[m.role] || m.role)
-                ),
-                isOwner && m.coach_id !== myUserId && React.createElement("div", { style: { display: "flex", gap: 6, alignItems: "center" } },
-                    React.createElement("select", {
-                        value: m.role, onChange: (e) => handleChangeRole(m.coach_id, e.target.value),
-                        style: { fontSize: 12, padding: "3px 6px", borderRadius: 6, border: `1px solid ${C.border}` },
-                    },
-                        React.createElement("option", { value: "viewer" }, "Lecteur"),
-                        React.createElement("option", { value: "editor" }, "Éditeur"),
-                        React.createElement("option", { value: "owner" }, "Propriétaire"),
-                    ),
-                    React.createElement("button", {
-                        onClick: () => handleRemoveMember(m.coach_id),
-                        style: { background: "none", border: "none", color: C.rougeText, cursor: "pointer", fontSize: 13 },
-                    }, "Retirer")
-                )
-            ))
-        ),
-        pendingInvites.length > 0 && React.createElement("div", { style: { marginBottom: 14 } },
-            React.createElement("div", { style: { fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1, color: C.muted, marginBottom: 7 } }, "Invitations en attente"),
-            React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 6 } },
-                pendingInvites.map((inv) => React.createElement("div", {
-                    key: inv.id,
-                    style: { display: "flex", alignItems: "center", justifyContent: "space-between", background: C.bg, border: `1px dashed ${C.border}`, borderRadius: 8, padding: "8px 12px" }
-                },
-                    React.createElement("div", { style: { fontSize: 13 } },
-                        inv.display_name,
-                        React.createElement("span", { style: { color: C.hint, fontWeight: 400, marginLeft: 6, fontSize: 11 } }, "\u23F3 en attente")
-                    ),
-                    React.createElement("button", {
-                        onClick: () => handleCancelInvite(inv.id),
-                        style: { background: "none", border: "none", color: C.rougeText, cursor: "pointer", fontSize: 13 },
-                    }, "Annuler")
-                ))
-            )
-        ),
-        React.createElement("div", { style: { fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: 1, color: C.muted, marginBottom: 7 } }, "Inviter un coach"),
-        React.createElement("div", { style: { position: "relative" } },
-            React.createElement("input", {
-                type: "text", placeholder: "Chercher un coach par nom…", value: nameQuery,
-                onChange: (e) => setNameQuery(e.target.value),
-                style: { width: "100%", padding: "7px 10px", borderRadius: 7, border: `1px solid ${C.border}`, fontSize: 13 },
-            }),
-            searching && React.createElement("div", { style: { fontSize: 11, color: C.hint, marginTop: 4 } }, "Recherche…"),
-            !searching && suggestions.length > 0 && React.createElement("div", {
-                style: { marginTop: 4, border: `1px solid ${C.border}`, borderRadius: 7, overflow: "hidden" }
-            },
-                suggestions.map((s) => React.createElement("button", {
-                    key: s.id, disabled: inviteLoading, onClick: () => handleInvite(s.id),
-                    style: { display: "block", width: "100%", textAlign: "left", padding: "7px 10px", background: C.bg, border: "none", borderBottom: `1px solid ${C.border}`, fontSize: 13, cursor: inviteLoading ? "default" : "pointer" },
-                }, s.display_name))
-            ),
-            !searching && nameQuery.trim().length >= 2 && suggestions.length === 0 && React.createElement("div", { style: { fontSize: 11, color: C.hint, marginTop: 4 } }, "Aucun coach trouvé."),
-            inviteError && React.createElement("div", { style: { color: C.rougeText, fontSize: 11, marginTop: 6 } }, inviteError)
-        ),
-        !isOwner && members.length > 0 && React.createElement("div", { style: { fontSize: 11, color: C.hint, marginTop: 10 } }, "Seul le propriétaire peut gérer les rôles et retirer des membres.")
-    );
-}
-
-function TeamsPanel({ teams, history, programs, sessions, onSave, onSaveProgram, onLaunch, onExportPlayer, myUserId, onCascadeShareIsShared, onCascadeShareTargeted }) {
-    const isMobile = useIsMobile();
-    const [expandedTeam, setExpandedTeam] = useState(null);
-    const [teamTab, setTeamTab] = useState({}); // { teamId: 'joueurs'|'seances'|'programmes'|'historique' }
-    const [showForm, setShowForm] = useState(false);
-    const [editTeam, setEditTeam] = useState(null);
-    const [form, setForm] = useState({ id: '', name: '', sport: 'volley', players: [], objectives: [] });
-    const [editPlayer, setEditPlayer] = useState(null);
-    const [playerForm, setPlayerForm] = useState({ id: '', name: '', poste: '', niveau: '', notes: '' });
-    const [newObjText, setNewObjText] = useState('');
-    // Séance personnalisée joueur
-    const [playerSessModal, setPlayerSessModal] = useState(null); // { team, player, sess? }
-    const [playerSessItems, setPlayerSessItems] = useState([]);
-    const [playerSessName, setPlayerSessName] = useState('');
-    const [detailEx, setDetailEx] = useState(null);
-    const [shareProgModal, setShareProgModal] = useState(null); // programme dont la modale de partage est ouverte
-    const iStyle = { padding: '7px 10px', border: `1px solid ${C.border}`, borderRadius: 7, fontSize: 13, width: '100%' };
-    const sectColor = s => ({ volley: C.rouge, fitness: '#7C3AED', mobilite: '#3B82F6', souplesse: '#10B981', pliometrie: '#F97316', cross: '#0EA5E9', prevention: '#14B8A6' }[s] || C.rouge);
-    const openNewTeam = () => { setForm({ id: crypto.randomUUID(), name: '', sport: 'volley', players: [], objectives: [] }); setShowForm(true); setEditTeam(null); };
-    const openEditTeam = t => { setForm({ ...t }); setEditTeam(t.id); setShowForm(true); };
-    const saveTeam = () => { onSave(form); setShowForm(false); setEditTeam(null); };
-    const deleteTeam = id => {
-        vcConfirm('Supprimer cette équipe ?', { confirmLabel: "Supprimer" }).then((ok) => { if (ok) onSave(null, id); });
-    };
-    const openNewPlayer = () => { setPlayerForm({ id: crypto.randomUUID(), name: '', poste: '', niveau: '', notes: '' }); setEditPlayer('new'); };
-    const savePlayer = () => {
-        setForm(f => {
-            const players = [...f.players];
-            const idx = players.findIndex(p => p.id === playerForm.id);
-            if (idx >= 0)
-                players[idx] = playerForm;
-            else
-                players.push(playerForm);
-            return { ...f, players };
-        });
-        setEditPlayer(null);
-    };
-    const removePlayer = pid => setForm(f => ({ ...f, players: f.players.filter(p => p.id !== pid) }));
-    const toggleObj = (teamId, objId) => {
-        const team = teams.find(t => t.id === teamId);
-        if (!team)
-            return;
-        onSave({ ...team, objectives: team.objectives.map(o => o.id === objId ? { ...o, done: !o.done } : o) });
-    };
-    const addObj = teamId => {
-        if (!newObjText.trim())
-            return;
-        const team = teams.find(t => t.id === teamId);
-        if (!team)
-            return;
-        onSave({ ...team, objectives: [...(team.objectives || []), { id: crypto.randomUUID(), text: newObjText.trim(), done: false, createdAt: Date.now() }] });
-        setNewObjText('');
-    };
-    const removeObj = (teamId, objId) => {
-        const team = teams.find(t => t.id === teamId);
-        if (!team)
-            return;
-        onSave({ ...team, objectives: team.objectives.filter(o => o.id !== objId) });
-    };
-    const teamHistory = teamId => history.filter(h => h.teamId === teamId);
-    const teamPrograms = teamId => (programs || []).filter(p => p.teamId === teamId && !p.playerId);
-    const getTab = teamId => teamTab[teamId] || 'joueurs';
-    const setTab = (teamId, tab) => setTeamTab(t => ({ ...t, [teamId]: tab }));
-    // Séances personnalisées joueur
-    const openPlayerSess = (team, player, sess = null) => {
-        setPlayerSessModal({ team, player, sess });
-        setPlayerSessName(sess?.name || `Séance ${player.name}`);
-        setPlayerSessItems(sess?.items ? [...sess.items] : []);
-    };
-    const savePlayerSess = () => {
-        const { team, player, sess } = playerSessModal;
-        const newSess = { id: sess?.id || crypto.randomUUID(), name: playerSessName, items: playerSessItems, section: team.sport, coach_name: '', createdAt: Date.now(), playerId: player.id };
-        const updatedPlayer = { ...player, sessions: sess ? (player.sessions || []).map(s => s.id === sess.id ? newSess : s) : [...(player.sessions || []), newSess] };
-        const updatedTeam = { ...team, players: team.players.map(p => p.id === player.id ? updatedPlayer : p) };
-        onSave(updatedTeam);
-        setPlayerSessModal(null);
-    };
-    const deletePlayerSess = async (team, player, sessId) => {
-        if (!(await vcConfirm('Supprimer cette séance ?', { confirmLabel: "Supprimer" })))
-            return;
-        const updatedPlayer = { ...player, sessions: (player.sessions || []).filter(s => s.id !== sessId) };
-        onSave({ ...team, players: team.players.map(p => p.id === player.id ? updatedPlayer : p) });
-    };
-    return (React.createElement("div", null, React.createElement("div", { style: { display: 'flex', justifyContent: 'space-between', marginBottom: 14 } }, React.createElement("span", { style: { fontWeight: 700, fontSize: 15 } }, "\uD83D\uDC65 \u00C9quipes & joueurs"), React.createElement(ClubBtn, { onClick: openNewTeam, variant: "primary", size: "sm" }, "+ Nouvelle \u00E9quipe")), showForm && (React.createElement("div", { style: { background: C.surface, border: `2px solid ${C.or}`, borderRadius: 12, padding: 16, marginBottom: 14 } }, React.createElement("div", { style: { display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, marginBottom: 12 } }, React.createElement("label", { style: { display: 'flex', flexDirection: 'column', gap: 4, fontSize: 12, color: C.muted } }, "Nom de l'\u00E9quipe *", React.createElement("input", { value: form.name, onChange: e => setForm(f => ({ ...f, name: e.target.value })), style: iStyle, placeholder: "U18 Filles, S\u00E9niors A..." })), React.createElement("label", { style: { display: 'flex', flexDirection: 'column', gap: 4, fontSize: 12, color: C.muted } }, "Sport principal", React.createElement("select", { value: form.sport, onChange: e => setForm(f => ({ ...f, sport: e.target.value })), style: { ...iStyle, cursor: 'pointer' } }, React.createElement("option", { value: "volley" }, "\uD83C\uDFD0 Volley"), React.createElement("option", { value: "fitness" }, "\uD83C\uDFCB\uFE0F Fitness"), React.createElement("option", { value: "mobilite" }, "\uD83E\uDDB4 Mobilit\u00E9"), React.createElement("option", { value: "souplesse" }, "\uD83E\uDDD8 Souplesse")))), React.createElement("div", { style: { marginBottom: 12 } }, React.createElement("div", { style: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 } }, React.createElement("span", { style: { fontSize: 12, color: C.muted, fontWeight: 600 } }, "Joueurs (", form.players.length, ")"), React.createElement(ClubBtn, { onClick: openNewPlayer, variant: "outline", size: "sm" }, "+ Ajouter")), editPlayer && (React.createElement("div", { style: { background: C.bg, border: `1px solid ${C.border}`, borderRadius: 8, padding: 10, marginBottom: 8 } }, React.createElement("div", { style: { display: 'grid', gridTemplateColumns: '2fr 1fr 1fr', gap: 8, marginBottom: 8 } }, React.createElement("input", { value: playerForm.name, onChange: e => setPlayerForm(f => ({ ...f, name: e.target.value })), style: iStyle, placeholder: "Nom du joueur *" }), form.sport === 'volley' ? React.createElement("select", { value: playerForm.poste, onChange: e => setPlayerForm(f => ({ ...f, poste: e.target.value })), style: { ...iStyle, cursor: 'pointer' } }, React.createElement("option", { value: "" }, "Poste..."), POSTES_VOLLEY.map(p => React.createElement("option", { key: p, value: p }, p))) : React.createElement("div", null), React.createElement("select", { value: playerForm.niveau, onChange: e => setPlayerForm(f => ({ ...f, niveau: e.target.value })), style: { ...iStyle, cursor: 'pointer' } }, React.createElement("option", { value: "" }, "Niveau..."), ['Débutant', 'Intermédiaire', 'Avancé', 'Élite'].map(n => React.createElement("option", { key: n, value: n }, n)))), React.createElement("input", { value: playerForm.notes, onChange: e => setPlayerForm(f => ({ ...f, notes: e.target.value })), style: { ...iStyle, marginBottom: 8 }, placeholder: "Notes (optionnel)" }), React.createElement("div", { style: { display: 'flex', gap: 6 } }, React.createElement(ClubBtn, { onClick: savePlayer, variant: "primary", size: "sm", disabled: !playerForm.name.trim() }, "\u2713 Valider"), React.createElement(ClubBtn, { onClick: () => setEditPlayer(null), variant: "ghost", size: "sm" }, "Annuler")))), form.players.map(p => (React.createElement("div", { key: p.id, style: { display: 'flex', alignItems: 'center', gap: 8, padding: '6px 10px', background: C.bg, borderRadius: 7, marginBottom: 4 } }, React.createElement("span", { style: { flex: 1, fontSize: 13, fontWeight: 600 } }, p.name), p.poste && React.createElement("span", { style: { fontSize: 10, color: sectColor(form.sport), background: sectColor(form.sport) + '15', borderRadius: 4, padding: '1px 6px' } }, p.poste), p.niveau && React.createElement("span", { style: { fontSize: 10, color: C.muted } }, p.niveau), React.createElement("button", { onClick: () => { setPlayerForm({ ...p }); setEditPlayer(p.id); }, style: { background: 'none', border: 'none', cursor: 'pointer', color: C.muted, fontSize: 13 } }, "\u270F\uFE0F"), React.createElement("button", { onClick: () => removePlayer(p.id), style: { background: 'none', border: 'none', cursor: 'pointer', color: C.rougeText, fontSize: 14 } }, "\u2715"))))), React.createElement("div", { style: { display: 'flex', gap: 8 } }, React.createElement(ClubBtn, { onClick: saveTeam, variant: "primary", disabled: !form.name.trim() }, "\uD83D\uDCBE Enregistrer"), React.createElement(ClubBtn, { onClick: () => setShowForm(false), variant: "ghost" }, "Annuler")))), teams.length === 0 && !showForm && (React.createElement("div", { style: { textAlign: 'center', color: C.hint, marginTop: 40 } }, React.createElement("div", { style: { fontSize: 40, marginBottom: 10 } }, "\uD83D\uDC65"), "Aucune \u00E9quipe. Cr\u00E9ez-en une pour suivre vos joueurs.")), teams.map(team => {
-        const isExp = expandedTeam === team.id;
-        const sc = sectColor(team.sport);
-        const hCount = teamHistory(team.id).length;
-        const doneObjs = (team.objectives || []).filter(o => o.done).length;
-        const totalObjs = (team.objectives || []).length;
-        const tab = getTab(team.id);
-        return (React.createElement("div", { key: team.id, style: { background: C.surface, border: `1px solid ${isExp ? sc : C.border}`, borderRadius: 12, marginBottom: 10, overflow: 'hidden' } }, React.createElement("div", { style: { padding: '12px 14px', display: 'flex', alignItems: 'center', gap: 10, cursor: 'pointer' }, onClick: () => setExpandedTeam(isExp ? null : team.id) }, React.createElement("div", { style: { width: 36, height: 36, borderRadius: 8, background: sc, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 800, fontSize: 14, flexShrink: 0 } }, team.name.slice(0, 2).toUpperCase()), React.createElement("div", { style: { flex: 1, minWidth: 0 } }, React.createElement("div", { style: { fontWeight: 700, fontSize: 14, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' } }, team.name), React.createElement("div", { style: { fontSize: 11, color: C.muted, display: 'flex', gap: 8, flexWrap: 'wrap' } }, React.createElement("span", null, team.players?.length || 0, " joueur", (team.players?.length || 0) > 1 ? 's' : ''), totalObjs > 0 && React.createElement("span", { style: { color: doneObjs === totalObjs ? '#10B981' : C.muted } }, "\uD83C\uDFAF ", doneObjs, "/", totalObjs), hCount > 0 && React.createElement("span", null, "\uD83D\uDCC5 ", hCount, " s\u00E9ance", hCount > 1 ? 's' : ''), teamPrograms(team.id).length > 0 && React.createElement("span", null, "\uD83D\uDCCB ", teamPrograms(team.id).length, " programme", teamPrograms(team.id).length > 1 ? 's' : ''))), React.createElement("div", { style: { display: 'flex', gap: 6, flexShrink: 0 } }, React.createElement(ClubBtn, { onClick: e => { e.stopPropagation(); openEditTeam(team); }, variant: "ghost", size: "sm" }, "\u270F\uFE0F"), React.createElement(ClubBtn, { onClick: e => { e.stopPropagation(); deleteTeam(team.id); }, variant: "danger", size: "sm" }, "\uD83D\uDDD1"), React.createElement("span", { style: { color: C.muted, fontSize: 14 } }, isExp ? '▲' : '▼'))), isExp && (React.createElement("div", { style: { borderTop: `1px solid ${C.border}` } }, React.createElement("div", { style: { display: 'flex', borderBottom: `1px solid ${C.border}`, background: C.bg } }, [['joueurs', '👥', 'Joueurs'], ['seances', '📋', 'Séances perso'], ['programmes', '📅', 'Programmes'], ['historique', '🕘', 'Historique'], ['membres', '🧑‍🤝‍🧑', 'Membres']].map(([k, em, lbl]) => (React.createElement("button", { key: k, onClick: () => setTab(team.id, k), style: {
-                padding: isMobile ? '8px 4px' : '8px 12px', border: 'none', background: 'none', cursor: 'pointer',
-                flex: isMobile ? (tab === k ? 2 : 1) : '0 0 auto', minWidth: 0,
-                fontSize: isMobile ? (tab === k ? 11 : 15) : 12,
-                fontWeight: tab === k ? 700 : 400, color: tab === k ? sc : C.muted,
-                borderBottom: tab === k ? `3px solid ${sc}` : '3px solid transparent', whiteSpace: 'nowrap',
-                display: 'flex', flexDirection: isMobile ? 'column' : 'row', alignItems: 'center', justifyContent: 'center', gap: isMobile ? 2 : 4, overflow: 'hidden',
-            } }, isMobile
-                ? React.createElement(React.Fragment, null,
-                    React.createElement("span", { style: { fontSize: 15, lineHeight: 1 } }, em),
-                    tab === k && React.createElement("span", { style: { fontSize: 9, textOverflow: 'ellipsis', overflow: 'hidden', maxWidth: '100%' } }, lbl))
-                : em + ' ' + lbl)))), tab === 'joueurs' && (React.createElement("div", { style: { padding: '12px 14px' } }, (team.players || []).length === 0 ? (React.createElement("div", { style: { color: C.hint, fontSize: 13, textAlign: 'center', padding: '16px 0' } }, "Aucun joueur dans cette \u00E9quipe")) : (React.createElement("div", { style: { display: 'flex', flexDirection: 'column', gap: 6 } }, team.players.map(p => (React.createElement("div", { key: p.id, style: { background: C.bg, border: `1px solid ${C.border}`, borderRadius: 8, padding: '8px 12px', display: 'flex', alignItems: 'center', gap: 8 } }, React.createElement("div", { style: { width: 32, height: 32, borderRadius: 6, background: sc + '20', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 800, fontSize: 12, color: sc } }, p.name.slice(0, 2).toUpperCase()), React.createElement("div", { style: { flex: 1 } }, React.createElement("div", { style: { fontWeight: 600, fontSize: 13 } }, p.name), React.createElement("div", { style: { fontSize: 11, color: C.muted, display: 'flex', gap: 6 } }, p.poste && React.createElement("span", { style: { color: sc } }, p.poste), p.niveau && React.createElement("span", null, p.niveau), (p.sessions || []).length > 0 && React.createElement("span", null, (p.sessions || []).length, " s\u00E9ance", (p.sessions || []).length > 1 ? 's' : '', " perso")))))))), React.createElement("div", { style: { marginTop: 14, paddingTop: 12, borderTop: `1px solid ${C.border}` } }, React.createElement("div", { style: { fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: 1, color: C.muted, marginBottom: 7 } }, "\uD83C\uDFAF Objectifs de l'\u00E9quipe"), (team.objectives || []).map(obj => (React.createElement("div", { key: obj.id, style: { display: 'flex', alignItems: 'center', gap: 8, padding: '5px 0', borderBottom: `1px solid ${C.border}` } }, React.createElement("button", { onClick: () => toggleObj(team.id, obj.id), style: { width: 22, height: 22, borderRadius: 6, cursor: 'pointer', flexShrink: 0, border: `2px solid ${obj.done ? '#10B981' : C.border}`, background: obj.done ? '#10B981' : 'transparent', color: '#fff', fontSize: 13 } }, obj.done ? '✓' : ''), React.createElement("span", { style: { flex: 1, fontSize: 13, textDecoration: obj.done ? 'line-through' : 'none', color: obj.done ? C.muted : C.text } }, obj.text), React.createElement("button", { onClick: () => removeObj(team.id, obj.id), style: { background: 'none', border: 'none', color: C.rougeText, cursor: 'pointer', fontSize: 14 } }, "\u2715")))), React.createElement("div", { style: { display: 'flex', gap: 6, marginTop: 8 } }, React.createElement("input", { value: newObjText, onChange: e => setNewObjText(e.target.value), onKeyDown: e => e.key === 'Enter' && addObj(team.id), placeholder: "Nouvel objectif...", style: { ...iStyle, flex: 1, fontSize: 12 } }), React.createElement(ClubBtn, { onClick: () => addObj(team.id), variant: "outline", size: "sm", disabled: !newObjText.trim() }, "+"))))), tab === 'seances' && (React.createElement("div", { style: { padding: '12px 14px' } }, (team.players || []).length === 0 ? (React.createElement("div", { style: { color: C.hint, fontSize: 13, textAlign: 'center', padding: '16px 0' } }, "Ajoutez des joueurs pour cr\u00E9er leurs s\u00E9ances personnalis\u00E9es")) : (team.players || []).map(player => (React.createElement("div", { key: player.id, style: { background: C.bg, border: `1px solid ${C.border}`, borderRadius: 10, padding: '10px 12px', marginBottom: 10 } }, React.createElement("div", { style: { display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 } }, React.createElement("div", null, React.createElement("span", { style: { fontWeight: 700, fontSize: 13 } }, player.name), player.poste && React.createElement("span", { style: { fontSize: 10, color: sc, background: sc + '15', borderRadius: 4, padding: '1px 6px', marginLeft: 6 } }, player.poste)), React.createElement(ClubBtn, { onClick: () => openPlayerSess(team, player), variant: "outline", size: "sm" }, "+ Cr\u00E9er s\u00E9ance")), (player.sessions || []).length === 0 ? (React.createElement("div", { style: { fontSize: 12, color: C.hint } }, "Aucune s\u00E9ance personnalis\u00E9e")) : (player.sessions || []).map(sess => (React.createElement("div", { key: sess.id, style: { background: C.surface, border: `1px solid ${C.border}`, borderRadius: 8, padding: '8px 10px', marginBottom: 6, display: 'flex', alignItems: 'center', gap: 8 } }, React.createElement("div", { style: { flex: 1 } }, React.createElement("div", { style: { fontWeight: 600, fontSize: 12 } }, sess.name), React.createElement("div", { style: { fontSize: 11, color: C.muted } }, (sess.items || []).length, " exercices")), React.createElement(ClubBtn, { onClick: () => onLaunch({ ...sess, teamId: team.id }), variant: "primary", size: "sm" }, "\uD83D\uDE80"), React.createElement(ClubBtn, { onClick: () => openPlayerSess(team, player, sess), variant: "ghost", size: "sm" }, "\u270F\uFE0F"), React.createElement(ClubBtn, { onClick: () => onExportPlayer(sess, player), variant: "ghost", size: "sm" }, "\uD83D\uDCE4"), React.createElement(ClubBtn, { onClick: () => deletePlayerSess(team, player, sess.id), variant: "danger", size: "sm" }, "\uD83D\uDDD1"))))))))), tab === 'programmes' && (React.createElement("div", { style: { padding: '12px 14px' } }, teamPrograms(team.id).length === 0 ? (React.createElement("div", { style: { color: C.hint, fontSize: 13, textAlign: 'center', padding: '16px 0' } }, React.createElement("div", { style: { marginBottom: 8 } }, "Aucun programme li\u00E9 \u00E0 cette \u00E9quipe."), React.createElement("div", { style: { fontSize: 12 } }, "Cr\u00E9ez un programme dans l'onglet Programmes et associez-le \u00E0 ", team.name, "."))) : teamPrograms(team.id).map(prog => (React.createElement("div", { key: prog.id, style: { background: C.bg, border: `1px solid ${C.border}`, borderRadius: 8, padding: '10px 12px', marginBottom: 8 } }, React.createElement("div", { style: { fontWeight: 600, fontSize: 13 } }, prog.name), React.createElement("div", { style: { fontSize: 11, color: C.muted } }, (prog.sessionIds || []).length, " s\u00E9ance", (prog.sessionIds || []).length > 1 ? 's' : '')))))), tab === 'historique' && (React.createElement("div", { style: { padding: '12px 14px' } }, teamHistory(team.id).length === 0 ? (React.createElement("div", { style: { color: C.hint, fontSize: 13, textAlign: 'center', padding: '16px 0' } }, "Aucune s\u00E9ance enregistr\u00E9e pour cette \u00E9quipe")) : [...teamHistory(team.id)].reverse().map((h, i) => {
-            const presenceData = h.note?.presence || {};
-            const presents = Object.values(presenceData).filter(v => v === 'present').length;
-            const absents = Object.values(presenceData).filter(v => v === 'absent').length;
-            const retards = Object.values(presenceData).filter(v => v === 'retard').length;
-            const hasPresence = Object.keys(presenceData).length > 0;
-            const hKey = `${team.id}_hist_${i}`;
-            const isHistExp = teamTab[hKey];
-            return (React.createElement("div", { key: i, style: { background: C.bg, border: `1px solid ${C.border}`, borderRadius: 8, marginBottom: 8, overflow: 'hidden' } }, React.createElement("div", { style: { padding: '10px 12px', cursor: 'pointer' }, onClick: () => setTeamTab(t => ({ ...t, [hKey]: !t[hKey] })) }, React.createElement("div", { style: { display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' } }, React.createElement("div", { style: { flex: 1 } }, React.createElement("div", { style: { fontWeight: 600, fontSize: 13 } }, h.sessionName), React.createElement("div", { style: { fontSize: 11, color: C.muted, marginTop: 2 } }, new Date(h.date).toLocaleDateString('fr-FR'), " \u00B7 ", h.doneCount, "/", h.exerciseCount, " exercices", h.note?.etat_groupe && React.createElement("span", { style: { marginLeft: 6 } }, h.note.etat_groupe)), hasPresence && (React.createElement("div", { style: { fontSize: 11, marginTop: 3, display: 'flex', gap: 8 } }, presents > 0 && React.createElement("span", { style: { color: '#10B981' } }, "\u2713 ", presents), absents > 0 && React.createElement("span", { style: { color: C.rougeText } }, "\u2717 ", absents), retards > 0 && React.createElement("span", { style: { color: C.or } }, "\u23F0 ", retards))), h.note?.positifs && React.createElement("div", { style: { fontSize: 11, color: '#10B981', marginTop: 3 } }, "\u2705 ", h.note.positifs), h.note?.negatifs && React.createElement("div", { style: { fontSize: 11, color: C.rougeText, marginTop: 2 } }, "\u26A0\uFE0F ", h.note.negatifs)), React.createElement("span", { style: { color: C.muted, fontSize: 12, flexShrink: 0 } }, isHistExp ? '▲' : '▼'))), isHistExp && (h.exercises || []).length > 0 && (React.createElement("div", { style: { borderTop: `1px solid ${C.border}`, padding: '8px 12px', background: C.surface } }, React.createElement("div", { style: { fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: 1, color: C.muted, marginBottom: 6 } }, "D\u00E9tail des exercices"), h.exercises.map((ex, j) => (React.createElement("div", { key: j, style: { display: 'flex', alignItems: 'flex-start', gap: 8, padding: '5px 0', borderBottom: j < h.exercises.length - 1 ? `1px solid ${C.border}` : 'none', opacity: ex.done === false ? 0.45 : 1 } }, React.createElement("span", { style: { fontSize: 13, flexShrink: 0 } }, ex.done === false ? '○' : '✓'), React.createElement("div", { style: { flex: 1 } }, React.createElement("div", { style: { fontSize: 12, fontWeight: 600 } }, ex.name, ex.evolution && React.createElement("span", { style: { fontSize: 10, color: C.or, marginLeft: 5 } }, "\uD83D\uDD01 ", ex.evolution)), React.createElement("div", { style: { display: 'flex', gap: 8, marginTop: 2, flexWrap: 'wrap' } }, ex.sets && React.createElement("span", { style: { fontSize: 10, color: C.muted } }, ex.sets, " s\u00E9ries"), ex.reps && React.createElement("span", { style: { fontSize: 10, color: C.muted } }, ex.reps, " r\u00E9p."), ex.duration && React.createElement("span", { style: { fontSize: 10, color: C.muted } }, fmtTime(ex.duration)), ex.note && React.createElement("span", { style: { fontSize: 10, color: C.hint, fontStyle: 'italic' } }, ex.note))))))))));
-        }))))), tab === 'membres' && React.createElement(TeamMembersTab, { teamId: team.id, myUserId: myUserId })));
-    }), playerSessModal && (React.createElement("div", { onClick: () => setPlayerSessModal(null), style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2500, display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '20px 12px', overflowY: 'auto' } }, React.createElement("div", { onClick: e => e.stopPropagation(), style: { width: '100%', maxWidth: 640, background: C.surface, borderRadius: 14, overflow: 'hidden' } }, React.createElement("div", { style: { background: C.noir, padding: '14px 18px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' } }, React.createElement("div", null, React.createElement("div", { style: { color: '#fff', fontWeight: 700, fontSize: 15 } }, playerSessModal.sess ? '✏️ Modifier' : '+ Créer', " s\u00E9ance \u2014 ", playerSessModal.player.name), React.createElement("div", { style: { color: C.or, fontSize: 12, marginTop: 2 } }, playerSessModal.team.name)), React.createElement("button", { onClick: () => setPlayerSessModal(null), style: { background: 'rgba(255,255,255,0.15)', border: 'none', color: '#fff', borderRadius: 7, width: 30, height: 30, cursor: 'pointer', fontSize: 15 } }, "\u2715")), React.createElement("div", { style: { padding: '14px 16px' } }, React.createElement("input", { value: playerSessName, onChange: e => setPlayerSessName(e.target.value), placeholder: "Nom de la s\u00E9ance...", style: { width: '100%', padding: '8px 12px', border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 14, marginBottom: 12 } }), React.createElement("div", { style: { marginBottom: 10 } }, playerSessItems.map((item, i) => (React.createElement(SessionRow, { key: item.id + i, item: item, idx: i, total: playerSessItems.length, onUpdate: p => setPlayerSessItems(its => its.map((it, j) => j === i ? { ...it, ...p } : it)), onRemove: () => setPlayerSessItems(its => its.filter((_, j) => j !== i)), onMoveUp: () => {
-            if (i === 0)
-                return;
-            const n = [...playerSessItems];
-            [n[i - 1], n[i]] = [n[i], n[i - 1]];
-            setPlayerSessItems(n);
-        }, onMoveDown: () => {
-            if (i === playerSessItems.length - 1)
-                return;
-            const n = [...playerSessItems];
-            [n[i], n[i + 1]] = [n[i + 1], n[i]];
-            setPlayerSessItems(n);
-        }, onShowDetail: ex => setDetailEx({ ex, section: playerSessModal.team.sport }) })))), React.createElement(PlayerSessExPicker, { section: playerSessModal.team.sport, onAdd: ex => setPlayerSessItems(its => [...its, { ...ex, id: generateId(), session_sets: ex.sets_default ?? 3 }]) }), React.createElement("div", { style: { display: 'flex', gap: 8, marginTop: 14 } }, React.createElement(ClubBtn, { onClick: savePlayerSess, variant: "primary", disabled: !playerSessName.trim() }, "\uD83D\uDCBE Enregistrer"), React.createElement(ClubBtn, { onClick: () => setPlayerSessModal(null), variant: "ghost" }, "Annuler")))))), detailEx && React.createElement(ExerciseModal, { ex: detailEx.ex, section: detailEx.section, onClose: () => { markModalClosed(); setDetailEx(null); }, inSession: true }),
-        shareProgModal && React.createElement("div", {
-            onClick: () => setShareProgModal(null),
-            style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.6)', zIndex: 2500, display: 'flex', alignItems: 'flex-start', justifyContent: 'center', padding: '20px 12px', overflowY: 'auto' }
-        }, React.createElement("div", {
-            onClick: e => e.stopPropagation(),
-            style: { width: '100%', maxWidth: 420, background: C.surface, borderRadius: 14, overflow: 'hidden' }
-        },
-            React.createElement("div", { style: { background: C.noir, padding: '14px 18px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' } },
-                React.createElement("div", { style: { color: '#fff', fontWeight: 700, fontSize: 15 } }, "\uD83D\uDD17 Partager \u2014 ", shareProgModal.name),
-                React.createElement("button", { onClick: () => setShareProgModal(null), style: { background: 'rgba(255,255,255,0.15)', border: 'none', color: '#fff', borderRadius: 7, width: 30, height: 30, cursor: 'pointer', fontSize: 15 } }, "\u2715")),
-            React.createElement("div", { style: { padding: '14px 16px' } },
-                React.createElement(ShareControls, {
-                    objectId: shareProgModal.id, table: "programs", sharesTable: "program_shares",
-                    isShared: !!shareProgModal.is_shared,
-                    onToggleShared: async (val) => {
-                        onSaveProgram({ ...shareProgModal, is_shared: val });
-                        setShareProgModal((p) => p ? { ...p, is_shared: val } : p);
-                        await onCascadeShareIsShared?.(shareProgModal, val);
-                    },
-                    onTargetShared: (coachId) => onCascadeShareTargeted?.(shareProgModal, coachId),
-                })
-            )
-        ))));
-}
-// ─── MINI EXERCISE PICKER for player sessions ─────────────────────
-// ── PlayerSessExPicker ──
-function PlayerSessExPicker({ section, onAdd }) {
-    const [search, setSearch] = useState('');
-    const [open, setOpen] = useState(false);
-    const dbKey = { volley: 'VOLLEY_DB_RAW', fitness: 'FITNESS_DB_RAW', mobilite: 'MOBILITY_DB_RAW', souplesse: 'FLEXY_DB_RAW', pliometrie: 'PLYO_DB_RAW', cross: 'CROSS_DB_RAW', prevention: 'PREVENTION_DB_RAW' }[section] || 'FITNESS_DB_RAW';
-    // Lecture directe des variables globales (peuplées par loadCatalogFromSupabase),
-    // remplace l'ancien accès via window._SPORT_DB.
-    const dbMap = { VOLLEY_DB_RAW, FITNESS_DB_RAW, MOBILITY_DB_RAW, FLEXY_DB_RAW, PLYO_DB_RAW, CROSS_DB_RAW, PREVENTION_DB_RAW };
-    const allExercises = dbMap[dbKey] || [];
-    const filtered = search.trim().length >= 2
-        ? allExercises.filter(ex => (ex.name || ex.titre || '').toLowerCase().includes(search.toLowerCase())).slice(0, 10)
-        : [];
-    return (React.createElement("div", { style: { position: 'relative' } }, React.createElement("input", { value: search, onChange: e => { setSearch(e.target.value); setOpen(true); }, onFocus: () => setOpen(true), placeholder: "Rechercher un exercice \u00E0 ajouter...", style: { width: '100%', padding: '8px 12px', border: `1px solid ${C.border}`, borderRadius: 8, fontSize: 13 } }), open && filtered.length > 0 && (React.createElement("div", { style: { position: 'absolute', top: 'calc(100% + 4px)', left: 0, right: 0, zIndex: 200, background: C.surface, border: `1px solid ${C.border}`, borderRadius: 10, boxShadow: '0 8px 24px rgba(0,0,0,0.12)', maxHeight: 240, overflowY: 'auto' } }, filtered.map(ex => (React.createElement("button", { key: ex.id, onClick: () => { onAdd(ex); setSearch(''); setOpen(false); }, style: {
-            display: 'block', width: '100%', padding: '9px 14px', border: 'none', background: 'none',
-            textAlign: 'left', cursor: 'pointer', fontSize: 13, borderBottom: `1px solid ${C.border}`,
-            fontWeight: 500
-        }, onMouseEnter: e => e.currentTarget.style.background = C.bg, onMouseLeave: e => e.currentTarget.style.background = 'none' }, ex.name || ex.titre)))))));
-}
 // ─────────────────────────── PDF PRINT ───────────────────────────
 // ── PrintModal ──
 function PrintModal({ session, onClose }) {
@@ -5404,78 +4620,7 @@ function PrintModal({ session, onClose }) {
         ['evolutions', '🔁 Évolutions (Volley)'],
     ].map(([k, label]) => (React.createElement("label", { key: k, style: { display: 'flex', alignItems: 'center', gap: 10, cursor: 'pointer', padding: '8px 12px', background: opts[k] ? C.rougeLight : C.bg, border: `1.5px solid ${opts[k] ? C.rouge : C.border}`, borderRadius: 8 } }, React.createElement("input", { type: "checkbox", checked: opts[k], onChange: () => toggle(k), style: { accentColor: C.rouge, width: 16, height: 16 } }), React.createElement("span", { style: { fontSize: 13, color: opts[k] ? C.rouge : C.text, fontWeight: opts[k] ? 600 : 400 } }, label))))), React.createElement("div", { style: { display: 'flex', gap: 8, marginTop: 16 } }, React.createElement(ClubBtn, { onClick: doPrint, variant: "primary", size: "lg" }, "\uD83D\uDDA8\uFE0F Imprimer / Enregistrer PDF"), React.createElement(ClubBtn, { onClick: onClose, variant: "ghost" }, "Annuler")), React.createElement("p", { style: { fontSize: 11, color: C.hint, marginTop: 10 } }, "Dans la fen\u00EAtre d'impression, choisissez \"Enregistrer en PDF\" comme destination pour obtenir un fichier PDF.")))));
 }
-// ════════════════════════════════════════════════════════════════════
-// MULTI-POSTE COMPONENTS
-// ════════════════════════════════════════════════════════════════════
-// ─────────────────────────── COLUMN CONFIG MODAL ───────────────────────────
-// ─── DRAG & DROP HOOK ────────────────────────────────────────────
-// ── useDragReorder ──
-function useDragReorder(items, onReorder) {
-    const dragIdx = useRef(null);
-    const dragOverIdx = useRef(null);
-    const touchStartY = useRef(0);
-    const touchItem = useRef(null);
-    const [dragging, setDragging] = useState(null);
-    const onDragStart = (i, e) => {
-        dragIdx.current = i;
-        setDragging(i);
-        if (e && e.dataTransfer) {
-            e.dataTransfer.setData('text/plain', String(i));
-            e.dataTransfer.effectAllowed = 'move';
-        }
-    };
-    const onDragOver = (e, i) => { e.preventDefault(); dragOverIdx.current = i; };
-    const onDrop = (e, i) => {
-        e.preventDefault();
-        const from = dragIdx.current;
-        const to = i;
-        if (from === null || from === to) {
-            setDragging(null);
-            return;
-        }
-        const next = [...items];
-        const [moved] = next.splice(from, 1);
-        next.splice(to, 0, moved);
-        onReorder(next);
-        dragIdx.current = null;
-        dragOverIdx.current = null;
-        setDragging(null);
-    };
-    const onDragEnd = () => { dragIdx.current = null; setDragging(null); };
-    // Touch support
-    const onTouchStart = (e, i) => {
-        touchStartY.current = e.touches[0].clientY;
-        touchItem.current = i;
-        dragIdx.current = i;
-        setTimeout(() => setDragging(i), 300); // long press
-    };
-    const onTouchMove = (e) => { e.preventDefault(); };
-    const onTouchEnd = (e, containerRef) => {
-        if (dragIdx.current === null)
-            return;
-        const y = e.changedTouches[0].clientY;
-        const container = containerRef?.current;
-        if (container) {
-            const children = Array.from(container.children);
-            let targetIdx = dragIdx.current;
-            children.forEach((child, i) => {
-                const rect = child.getBoundingClientRect();
-                if (y >= rect.top && y <= rect.bottom)
-                    targetIdx = i;
-            });
-            if (targetIdx !== dragIdx.current) {
-                const next = [...items];
-                const [moved] = next.splice(dragIdx.current, 1);
-                next.splice(targetIdx, 0, moved);
-                onReorder(next);
-            }
-        }
-        dragIdx.current = null;
-        touchItem.current = null;
-        setDragging(null);
-    };
-    return { dragging, onDragStart, onDragOver, onDrop, onDragEnd, onTouchStart, onTouchMove, onTouchEnd };
-}
+
 // ─── COLUMN ASSIGN PILL (inline in SessionRow) ───────────────────
 // ── ColumnAssignPill ──
 function ColumnAssignPill({ item, columns, onUpdate }) {
@@ -5624,18 +4769,7 @@ function CircuitsBuilder({ circuits, onChange }) {
 // Les items qui composent le circuit gardent leur propre repos INDIVIDUEL (entre exercices du même tour),
 // mais le nombre de séries et le repos entre tours sont désormais portés par le circuit, pas par chaque item.
 
-function buildCircuitSequence(items, circuit) {
-    const circuitItems = circuit.itemIds.map((id) => items.find((it) => it.id === id)).filter(Boolean);
-    if (circuitItems.length === 0) return [];
-    const setsCount = +(circuit.sets || 3);
-    const sequence = [];
-    for (let round = 1; round <= setsCount; round++) {
-        circuitItems.forEach((item, idx) => {
-            sequence.push({ itemId: item.id, round, totalRounds: setsCount, isLastInRound: idx === circuitItems.length - 1 });
-        });
-    }
-    return sequence;
-}
+
 
 // Déplie un circuit en items d'exécution à 1 série chacun, en reprenant le repos individuel
 // de chaque exercice pour l'enchaînement intra-tour, et le repos du circuit entre les tours.
@@ -6620,53 +5754,20 @@ function TemplatesPanel({ templates, onUse, onDelete, onToggleTemplateShared, se
         }));
 }
 
-// ─── Logique volleyball pure : rotation, libéro, service, côté de terrain ───
-// ─── Logique volleyball pure : rotation, libéro, service, côté de terrain ───
-const REF_FRONT_ROW = new Set([2, 3, 4]);
-const REF_BACK_ROW = new Set([1, 5, 6]);
 
-function refCreateTeamState(startingLineup, liberoNumber) {
-    return {
-        lineup: { ...startingLineup },
-        libero: liberoNumber || null,
-        liberoActive: false,
-        liberoReplacedPos: null,
-        liberoOriginalPlayer: null,
-    };
-}
 
-function refRotateTeam(team) {
-    let lineupBeforeRotation = team.lineup;
-    if (team.liberoActive) {
-        lineupBeforeRotation = { ...team.lineup, [team.liberoReplacedPos]: team.liberoOriginalPlayer };
-    }
-    const newLineup = {
-        1: lineupBeforeRotation[2], 2: lineupBeforeRotation[3], 3: lineupBeforeRotation[4],
-        4: lineupBeforeRotation[5], 5: lineupBeforeRotation[6], 6: lineupBeforeRotation[1],
-    };
-    return { ...team, lineup: newLineup, liberoActive: false, liberoReplacedPos: null, liberoOriginalPlayer: null };
-}
 
-function refLiberoSwapAvailable(team) {
-    if (!team.libero || team.liberoActive) return false;
-    return [...REF_BACK_ROW].some((pos) => team.lineup[pos] !== team.libero);
-}
 
-function refEligibleLiberoPositions(team) {
-    if (!team.libero || team.liberoActive) return [];
-    return [...REF_BACK_ROW].filter((pos) => team.lineup[pos] !== team.libero).map((pos) => ({ pos, currentPlayer: team.lineup[pos] }));
-}
 
-function refApplyLiberoSwap(team, pos) {
-    if (!REF_BACK_ROW.has(pos)) throw new Error("Le libéro ne peut entrer qu'en zone arrière.");
-    const replacing = team.lineup[pos];
-    return { ...team, lineup: { ...team.lineup, [pos]: team.libero }, liberoActive: true, liberoReplacedPos: pos, liberoOriginalPlayer: replacing };
-}
 
-function refWithdrawLibero(team) {
-    if (!team.liberoActive) return team;
-    return { ...team, lineup: { ...team.lineup, [team.liberoReplacedPos]: team.liberoOriginalPlayer }, liberoActive: false, liberoReplacedPos: null, liberoOriginalPlayer: null };
-}
+
+
+
+
+
+
+
+
 
 
 
@@ -6754,13 +5855,7 @@ function applySubstitution(tracker, pos, outgoingNumber, incomingNumber) {
     };
 }
 
-// Liste des joueurs du banc actuellement éligibles pour entrer (non verrouillés, non déjà sur le terrain).
-function availableIncomingPlayers(tracker, roster, onCourtNumbers) {
-    return roster
-        .filter((p) => !p.libero)
-        .map((p) => p.number)
-        .filter((num) => !onCourtNumbers.has(num) && !isPlayerLocked(tracker, num));
-}
+
 
 
 
@@ -6805,13 +5900,7 @@ function rotateTeam(team) {
     return { ...team, lineup: newLineup, activeLibero: null, liberoReplacedPos: null, liberoOriginalPlayer: null };
 }
 
-// Postes arrière actuellement éligibles pour une entrée de libéro (dès le début du set, pas besoin d'attendre une rotation).
-function eligibleLiberoEntryPositions(team) {
-    if (team.liberos.length === 0 || team.activeLibero) return [];
-    return [...LIB_BACK_ROW]
-        .filter((pos) => !team.liberos.includes(team.lineup[pos]))
-        .map((pos) => ({ pos, currentPlayer: team.lineup[pos] }));
-}
+
 
 function enterLibero(team, liberoNumber, pos) {
     if (!LIB_BACK_ROW.has(pos)) throw new Error('Le libéro ne peut entrer qu\'en zone arrière.');
@@ -6835,14 +5924,7 @@ function swapBetweenLiberos(team, newLiberoNumber) {
     return { ...team, lineup: { ...team.lineup, [team.liberoReplacedPos]: newLiberoNumber }, activeLibero: newLiberoNumber };
 }
 
-function withdrawLibero(team) {
-    if (!team.activeLibero) return team;
-    return {
-        ...team,
-        lineup: { ...team.lineup, [team.liberoReplacedPos]: team.liberoOriginalPlayer },
-        activeLibero: null, liberoReplacedPos: null, liberoOriginalPlayer: null,
-    };
-}
+
 
 
 
@@ -7550,154 +6632,9 @@ function RefereeMode({ matchSetup, onSaveHistory, onClose, isDesktop }) {
 }
 
 
-function Scorer({ teams, onClose }) {
-    const [teamAName, setTeamAName] = useState('Domicile');
-    const [teamBName, setTeamBName] = useState('Extérieur');
-    const [pointsA, setPointsA] = useState(0);
-    const [pointsB, setPointsB] = useState(0);
-    const [setsA, setSetsA] = useState(0);
-    const [setsB, setSetsB] = useState(0);
-    const [servingTeam, setServingTeam] = useState('A');
-    const [setHistory, setSetHistory] = useState([]); // [{a, b}] sets terminés
-    const [showTeamPicker, setShowTeamPicker] = useState(null); // 'A' | 'B' | null
-    const [sideSwapped, setSideSwapped] = useState(false);
-    const [timeoutsUsed, setTimeoutsUsed] = useState({ A: 0, B: 0 });
-    const [activeTimeout, setActiveTimeout] = useState(null); // 'A' | 'B' | null
 
-    const isMatchPoint = (team) => {
-        const [p, o] = team === 'A' ? [pointsA, pointsB] : [pointsB, pointsA];
-        const target = (setsA + setsB) === 4 ? 15 : 25; // 5e set en 15 points
-        return p >= target - 1 && p - o >= 1;
-    };
 
-    function addPoint(team) {
-        setServingTeam(team);
-        if (team === 'A') setPointsA((p) => p + 1);
-        else setPointsB((p) => p + 1);
-    }
-    function removePoint(team) {
-        if (team === 'A') setPointsA((p) => Math.max(0, p - 1));
-        else setPointsB((p) => Math.max(0, p - 1));
-    }
 
-    function endSet() {
-        setSetHistory((h) => [...h, { a: pointsA, b: pointsB }]);
-        if (pointsA > pointsB) setSetsA((s) => s + 1);
-        else setSetsB((s) => s + 1);
-        setPointsA(0);
-        setPointsB(0);
-        setTimeoutsUsed({ A: 0, B: 0 });
-    }
-    function useTimeout(team) {
-        if (timeoutsUsed[team] >= 2) return;
-        setTimeoutsUsed((t) => ({ ...t, [team]: t[team] + 1 }));
-        setActiveTimeout(team);
-    }
-
-    async function resetMatch() {
-        if (!(await vcConfirm('Réinitialiser complètement le match ?', { confirmLabel: "Réinitialiser" }))) return;
-        setPointsA(0); setPointsB(0); setSetsA(0); setSetsB(0); setSetHistory([]); setServingTeam('A');
-        setTimeoutsUsed({ A: 0, B: 0 });
-    }
-
-    const target = (setsA + setsB) === 4 ? 15 : 25;
-    const setPoint = pointsA >= target - 1 || pointsB >= target - 1;
-    const matchOver = setsA === 3 || setsB === 3;
-
-    return React.createElement('div', { style: { position: 'fixed', inset: 0, background: '#0a0a0a', zIndex: 3000, display: 'flex', flexDirection: 'column', touchAction: 'manipulation' } },
-        React.createElement('div', { style: { background: C.noir, borderBottom: '3px solid ' + C.or, padding: '10px 16px', flexShrink: 0, display: 'flex', justifyContent: 'space-between', alignItems: 'center' } },
-            React.createElement('div', { style: { color: '#fff', fontWeight: 800, fontSize: 15 } }, '🏐 Scoreur — Set ' + (setsA + setsB + 1)),
-            React.createElement('div', { style: { display: 'flex', gap: 10, alignItems: 'center' } },
-                React.createElement('button', { onClick: () => setSideSwapped((v) => !v), style: { background: 'none', border: '1px solid #444', color: '#aaa', borderRadius: 8, padding: '6px 12px', cursor: 'pointer', fontSize: 12 } }, '\u21C4 Changer de c\u00F4t\u00E9'),
-                React.createElement('button', { onClick: resetMatch, style: { background: 'none', border: '1px solid #444', color: '#aaa', borderRadius: 8, padding: '6px 12px', cursor: 'pointer', fontSize: 12 } }, '↺ Réinitialiser'),
-                React.createElement('button', { onClick: onClose, style: { background: 'rgba(255,255,255,0.1)', border: 'none', color: '#fff', borderRadius: 8, width: 36, height: 36, cursor: 'pointer', fontSize: 18 } }, '✕'))),
-
-        matchOver && React.createElement('div', { style: { background: C.or, color: '#111', textAlign: 'center', padding: '10px', fontWeight: 800, fontSize: 15, flexShrink: 0 } },
-            '🏆 Match terminé — ' + (setsA === 3 ? teamAName : teamBName) + ' gagne ' + setsA + '-' + setsB),
-
-        React.createElement('div', { style: { flex: 1, display: 'flex', flexDirection: 'row', minHeight: 0 } },
-            (sideSwapped ? ['B', 'A'] : ['A', 'B']).map((team) => {
-                const name = team === 'A' ? teamAName : teamBName;
-                const points = team === 'A' ? pointsA : pointsB;
-                const sets = team === 'A' ? setsA : setsB;
-                const setName = team === 'A' ? setTeamAName : setTeamBName;
-                return React.createElement('div', {
-                    key: team,
-                    onClick: () => addPoint(team),
-                    style: {
-                        flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-                        background: team === 'A' ? '#1a0d0f' : '#0d1520', cursor: 'pointer', position: 'relative',
-                        borderRight: team === 'A' ? '2px solid #333' : 'none', userSelect: 'none',
-                    }
-                },
-                    servingTeam === team && React.createElement('div', { style: { position: 'absolute', top: 18, fontSize: 13, color: C.or, fontWeight: 700, display: 'flex', alignItems: 'center', gap: 6 } }, '🏐 Service'),
-                    React.createElement('button', {
-                        onClick: (e) => { e.stopPropagation(); setShowTeamPicker(team); },
-                        style: { background: 'none', border: 'none', color: '#ddd', fontSize: 22, fontWeight: 700, marginBottom: 14, cursor: 'pointer', padding: '4px 10px', borderRadius: 8 }
-                    }, name, ' ✏️'),
-                    React.createElement('div', { style: { fontSize: 'min(38vw, 220px)', fontWeight: 900, color: team === 'A' ? C.rouge : '#3B82F6', lineHeight: 1, fontVariantNumeric: 'tabular-nums' } }, points),
-                    React.createElement('div', { style: { display: 'flex', gap: 8, marginTop: 18 } },
-                        Array.from({ length: 3 }, (_, i) => React.createElement('div', {
-                            key: i, style: { width: 16, height: 16, borderRadius: '50%', background: i < sets ? (team === 'A' ? C.rouge : '#3B82F6') : '#2a2a2a' }
-                        }))),
-                    setPoint && !matchOver && points >= target - 1 && React.createElement('div', { style: { marginTop: 14, color: C.or, fontWeight: 700, fontSize: 13 } }, 'Balle de set'),
-                    React.createElement('button', {
-                        onClick: (e) => { e.stopPropagation(); removePoint(team); },
-                        style: { position: 'absolute', bottom: 24, background: 'rgba(255,255,255,0.08)', border: 'none', color: '#999', borderRadius: 99, width: 44, height: 44, fontSize: 20, cursor: 'pointer' }
-                    }, '−'),
-                    React.createElement('button', {
-                        onClick: (e) => { e.stopPropagation(); useTimeout(team); },
-                        disabled: timeoutsUsed[team] >= 2,
-                        style: { position: 'absolute', bottom: 24, [team === 'A' ? 'left' : 'right']: 24, background: 'none', border: '1px solid #444', color: timeoutsUsed[team] >= 2 ? '#555' : '#aaa', borderRadius: 8, padding: '8px 12px', fontSize: 12, cursor: timeoutsUsed[team] >= 2 ? 'default' : 'pointer' }
-                    }, '⏱️ TM (', timeoutsUsed[team], '/2)'));
-            })),
-
-        React.createElement('div', { style: { flexShrink: 0, background: C.noir, borderTop: '1px solid #222', padding: '10px 16px', display: 'flex', justifyContent: 'center', gap: 12, alignItems: 'center' } },
-            React.createElement('div', { style: { color: '#888', fontSize: 12 } }, setHistory.map((s, i) => `Set ${i+1}: ${s.a}-${s.b}`).join('  •  ') || 'Aucun set terminé'),
-            !matchOver && React.createElement(ClubBtn, { onClick: endSet, variant: 'gold', size: 'sm' }, '✓ Terminer le set')),
-
-        showTeamPicker && React.createElement('div', { onClick: () => setShowTeamPicker(null), style: { position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.7)', zIndex: 3100, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 20 } },
-            React.createElement('div', { onClick: (e) => e.stopPropagation(), style: { background: C.surface, borderRadius: 14, padding: 20, width: '100%', maxWidth: 340 } },
-                React.createElement('div', { style: { fontWeight: 700, marginBottom: 12, color: C.text } }, 'Nom de l\'équipe ' + showTeamPicker),
-                React.createElement('input', {
-                    autoFocus: true, defaultValue: showTeamPicker === 'A' ? teamAName : teamBName,
-                    onKeyDown: (e) => { if (e.key === 'Enter') { (showTeamPicker === 'A' ? setTeamAName : setTeamBName)(e.target.value || 'Équipe'); setShowTeamPicker(null); } },
-                    id: 'scorerNameInput',
-                    style: { width: '100%', padding: '10px', borderRadius: 8, border: '1px solid ' + C.border, fontSize: 14, marginBottom: 10, boxSizing: 'border-box' }
-                }),
-                teams.length > 0 && React.createElement('div', { style: { marginBottom: 12 } },
-                    React.createElement('div', { style: { fontSize: 11, color: C.muted, marginBottom: 6 } }, 'Ou choisir une équipe enregistrée :'),
-                    React.createElement('div', { style: { display: 'flex', flexWrap: 'wrap', gap: 6 } },
-                        teams.map((t) => React.createElement('button', {
-                            key: t.id,
-                            onClick: () => { (showTeamPicker === 'A' ? setTeamAName : setTeamBName)(t.name); setShowTeamPicker(null); },
-                            style: { padding: '5px 11px', borderRadius: 99, border: '1px solid ' + C.border, background: 'none', cursor: 'pointer', fontSize: 12, color: C.text }
-                        }, t.name)))),
-                React.createElement('div', { style: { display: 'flex', gap: 8 } },
-                    React.createElement('button', { onClick: () => setShowTeamPicker(null), style: { flex: 1, padding: '10px', borderRadius: 8, border: '1px solid ' + C.border, background: 'none', color: C.muted, cursor: 'pointer' } }, 'Annuler'),
-                    React.createElement('button', {
-                        onClick: () => { const v = document.getElementById('scorerNameInput').value; (showTeamPicker === 'A' ? setTeamAName : setTeamBName)(v || 'Équipe'); setShowTeamPicker(null); },
-                        style: { flex: 1, padding: '10px', borderRadius: 8, border: 'none', background: C.rouge, color: '#fff', fontWeight: 700, cursor: 'pointer' }
-                    }, 'Valider')))),
-
-        activeTimeout && React.createElement(TimeoutClock, { onEnd: () => setActiveTimeout(null) }));
-}
-
-function blendWithDark(hexColor, darkBase, ratio) {
-    function hexToRgb(hex) {
-        var h = hex.replace('#', '');
-        if (h.length === 3) h = h.split('').map(function(c) { return c + c; }).join('');
-        var num = parseInt(h, 16);
-        return { r: (num >> 16) & 255, g: (num >> 8) & 255, b: num & 255 };
-    }
-    function toHex(n) { return Math.round(n).toString(16).padStart(2, '0'); }
-    var c1 = hexToRgb(hexColor);
-    var c2 = hexToRgb(darkBase);
-    var r = c1.r * ratio + c2.r * (1 - ratio);
-    var g = c1.g * ratio + c2.g * (1 - ratio);
-    var b = c1.b * ratio + c2.b * (1 - ratio);
-    return '#' + toHex(r) + toHex(g) + toHex(b);
-}
 
 
 function LaunchSession({ session, allSessions, onClose, onMarkDone }) {
@@ -8323,84 +7260,8 @@ function AccountMenu({ session, profile, onProfileUpdated, onExport, onImportBac
                 mi("logout", "Se déconnecter", handleSignOut, { danger: true })),
             React.createElement("div", { className: "vc-menu-foot" }, "VolleyCoach Club " + APP_VERSION)));
 }
-// ── BackupMenu ──
-function BackupMenu({ onExport, onImport, onSyncToCloud, onRestoreFromCloud, syncStatus, isMobile }) {
-    const [open, setOpen] = useState(false);
-    const ref = useRef(null);
-    useEffect(() => {
-        const h = (e) => {
-            if (ref.current && !ref.current.contains(e.target))
-                setOpen(false);
-        };
-        document.addEventListener("mousedown", h);
-        return () => document.removeEventListener("mousedown", h);
-    }, []);
 
-    const statusLabel = (() => {
-        if (syncStatus.state === "syncing") return "⏳ Synchronisation…";
-        if (syncStatus.state === "error") return "⚠️ Erreur de sync";
-        if (syncStatus.lastSyncAt) return "☁️ Sync : " + new Date(syncStatus.lastSyncAt).toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
-        return "☁️ Jamais synchronisé";
-    })();
-    const statusColor = syncStatus.state === "error" ? C.rouge : (syncStatus.lastSyncAt ? "#4ADE80" : "#888");
 
-    return React.createElement("div", { ref: ref, style: { position: "relative" } },
-        React.createElement(ClubBtn, {
-            onClick: () => setOpen(v => !v), variant: "ghost", size: "sm", style: { color: "#ccc", borderColor: "#555" }
-        }, isMobile ? "💾" : "💾 Backup ▾"),
-        open && React.createElement("div", {
-            style: {
-                position: "absolute", right: 0, top: "calc(100% + 4px)", zIndex: 200,
-                background: C.noir, border: "1px solid #333", borderRadius: 10,
-                boxShadow: "0 8px 24px rgba(0,0,0,0.4)", minWidth: 230, overflow: "hidden",
-            }
-        },
-            React.createElement("div", { style: { padding: "8px 14px", fontSize: 11, color: statusColor, borderBottom: "1px solid #333" } }, statusLabel),
-            React.createElement("div", { style: { padding: "8px 14px", borderBottom: "1px solid #333", fontSize: 11, color: "#666", letterSpacing: 1, textTransform: "uppercase" } }, "Synchronisation cloud"),
-            React.createElement("button", {
-                onClick: () => { onSyncToCloud(); setOpen(false); },
-                style: backupBtnStyle,
-                onMouseEnter: e => e.currentTarget.style.background = "#222",
-                onMouseLeave: e => e.currentTarget.style.background = "none",
-            },
-                React.createElement("div", { style: { fontWeight: 600, color: "#fff" } }, "☁️ Synchroniser"),
-                React.createElement("div", { style: { fontSize: 11, color: "#888", marginTop: 2 } }, "Envoyer les données de cet appareil en ligne")
-            ),
-            React.createElement("button", {
-                onClick: () => { onRestoreFromCloud(); setOpen(false); },
-                style: backupBtnStyle,
-                onMouseEnter: e => e.currentTarget.style.background = "#222",
-                onMouseLeave: e => e.currentTarget.style.background = "none",
-            },
-                React.createElement("div", { style: { fontWeight: 600, color: C.or } }, "☁️ Récupérer depuis le cloud"),
-                React.createElement("div", { style: { fontSize: 11, color: "#888", marginTop: 2 } }, "Remplacer les données locales par la version en ligne")
-            ),
-            React.createElement("div", { style: { padding: "8px 14px", borderTop: "1px solid #333", borderBottom: "1px solid #333", fontSize: 11, color: "#666", letterSpacing: 1, textTransform: "uppercase" } }, "Sauvegarde fichier"),
-            React.createElement("button", {
-                onClick: () => { onExport(); setOpen(false); },
-                style: backupBtnStyle,
-                onMouseEnter: e => e.currentTarget.style.background = "#222",
-                onMouseLeave: e => e.currentTarget.style.background = "none",
-            },
-                React.createElement("div", { style: { fontWeight: 600, color: "#fff" } }, "📤 Exporter .coachback"),
-                React.createElement("div", { style: { fontSize: 11, color: "#888", marginTop: 2 } }, "Séances, programmes, exercices custom")
-            ),
-            React.createElement("button", {
-                onClick: () => { onImport(); setOpen(false); },
-                style: { ...backupBtnStyle, borderBottom: "none" },
-                onMouseEnter: e => e.currentTarget.style.background = "#222",
-                onMouseLeave: e => e.currentTarget.style.background = "none",
-            },
-                React.createElement("div", { style: { fontWeight: 600, color: C.or } }, "📥 Importer .coachback"),
-                React.createElement("div", { style: { fontSize: 11, color: "#888", marginTop: 2 } }, "Restaurer depuis un fichier")
-            )
-        )
-    );
-}
-const backupBtnStyle = {
-    display: "block", width: "100%", padding: "11px 14px", background: "none",
-    border: "none", textAlign: "left", cursor: "pointer", borderBottom: "1px solid #222"
-};
 // Players export helper — strips DB refs, keeps only coach-adjusted values
 // ── exportPlayersSessionData ──
 function exportPlayersSessionData(session, opts = {}) {
@@ -8509,90 +7370,9 @@ function PlayersExportModal({ sessions, program, onClose, onConfirm }) {
             border: `1.5px solid ${opts[k] ? C.rouge : C.border}`, borderRadius: 9
         } }, React.createElement("input", { type: "checkbox", checked: opts[k], onChange: () => toggle(k), style: { accentColor: C.rouge, width: 16, height: 16, flexShrink: 0 } }), React.createElement("div", null, React.createElement("div", { style: { fontSize: 13, fontWeight: opts[k] ? 700 : 500, color: opts[k] ? C.rouge : C.text } }, label), React.createElement("div", { style: { fontSize: 11, color: C.muted, marginTop: 1 } }, sub)))))), React.createElement("div", { style: { display: "flex", gap: 8, marginTop: 16 } }, React.createElement(ClubBtn, { onClick: () => onConfirm(opts), variant: "primary", size: "lg" }, "\uD83D\uDCBE Exporter"), React.createElement(ClubBtn, { onClick: () => onConfirm({ includeDescription: true, includeSteps: true, includeTips: true, includeAdaptations: true, includeVariations: true, includeContraindications: true }), variant: "gold", size: "sm" }, "Tout inclure"), React.createElement(ClubBtn, { onClick: onClose, variant: "ghost" }, "Annuler")), React.createElement("p", { style: { fontSize: 11, color: C.hint, marginTop: 10 } }, "Les joueurs peuvent importer ce fichier dans l'interface Joueurs pour acc\u00E9der \u00E0 tous les d\u00E9tails sans connexion \u00E0 la base de donn\u00E9es.")))));
 }
-// ── ExportMenu ──
-// ── ShareMenu ──
-// Regroupe Partager / Imprimer / Export Coach / Export Joueurs dans un seul
-// menu déroulant, plutôt que 3-4 boutons séparés — même pattern qu'ExportMenu.
-// onPrint est optionnel (les programmes n'ont pas d'impression, seulement
-// les séances) : si absent, la ligne Imprimer n'est simplement pas rendue.
-function ShareMenu({ onShare, onPrint, onExportCoach, onExportPlayers, disablePrint }) {
-    const isMobile = useIsMobile();
-    const [open, setOpen] = useState(false);
-    const ref = useRef(null);
-    useEffect(() => {
-        const handler = (e) => {
-            if (ref.current && !ref.current.contains(e.target))
-                setOpen(false);
-        };
-        document.addEventListener("mousedown", handler);
-        return () => document.removeEventListener("mousedown", handler);
-    }, []);
-    const itemStyle = (isLast) => ({
-        display: "block", width: "100%", padding: "11px 16px", background: "none",
-        border: "none", textAlign: "left", cursor: "pointer", fontSize: 13,
-        borderBottom: isLast ? "none" : `1px solid ${C.border}`,
-    });
-    const items = [];
-    if (onShare) items.push({ key: "share", onClick: onShare, icon: "\uD83D\uDD17", label: "Partager" });
-    if (onPrint) items.push({ key: "print", onClick: onPrint, icon: "\uD83D\uDDA8\uFE0F", label: "Imprimer", disabled: disablePrint });
-    if (onExportCoach) items.push({ key: "exp-coach", onClick: onExportCoach, icon: "\uD83D\uDCCB", label: "Export Coach", sub: "Structure s\u00E9ance, IDs exercices" });
-    if (onExportPlayers) items.push({ key: "exp-players", onClick: onExportPlayers, icon: "\uD83D\uDC65", label: "Export Joueurs", sub: "D\u00E9tails complets avec reps/dur\u00E9es coach" });
-    return (React.createElement("div", { ref: ref, style: { position: "relative" } },
-        React.createElement(ClubBtn, { onClick: () => setOpen(v => !v), variant: "ghost", size: "sm" }, "\uD83D\uDD17 Partage \u25BE"),
-        open && isMobile && React.createElement("div", {
-            onClick: () => setOpen(false),
-            style: { position: "fixed", inset: 0, background: "rgba(0,0,0,0.5)", zIndex: 99 }
-        }),
-        open && React.createElement("div", {
-            onClick: (e) => isMobile && e.stopPropagation(),
-            style: isMobile
-                ? {
-                    position: "fixed", top: "50%", left: "50%", transform: "translate(-50%, -50%)", zIndex: 100,
-                    background: C.surface, border: `1px solid ${C.border}`, borderRadius: 10,
-                    boxShadow: "0 8px 24px rgba(0,0,0,0.25)", width: "calc(100vw - 40px)", maxWidth: 320,
-                    maxHeight: "70vh", overflowY: "auto",
-                }
-                : {
-                    position: "absolute", right: 0, top: "calc(100% + 4px)", zIndex: 100,
-                    background: C.surface, border: `1px solid ${C.border}`, borderRadius: 10,
-                    boxShadow: "0 8px 24px rgba(0,0,0,0.15)", minWidth: 210, overflow: "hidden"
-                }
-        }, items.map((it, i) => React.createElement("button", {
-            key: it.key,
-            disabled: it.disabled,
-            onClick: () => { if (it.disabled) return; it.onClick(); setOpen(false); },
-            style: { ...itemStyle(i === items.length - 1), opacity: it.disabled ? 0.4 : 1, cursor: it.disabled ? "not-allowed" : "pointer" },
-            onMouseEnter: e => { if (!it.disabled) e.currentTarget.style.background = C.bg; },
-            onMouseLeave: e => e.currentTarget.style.background = "none",
-        },
-            React.createElement("div", { style: { fontWeight: 600, color: C.text } }, it.icon, " ", it.label),
-            it.sub && React.createElement("div", { style: { fontSize: 11, color: C.muted, marginTop: 2 } }, it.sub)
-        )))));
-}
 
-function ExportMenu({ onCoach, onPlayers }) {
-    const [open, setOpen] = useState(false);
-    const ref = useRef(null);
-    useEffect(() => {
-        const handler = (e) => {
-            if (ref.current && !ref.current.contains(e.target))
-                setOpen(false);
-        };
-        document.addEventListener("mousedown", handler);
-        return () => document.removeEventListener("mousedown", handler);
-    }, []);
-    return (React.createElement("div", { ref: ref, style: { position: "relative" } }, React.createElement(ClubBtn, { onClick: () => setOpen(v => !v), variant: "ghost", size: "sm" }, "\uD83D\uDCE4 Export \u25BE"), open && (React.createElement("div", { style: {
-            position: "absolute", right: 0, top: "calc(100% + 4px)", zIndex: 100,
-            background: C.surface, border: `1px solid ${C.border}`, borderRadius: 10,
-            boxShadow: "0 8px 24px rgba(0,0,0,0.15)", minWidth: 200, overflow: "hidden"
-        } }, React.createElement("button", { onClick: () => { onCoach(); setOpen(false); }, style: {
-            display: "block", width: "100%", padding: "11px 16px", background: "none",
-            border: "none", textAlign: "left", cursor: "pointer", fontSize: 13, borderBottom: `1px solid ${C.border}`
-        }, onMouseEnter: e => e.currentTarget.style.background = C.bg, onMouseLeave: e => e.currentTarget.style.background = "none" }, React.createElement("div", { style: { fontWeight: 600, color: C.text } }, "\uD83D\uDCCB Export Coach"), React.createElement("div", { style: { fontSize: 11, color: C.muted, marginTop: 2 } }, "Structure s\u00E9ance, IDs exercices")), React.createElement("button", { onClick: () => { onPlayers(); setOpen(false); }, style: {
-            display: "block", width: "100%", padding: "11px 16px", background: "none",
-            border: "none", textAlign: "left", cursor: "pointer", fontSize: 13
-        }, onMouseEnter: e => e.currentTarget.style.background = C.bg, onMouseLeave: e => e.currentTarget.style.background = "none" }, React.createElement("div", { style: { fontWeight: 600, color: C.text } }, "\uD83D\uDC65 Export Joueurs"), React.createElement("div", { style: { fontSize: 11, color: C.muted, marginTop: 2 } }, "D\u00E9tails complets avec reps/dur\u00E9es coach"))))));
-}
+
+
 // ── LoginScreen ──
 // Connexion uniquement : les comptes coachs sont créés par le super-admin
 // via le dashboard Supabase (Authentication > Users), pas d'inscription publique.
